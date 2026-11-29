@@ -8,6 +8,7 @@ import { renderMedia, selectComposition } from '@remotion/renderer';
 
 const FPS = 30;
 const MIN = [45, 110, 60, 150, 54, 66, 66]; // Mindestlänge je Szene in Bildern
+const MIN_STERNE = [45, 72, 45, 45, 54, 45, 60]; // seit 29.11.: kurzes Sterne-Format
 const bank = JSON.parse(fs.readFileSync('bank/zitate.json', 'utf8'));
 const wunsch = (process.env.EINTRAG_ID || '').trim();
 const eintrag = wunsch
@@ -68,17 +69,18 @@ const ton = teile.map((t, i) => {
   const naechster = i + 1 < teile.length ? Math.max(0, zeit(pos[i + 1]) - VOR) : ende + 0.25;
   return { start, ende: Math.min(naechster, sprechEnde(i) + NACH) };
 });
-const szenen = ton.map((t, i) => Math.max(MIN[i], Math.ceil((t.ende - t.start) * FPS) + 2));
+const szenen = ton.map((t, i) => Math.max((eintrag.modus === 'sterne' ? MIN_STERNE : MIN)[i], Math.ceil((t.ende - t.start) * FPS) + 2));
 // Ab wann das „Aber/Nur“ in Szene 4 gesprochen wird
 const s4 = teile[3];
 const m = s4.search(/\b(Aber|Doch)\b|\bNur\b/); // seit 27.11.: gesprochen ohne Doppelpunkt („Aber nur …“)
 const aberAb = m > 0 ? Math.max(40, Math.round((zeit(pos[3] + m) - ton[3].start) * FPS) - 4) : 112;
 
 const props = {
-  serie: eintrag.serie, hook: eintrag.hook, zitat: eintrag.zitat, autor: eintrag.autor, jahr: String(eintrag.jahr), werk: eintrag.werk,
+  serie: eintrag.serie, hook: eintrag.hook, zitat: eintrag.zitat, autor: eintrag.autor, jahr: String(eintrag.jahr ?? ''), werk: eintrag.werk || '',
   gemeint: eintrag.gemeint, fakt_zahl: Number(eintrag.fakt_zahl), fakt_einheit: eintrag.fakt_einheit, fakt_text: eintrag.fakt_text,
   fakt_quelle: eintrag.fakt_quelle, aber: eintrag.aber, urteil: eintrag.urteil, tipp: eintrag.tipp, ende: eintrag.ende,
   szenen, audio: 'stimme.mp3', ton, aberAb, these: eintrag.these === true,
+  modus: eintrag.modus, etiketten: eintrag.etiketten, karte: eintrag.karte,
 };
 // Musikbett und Stempel-Ton (seit 28.11.): einmal mit Eleven Music bzw. ElevenLabs Sound Effects aus Deniz' Plan erzeugt,
 // liegen im Repo unter public/musik/ und public/ton/ (Herkunft in QUELLE.md). Das Bett wechselt nach der Position des
