@@ -43,6 +43,9 @@ export interface KopfsatzProps {
   musikLautstaerke?: number; // Lautstärke des Musikbetts (Standard 0,11), reel.mjs gleicht die Betten an
   stempel?: string; // optionaler Stempel-Ton in public/, spielt zu Beginn der Urteil-Szene
   these?: boolean; // Serie 2: These in eigenen Worten statt wörtlichem Zitat (keine Anführungszeichen)
+  modus?: 'sterne'; // seit 29.11.: Sterne-Format (Sternzeichen, Ranking, Mond) statt Studien-Check
+  etiketten?: string[]; // Sterne: Etiketten für Szene 2, 3, 4, 6; Szene 2 leer = großes Anführungszeichen
+  karte?: { art: 'zeichen' | 'drei' | 'mond'; titel: string; unter?: string; zeilen?: string[]; phase?: number }; // Sterne: Szene 5
 }
 
 export const STANDARD_SZENEN = [75, 150, 105, 180, 90, 105, 90];
@@ -57,7 +60,15 @@ const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 // ---------- Text mit *Hervorhebung* ----------
 type Wort = { w: string; hl: boolean };
 const zerlege = (s: string): Wort[] =>
-  s.split('*').flatMap((teil, i) => teil.split(/\s+/).filter(Boolean).map((w) => ({ w, hl: i % 2 === 1 })));
+  s
+    .split('*')
+    .flatMap((teil, i) => teil.split(/\s+/).filter(Boolean).map((w) => ({ w, hl: i % 2 === 1 })))
+    // Satzzeichen nach einer Hervorhebung hängen am Wort davor (vorher: „böse .“)
+    .reduce<Wort[]>((acc, x) => {
+      if (acc.length && /^[.,:;!?…]+$/.test(x.w)) acc[acc.length - 1] = { ...acc[acc.length - 1], w: acc[acc.length - 1].w + x.w };
+      else acc.push(x);
+      return acc;
+    }, []);
 
 const Woerter: React.FC<{
   text: string;
@@ -247,6 +258,8 @@ const Block: React.FC<{ top: number; children: React.ReactNode }> = ({ top, chil
 // ---------- Szenen ----------
 const Hook: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
   const f = useCurrentFrame();
+  // Lange Wörter (z. B. „Sternzeichen,“) passen bei 118 px nicht mit dem Wort davor in eine Zeile
+  const lang = Math.max(...p.hook.replace(/\*/g, '').split(/\s+/).map((w) => w.length)) > 11;
   const strich = interpolate(f, [26, 50], [0, 1], { ...clamp, easing: ease });
   return (
     <>
@@ -258,8 +271,8 @@ const Hook: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
           text={p.hook}
           start={0}
           statisch
-          style={{ fontFamily: SANS, fontWeight: 800, fontSize: 118, lineHeight: 1.02, letterSpacing: '-0.035em', color: C.text }}
-          hlStyle={{ fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: 132 }}
+          style={{ fontFamily: SANS, fontWeight: 800, fontSize: lang ? 98 : 118, lineHeight: 1.02, letterSpacing: '-0.035em', color: C.text }}
+          hlStyle={{ fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: lang ? 110 : 132 }}
         />
         <div style={{ marginTop: 34, height: 8, width: 380 * strich, borderRadius: 4, background: `linear-gradient(90deg, ${C.akzent}, ${C.koralle})` }} />
       </Block>
@@ -278,9 +291,9 @@ const Zitat: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
   const autor = interpolate(f, [autorAb, autorAb + 18], [0, 1], { ...clamp, easing: ease });
   return (
     <>
-      {p.these ? (
+      {p.these || p.etiketten?.[0] ? (
         <Block top={560}>
-          <Etikett text="Die Idee, in eigenen Worten" />
+          <Etikett text={p.etiketten?.[0] || 'Die Idee, in eigenen Worten'} farbe={p.modus === 'sterne' ? C.teilweise : C.akzent} />
         </Block>
       ) : (
       <div
@@ -310,9 +323,9 @@ const Zitat: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
         />
         <div style={{ marginTop: 56, opacity: autor, transform: `translateY(${(1 - autor) * 24}px)` }}>
           <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 42, color: C.text, letterSpacing: '-0.01em' }}>
-            — {p.autor}, {p.jahr}
+            {p.modus === 'sterne' ? '' : '— '}{p.autor}{p.jahr ? ', ' + p.jahr : ''}
           </div>
-          <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 38, color: C.leise, marginTop: 8 }}>{p.werk}</div>
+          {p.werk ? <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 38, color: C.leise, marginTop: 8 }}>{p.werk}</div> : null}
         </div>
       </Block>
     </>
@@ -480,6 +493,94 @@ export const Marke: React.FC<{ gross?: number }> = ({ gross = 64 }) => (
   </div>
 );
 
+// ---------- Sterne-Format (seit 29.11.) ----------
+const STERNE = Array.from({ length: 70 }, (_, i) => {
+  const r = (n: number) => {
+    const x = Math.sin(i * 12.9898 + n * 78.233) * 43758.5453;
+    return x - Math.floor(x);
+  };
+  return { x: r(1) * 1080, y: r(2) * 1920, g: 1.5 + r(3) * 3.2, ph: r(4) * 6.28, sp: 14 + r(5) * 26 };
+});
+const Sternenfeld: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      {STERNE.map((s, i) => (
+        <div
+          key={i}
+          style={{
+            position: 'absolute',
+            left: s.x,
+            top: s.y - f * 0.05 * s.g,
+            width: s.g,
+            height: s.g,
+            borderRadius: '50%',
+            background: i % 5 === 0 ? C.teilweise : C.text,
+            opacity: 0.2 + 0.6 * (0.5 + 0.5 * Math.sin(f / s.sp + s.ph)),
+            boxShadow: s.g > 3.6 ? `0 0 ${s.g * 3}px rgba(255,236,200,0.7)` : undefined,
+          }}
+        />
+      ))}
+    </AbsoluteFill>
+  );
+};
+
+// Mondscheibe: phase 0 = Neumond, 0,5 = Vollmond
+const Mond: React.FC<{ phase: number }> = ({ phase }) => {
+  const d = 190;
+  const ver = d * Math.min(1, Math.max(0, phase * 2));
+  return (
+    <div style={{ position: 'relative', width: d, height: d, borderRadius: '50%', overflow: 'hidden', marginBottom: 44, background: '#F4E9C8', boxShadow: '0 0 60px rgba(255,214,140,0.35)' }}>
+      <div style={{ position: 'absolute', top: 0, left: ver, width: d, height: d, borderRadius: '50%', background: '#15132A', boxShadow: 'inset 0 0 0 3px rgba(255,236,200,0.35)' }} />
+    </div>
+  );
+};
+
+const Karte: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = spring({ frame: f - 10, fps, config: { damping: 12, stiffness: 140 } });
+  const k = p.karte!;
+  const gold = C.teilweise;
+  const zeilen = k.zeilen ?? [];
+  return (
+    <>
+      <Block top={560}>
+        <Etikett text={p.serie} farbe={gold} />
+      </Block>
+      <div
+        style={{
+          position: 'absolute',
+          left: LINKS,
+          top: 700,
+          width: BREITE,
+          boxSizing: 'border-box',
+          padding: '60px 56px 66px',
+          borderRadius: 44,
+          background: 'rgba(255,255,255,0.07)',
+          border: '1px solid rgba(255,255,255,0.16)',
+          boxShadow: `0 30px 120px rgba(0,0,0,0.45), inset 0 0 90px ${gold}18`,
+          opacity: Math.min(1, s * 1.4),
+          transform: `scale(${1.22 - 0.22 * s}) rotate(${(1 - s) * -6}deg)`,
+        }}
+      >
+        {k.art === 'mond' ? <Mond phase={k.phase ?? 0} /> : null}
+        <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: k.titel.length > 10 ? 118 : 148, lineHeight: 1, letterSpacing: '-0.02em', color: C.text }}>{k.titel}</div>
+        {k.unter ? <div style={{ marginTop: 26, fontFamily: SANS, fontWeight: 600, fontSize: 38, lineHeight: 1.25, color: gold }}>{k.unter}</div> : null}
+        {zeilen.map((z, i) => {
+          const a = interpolate(f - 14 - i * 6, [0, 14], [0, 1], { ...clamp, easing: ease });
+          return (
+            <div key={i} style={{ marginTop: i === 0 ? 40 : 18, display: 'flex', alignItems: 'baseline', gap: 26, opacity: a, transform: `translateX(${(1 - a) * -30}px)` }}>
+              <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 44, color: gold, width: 40 }}>{zeilen.length - i}</span>
+              <span style={{ fontFamily: SANS, fontWeight: 700, fontSize: 64, letterSpacing: '-0.02em', color: C.text }}>{z}</span>
+            </div>
+          );
+        })}
+      </div>
+    </>
+  );
+};
+
 // ---------- Komposition ----------
 // Der Stempel-Ton schlägt etwa 0,25 s nach seinem Start an; mit 8 Bildern Versatz fällt der Anschlag
 // auf Bild 16 der Urteil-Szene, wo der Stempel im Bild aufsetzt (spring ab Bild 10 erreicht dort 1).
@@ -491,15 +592,16 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
   const teile: React.ReactNode[] = [
     <Hook p={p} />,
     <Zitat p={p} />,
-    <TextSzene etikett="Was das heißt" text={p.gemeint} />,
-    <Forschung p={p} />,
-    <UrteilSzene p={p} />,
-    <TextSzene etikett="Was du damit machst" text={p.tipp} farbe={C.bestaetigt} />,
+    <TextSzene etikett={p.etiketten?.[1] || 'Was das heißt'} text={p.gemeint} farbe={p.modus === 'sterne' ? C.teilweise : undefined} />,
+    p.modus === 'sterne' ? <TextSzene etikett={p.etiketten?.[2] || 'Aber'} text={p.aber} farbe={C.koralle} /> : <Forschung p={p} />,
+    p.modus === 'sterne' && p.karte ? <Karte p={p} /> : <UrteilSzene p={p} />,
+    <TextSzene etikett={p.etiketten?.[3] || 'Was du damit machst'} text={p.tipp} farbe={C.bestaetigt} />,
     <Ende p={p} />,
   ];
   return (
     <AbsoluteFill style={{ backgroundColor: C.grund }}>
       <Aurora />
+      {p.modus === 'sterne' ? <Sternenfeld /> : null}
       <Orb grenzen={starts} />
       {p.musik ? (
         <Audio
