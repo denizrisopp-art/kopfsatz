@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { bundle } from '@remotion/bundler';
-import { renderMedia, selectComposition } from '@remotion/renderer';
+import { renderMedia, renderStill, selectComposition } from '@remotion/renderer';
 
 const FPS = 30;
 const MIN = [45, 110, 60, 150, 54, 66, 66]; // Mindestlänge je Szene in Bildern
@@ -107,5 +107,14 @@ console.log('Szenen (Bilder):', szenen.join(', '), '| Dauer:', (szenen.reduce((a
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts') });
 const composition = await selectComposition({ serveUrl, id: 'Kopfsatz', inputProps: props });
 await renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: 'out/reel.mp4', inputProps: props, crf: 18, audioBitrate: '192k', concurrency: 2 });
+// Titelbild (seit 05.12.): Hook groß mittig plus Serien-Etikett als JPEG für cover_url. Scheitert es, läuft das Reel ohne.
+try {
+  const titelProps = { serie: eintrag.serie, hook: eintrag.hook, karte: eintrag.karte };
+  const titel = await selectComposition({ serveUrl, id: 'Titelbild', inputProps: titelProps });
+  await renderStill({ composition: titel, serveUrl, output: 'out/titel.jpg', inputProps: titelProps, imageFormat: 'jpeg', jpegQuality: 90 });
+  console.log('Titelbild: out/titel.jpg');
+} catch (f) {
+  console.log('Titelbild fehlt:', String(f).slice(0, 200));
+}
 fs.appendFileSync(process.env.GITHUB_OUTPUT || '/dev/null', `fertig=ja\nid=${eintrag.id}\n`);
 console.log('Fertig:', eintrag.id);
