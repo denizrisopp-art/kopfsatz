@@ -1,7 +1,7 @@
 name: Kopfsatz Reel des Tages
 on:
   schedule:
-    - cron: '41 12 * * *'   # täglich 13:41 Berlin (Winterzeit), Post um 19 Uhr über n8n
+    - cron: '23 6 * * *'   # täglich 07:23 Berlin (Winterzeit); GitHub startet geplante Läufe oft Stunden später (04.12.: 8,5 h), Post bleibt 19 Uhr über n8n
   workflow_dispatch:
     inputs:
       eintrag:
@@ -47,13 +47,16 @@ jobs:
           TAG="${{ steps.bau.outputs.id }}-$(date +%H%M%S)"
           mkdir -p videos
           cp out/reel.mp4 "videos/$TAG.mp4"
+          if [ -f out/titel.jpg ]; then cp out/titel.jpg "videos/$TAG.jpg"; fi
           if [ "${{ inputs.test }}" != "true" ]; then
             node -e "const fs=require('fs');const b=JSON.parse(fs.readFileSync('bank/zitate.json','utf8'));const e=b.find(x=>x.id==='${{ steps.bau.outputs.id }}');e.status='eingeplant';e.eingeplant_am=new Date().toISOString().slice(0,10);fs.writeFileSync('bank/zitate.json',JSON.stringify(b,null,1)+'\n');"
           fi
           git config user.name "kopfsatz-maschine"
           git config user.email "kopfsatz-maschine@users.noreply.github.com"
           git add "videos/$TAG.mp4" bank/zitate.json
+          if [ -f "videos/$TAG.jpg" ]; then git add "videos/$TAG.jpg"; fi
           git commit -m "Reel $TAG"
+          git pull --rebase
           git push
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
       - name: An n8n zum Posten übergeben
