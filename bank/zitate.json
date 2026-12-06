@@ -1832,5 +1832,59 @@
   "status": "geprueft",
   "geprueft_am": "2026-12-05",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Fische. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung."
+ },
+ {
+  "id": "2026-12-19-drei-bestellen",
+  "modus": "sterne",
+  "serie": "Sterne-Ranking",
+  "hook": "3 Sternzeichen, die beim Bestellen *ewig* brauchen.",
+  "hook_alt": "Diese Sternzeichen brauchen ewig beim Bestellen.",
+  "zitat": "*Stier.* Liest die Karte zweimal.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "*Zwillinge.* Bestellt dann doch um.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "*Waage.* Fragt erst alle am Tisch.",
+  "urteil": "teilweise",
+  "tipp": "Bestell für sie *mit*.",
+  "ende": "Schick das dem, der *immer* zuletzt bestellt.",
+  "etiketten": [
+   "Platz 3",
+   "Platz 2",
+   "Platz 1",
+   "Tipp"
+  ],
+  "karte": {
+   "art": "drei",
+   "titel": "Erwischt?",
+   "zeilen": [
+    "Stier",
+    "Zwillinge",
+    "Waage"
+   ]
+  },
+  "sprechtext": [
+   "3 Sternzeichen, die beim Bestellen ewig brauchen.",
+   "Platz drei: Stier. Liest die Karte zweimal.",
+   "Platz zwei: Zwillinge. Bestellt dann doch um.",
+   "Platz eins: Waage. Fragt erst alle am Tisch.",
+   "Erwischt?",
+   "Tipp: Bestell für sie mit.",
+   "Schick das dem, der immer zuletzt bestellt."
+  ],
+  "caption": "3 Sternzeichen, die beim Bestellen ewig brauchen. Sternzeichen-Ranking.\n\n3. Stier: Liest die Karte zweimal.\n2. Zwillinge: Bestellt dann doch um.\n1. Waage: Fragt erst alle am Tisch.\n\nBestell für sie mit.\n\nSchick das dem, der immer zuletzt bestellt.",
+  "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenhumor",
+  "themenfeld": "Ranking",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-06",
+  "notiz": "Serie „3 Sternzeichen, die …“. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Alltag Essen bestellen (Samstagabend). KW 51 mit drei Rankings (Hinweis Leitung 04.12.)."
  }
 ]
