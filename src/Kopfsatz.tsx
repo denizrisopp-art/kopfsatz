@@ -46,6 +46,11 @@ export interface KopfsatzProps {
   modus?: 'sterne'; // seit 29.11.: Sterne-Format (Sternzeichen, Ranking, Mond) statt Studien-Check
   etiketten?: string[]; // Sterne: Etiketten für Szene 2, 3, 4, 6; Szene 2 leer = großes Anführungszeichen
   karte?: { art: 'zeichen' | 'drei' | 'mond'; titel: string; unter?: string; zeilen?: string[]; phase?: number }; // Sterne: Szene 5
+  // seit 08.12. (Meta-Analyse): Gedanke zuerst, Kommentar-Frage und Morgen-Vorschau am Ende
+  hookEtikett?: string; // Etikett über dem Hook statt der Serie (z. B. „Wer denkt das?“, damit das Zeichen erst in Szene 2 kommt)
+  frage?: string; // Kommentar-Frage am Anfang der Ende-Szene, z. B. „Trifft das zu oder ist das übertrieben?“
+  morgen?: string; // Vorschau auf die nächste Folge, z. B. „Was der *Krebs* denkt, aber nie sagt.“ (leer = keine)
+  endeAb?: { teilen: number; morgen: number }; // Bild in der Ende-Szene, ab dem Weiterschicken bzw. Vorschau gesprochen werden
 }
 
 export const STANDARD_SZENEN = [75, 150, 105, 180, 90, 105, 90];
@@ -65,7 +70,7 @@ const zerlege = (s: string): Wort[] =>
     .flatMap((teil, i) => teil.split(/\s+/).filter(Boolean).map((w) => ({ w, hl: i % 2 === 1 })))
     // Satzzeichen nach einer Hervorhebung hängen am Wort davor (vorher: „böse .“)
     .reduce<Wort[]>((acc, x) => {
-      if (acc.length && /^[.,:;!?…]+$/.test(x.w)) acc[acc.length - 1] = { ...acc[acc.length - 1], w: acc[acc.length - 1].w + x.w };
+      if (acc.length && /^[.,:;!?…“”"«»]+$/.test(x.w)) acc[acc.length - 1] = { ...acc[acc.length - 1], w: acc[acc.length - 1].w + x.w };
       else acc.push(x);
       return acc;
     }, []);
@@ -264,7 +269,7 @@ const Hook: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
   return (
     <>
       <Block top={290}>
-        <Etikett text={p.serie} statisch />
+        <Etikett text={p.hookEtikett || p.serie} statisch />
       </Block>
       <Block top={760}>
         <Woerter
@@ -486,6 +491,85 @@ const Ende: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
   );
 };
 
+// Sprechblase (für die Kommentar-Frage), reine CSS-Form
+const Sprechblase: React.FC = () => (
+  <div style={{ position: 'relative', flex: '0 0 auto', width: 54, height: 44, borderRadius: 14, background: C.teilweise, marginTop: 6 }}>
+    <div style={{ position: 'absolute', left: 10, bottom: -12, width: 0, height: 0, borderLeft: '10px solid transparent', borderRight: '10px solid transparent', borderTop: `14px solid ${C.teilweise}` }} />
+    <div style={{ position: 'absolute', left: 12, top: 19, display: 'flex', gap: 6 }}>
+      {[0, 1, 2].map((i) => (
+        <div key={i} style={{ width: 6, height: 6, borderRadius: 3, background: C.grund }} />
+      ))}
+    </div>
+  </div>
+);
+
+// seit 08.12.: Ende im Sterne-Format = Frage (Kommentare) + Weiterschicken + Morgen-Vorschau (Follow-Grund)
+const EndeSterne: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
+  const f = useCurrentFrame();
+  const ab = p.endeAb ?? { teilen: 0, morgen: 60 };
+  const frage = interpolate(f, [2, 16], [0, 1], { ...clamp, easing: ease });
+  const morgen = interpolate(f - ab.morgen, [0, 16], [0, 1], { ...clamp, easing: ease });
+  const logo = interpolate(f, [Math.max(10, ab.morgen + 18), Math.max(28, ab.morgen + 36)], [0, 1], { ...clamp, easing: ease });
+  return (
+    <>
+      {p.frage ? (
+        <Block top={430}>
+          <div
+            style={{
+              display: 'inline-flex',
+              alignItems: 'flex-start',
+              gap: 24,
+              padding: '24px 32px 26px 28px',
+              borderRadius: 30,
+              background: 'rgba(255,255,255,0.08)',
+              border: '1px solid rgba(255,255,255,0.18)',
+              backdropFilter: 'blur(10px)',
+              opacity: frage,
+              transform: `translateY(${(1 - frage) * 24}px)`,
+            }}
+          >
+            <Sprechblase />
+            <span style={{ fontFamily: SANS, fontWeight: 700, fontSize: 50, lineHeight: 1.12, letterSpacing: '-0.02em', color: C.text }}>{p.frage}</span>
+          </div>
+        </Block>
+      ) : null}
+      <Block top={p.frage ? 720 : 940}>
+        <Woerter text={p.ende} start={ab.teilen + 2} stagger={2} style={{ fontFamily: SERIF, fontSize: 84, lineHeight: 1.08, color: C.text }} hlStyle={{ fontStyle: 'italic' }} />
+      </Block>
+      {p.morgen ? (
+        <Block top={1010}>
+          <div
+            style={{
+              padding: '32px 40px 40px',
+              borderRadius: 36,
+              background: 'rgba(255,200,87,0.08)',
+              border: `1px solid ${C.teilweise}77`,
+              boxShadow: `inset 0 0 60px ${C.teilweise}14`,
+              opacity: morgen,
+              transform: `translateY(${(1 - morgen) * 30}px)`,
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontFamily: SANS, fontWeight: 700, fontSize: 30, letterSpacing: '0.16em', textTransform: 'uppercase', color: C.teilweise }}>
+              <span style={{ width: 14, height: 14, borderRadius: 7, background: C.teilweise, boxShadow: `0 0 16px ${C.teilweise}` }} />
+              Morgen
+            </div>
+            <Woerter
+              text={p.morgen}
+              start={ab.morgen + 4}
+              stagger={2}
+              style={{ marginTop: 16, fontFamily: SERIF, fontSize: 64, lineHeight: 1.08, color: C.text }}
+              hlStyle={{ fontStyle: 'italic' }}
+            />
+          </div>
+        </Block>
+      ) : null}
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1390, display: 'flex', justifyContent: 'center', opacity: p.morgen ? logo : interpolate(f, [30, 48], [0, 1], { ...clamp, easing: ease }) }}>
+        <Marke gross={52} />
+      </div>
+    </>
+  );
+};
+
 export const Marke: React.FC<{ gross?: number }> = ({ gross = 64 }) => (
   <div style={{ fontSize: gross, color: C.text, letterSpacing: '-0.03em', display: 'flex', alignItems: 'baseline' }}>
     <span style={{ fontFamily: SANS, fontWeight: 800 }}>Kopf</span>
@@ -596,7 +680,7 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
     p.modus === 'sterne' ? <TextSzene etikett={p.etiketten?.[2] || 'Aber'} text={p.aber} farbe={C.koralle} /> : <Forschung p={p} />,
     p.modus === 'sterne' && p.karte ? <Karte p={p} /> : <UrteilSzene p={p} />,
     <TextSzene etikett={p.etiketten?.[3] || 'Was du damit machst'} text={p.tipp} farbe={C.bestaetigt} />,
-    <Ende p={p} />,
+    p.modus === 'sterne' && (p.frage || p.morgen) ? <EndeSterne p={p} /> : <Ende p={p} />,
   ];
   return (
     <AbsoluteFill style={{ backgroundColor: C.grund }}>

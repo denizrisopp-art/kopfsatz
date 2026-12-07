@@ -22,6 +22,21 @@ if (!eintrag) {
 if (!Array.isArray(eintrag.sprechtext) || eintrag.sprechtext.length !== 7) throw new Error('sprechtext muss 7 Teile haben: ' + eintrag.id);
 console.log('Eintrag:', eintrag.id);
 
+// Seit 08.12. (Meta-Analyse): Ende = Frage + Weiterschicken + „Morgen: …“. Die Vorschau muss zur nächsten Folge passen,
+// also zum nächsten geprüften Eintrag nach dieser id (den nimmt die Maschine morgen). Passt sie nicht (Vorrat umsortiert,
+// Eintrag verworfen), wird die Vorschau weggelassen: nicht gezeigt und aus der Stimme geschnitten. Nie eine falsche Ankündigung.
+const ohneSterne = (t) => String(t || '').replace(/\*/g, '');
+const naechster = bank
+  .filter((e) => e.status === 'geprueft' && e.id.localeCompare(eintrag.id) > 0)
+  .sort((a, b) => a.id.localeCompare(b.id))[0];
+const morgenSoll = naechster && naechster.vorschau ? naechster.vorschau : '';
+let morgen = eintrag.morgen || '';
+const morgenPasst = !!morgen && ohneSterne(morgen) === ohneSterne(morgenSoll);
+if (morgen && !morgenPasst) {
+  console.log('Hinweis: Morgen-Vorschau passt nicht zur nächsten Folge (' + (naechster ? naechster.id : 'keine') + '), wird weggelassen');
+  morgen = '';
+}
+
 // 1) Stimme mit Zeitstempeln (n8n ruft ElevenLabs auf, der Schlüssel bleibt in n8n)
 const teile = eintrag.sprechtext.map((t) => String(t).replace(/\s+/g, ' ').trim());
 const volltext = teile.join(' ');
@@ -59,15 +74,19 @@ const zeit = (i) => zS[Math.min(i, zS.length - 1)];
 // Vorher lief die ganze Pause der Stimme plus 0,2 s Polster mit: an jedem Schnitt fast 1 s Stille, das klang maschinell.
 const NACH = 0.16; // Sekunden nach dem letzten Laut der Szene
 const VOR = 0.05; // Sekunden vor dem ersten Laut der Szene
+// Fällt die Vorschau weg, endet Szene 7 vor „Morgen:“ (Stimme wird dort geschnitten)
+const morgenIdx = teile[6].indexOf('Morgen:');
+const schnitt7 = !morgen && morgenIdx > 0 ? morgenIdx : teile[6].length;
 const sprechEnde = (i) => {
   let m = 0;
-  for (let k = pos[i]; k < Math.min(pos[i] + teile[i].length, zE.length); k++) m = Math.max(m, zE[k]);
+  const bis = i === 6 ? schnitt7 : teile[i].length;
+  for (let k = pos[i]; k < Math.min(pos[i] + bis, zE.length); k++) if (teile[i][k - pos[i]] !== ' ') m = Math.max(m, zE[k]);
   return m;
 };
 const ton = teile.map((t, i) => {
   const start = i === 0 ? 0 : Math.max(0, zeit(pos[i]) - VOR);
-  const naechster = i + 1 < teile.length ? Math.max(0, zeit(pos[i + 1]) - VOR) : ende + 0.25;
-  return { start, ende: Math.min(naechster, sprechEnde(i) + NACH) };
+  const folgt = i + 1 < teile.length ? Math.max(0, zeit(pos[i + 1]) - VOR) : ende + 0.25;
+  return { start, ende: Math.min(folgt, sprechEnde(i) + (i === 6 ? 0.3 : NACH)) };
 });
 const szenen = ton.map((t, i) => Math.max((eintrag.modus === 'sterne' ? MIN_STERNE : MIN)[i], Math.ceil((t.ende - t.start) * FPS) + 2));
 // Ab wann das „Aber/Nur“ in Szene 4 gesprochen wird
@@ -75,13 +94,21 @@ const s4 = teile[3];
 const m = s4.search(/\b(Aber|Doch)\b|\bNur\b/); // seit 27.11.: gesprochen ohne Doppelpunkt („Aber nur …“)
 const aberAb = m > 0 ? Math.max(40, Math.round((zeit(pos[3] + m) - ton[3].start) * FPS) - 4) : 112;
 
+// Szene 7: Frage steht ab Beginn, das Weiterschicken erscheint mit der Stimme, die Vorschau ab „Morgen:“
+const frage = String(eintrag.frage || '').trim();
+const abBild = (i) => Math.max(0, Math.round((zeit(pos[6] + i) - ton[6].start) * FPS) - 3);
+const iTeilen = frage && teile[6].startsWith(frage) ? frage.length + 1 : 0;
+const endeAb = { teilen: iTeilen ? abBild(iTeilen) : 0, morgen: morgen && morgenIdx > 0 ? abBild(morgenIdx) : 9999 };
+
 const props = {
   serie: eintrag.serie, hook: eintrag.hook, zitat: eintrag.zitat, autor: eintrag.autor, jahr: String(eintrag.jahr ?? ''), werk: eintrag.werk || '',
   gemeint: eintrag.gemeint, fakt_zahl: Number(eintrag.fakt_zahl), fakt_einheit: eintrag.fakt_einheit, fakt_text: eintrag.fakt_text,
   fakt_quelle: eintrag.fakt_quelle, aber: eintrag.aber, urteil: eintrag.urteil, tipp: eintrag.tipp, ende: eintrag.ende,
   szenen, audio: 'stimme.mp3', ton, aberAb, these: eintrag.these === true,
   modus: eintrag.modus, etiketten: eintrag.etiketten, karte: eintrag.karte,
+  hookEtikett: eintrag.hook_etikett || '', frage, morgen, endeAb,
 };
+console.log('Ende:', frage ? 'Frage ja' : 'Frage nein', '|', morgen ? 'Morgen: ' + ohneSterne(morgen) : 'ohne Vorschau');
 // Musikbett und Stempel-Ton (seit 28.11.): einmal mit Eleven Music bzw. ElevenLabs Sound Effects aus Deniz' Plan erzeugt,
 // liegen im Repo unter public/musik/ und public/ton/ (Herkunft in QUELLE.md). Das Bett wechselt nach der Position des
 // Eintrags in der Bank. Die Lautstärke gleicht die Betten an: 0,11 bezogen auf ein Bett mit -18 LUFS (gemessen 28.11.).
@@ -109,7 +136,9 @@ const composition = await selectComposition({ serveUrl, id: 'Kopfsatz', inputPro
 await renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: 'out/reel.mp4', inputProps: props, crf: 18, audioBitrate: '192k', concurrency: 2 });
 // Titelbild (seit 05.12.): Hook groß mittig plus Serien-Etikett als JPEG für cover_url. Scheitert es, läuft das Reel ohne.
 try {
-  const titelProps = { serie: eintrag.serie, hook: eintrag.hook, karte: eintrag.karte };
+  // seit 08.12.: großes Zeichen (gross) plus kurzer Hook (kurz); Bank-Feld titelbild überschreibt die Ableitung
+  const tb = eintrag.titelbild || (eintrag.karte && eintrag.karte.art !== 'drei' ? { gross: eintrag.karte.titel, kurz: eintrag.hook } : {});
+  const titelProps = { serie: eintrag.serie, hook: eintrag.hook, karte: eintrag.karte, gross: tb.gross || '', kurz: tb.kurz || '' };
   const titel = await selectComposition({ serveUrl, id: 'Titelbild', inputProps: titelProps });
   await renderStill({ composition: titel, serveUrl, output: 'out/titel.jpg', inputProps: titelProps, imageFormat: 'jpeg', jpegQuality: 90 });
   console.log('Titelbild: out/titel.jpg');
