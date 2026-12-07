@@ -11,6 +11,25 @@ const MIN = [45, 110, 60, 150, 54, 66, 66]; // Mindestlänge je Szene in Bildern
 const MIN_STERNE = [45, 72, 45, 45, 54, 45, 60]; // seit 29.11.: kurzes Sterne-Format
 const bank = JSON.parse(fs.readFileSync('bank/zitate.json', 'utf8'));
 const wunsch = (process.env.EINTRAG_ID || '').trim();
+// Seit 08.12.: drei Zeitpläne am Tag, weil GitHub geplante Läufe oft 9 bis 13 Stunden zu spät startet (07.12.: 20:54 Berlin).
+// Ein geplanter Lauf rendert nur, wenn heute (UTC-Datum, wie eingeplant_am geschrieben wird) noch kein Reel eingeplant ist.
+// Geprüft am neuesten Stand von main, nicht am Checkout, damit zwei kurz nacheinander gestartete Läufe nicht doppelt rendern.
+if (process.env.GITHUB_EVENT_NAME === 'schedule' && !wunsch) {
+  let aktuell = bank;
+  try {
+    execSync('git fetch -q --depth=1 origin main', { stdio: 'ignore' });
+    aktuell = JSON.parse(execSync('git show FETCH_HEAD:bank/zitate.json', { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }));
+  } catch (f) {
+    console.log('Hinweis: neuester Stand von main nicht lesbar, prüfe den Checkout');
+  }
+  const heute = new Date().toISOString().slice(0, 10);
+  const schon = aktuell.find((e) => e.eingeplant_am === heute);
+  if (schon) {
+    console.log('HEUTE_SCHON:', schon.id);
+    fs.appendFileSync(process.env.GITHUB_OUTPUT || '/dev/null', 'fertig=nein\n');
+    process.exit(0);
+  }
+}
 const eintrag = wunsch
   ? bank.find((e) => e.id === wunsch)
   : bank.filter((e) => e.status === 'geprueft').sort((a, b) => a.id.localeCompare(b.id))[0];
