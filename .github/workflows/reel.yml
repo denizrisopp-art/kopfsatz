@@ -1,7 +1,11 @@
 name: Kopfsatz Reel des Tages
 on:
   schedule:
-    - cron: '23 6 * * *'   # täglich 07:23 Berlin (Winterzeit); GitHub startet geplante Läufe oft Stunden später (04.12.: 8,5 h), Post bleibt 19 Uhr über n8n
+    # Seit 08.12. drei Zeitpläne (Berlin, Winterzeit: 05:37, 07:23, 11:41). GitHub startet geplante Läufe oft Stunden später
+    # (07.12.: 13,5 h). Nur der erste Lauf des Tages rendert, die anderen beenden sich in reel.mjs (HEUTE_SCHON). Post bleibt 19 Uhr über n8n.
+    - cron: '37 4 * * *'
+    - cron: '23 6 * * *'
+    - cron: '41 10 * * *'
   workflow_dispatch:
     inputs:
       eintrag:
