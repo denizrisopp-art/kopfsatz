@@ -1160,10 +1160,11 @@
   "caption": "Krebs Sternzeichen: Was jeder Krebs denkt, aber nie sagt.\n\n„Mir geht's gut. Frag bitte nochmal.“\nFühlt alles. Zeigt wenig. Wer drin ist, ist Familie.\n\nFrag einen Krebs immer zweimal.\n\nSchick das deinem Krebs.",
   "hashtags": "#sternzeichen #krebssternzeichen #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-07",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Krebs. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Hook zuerst (07.12., Experiment Woche 1 vom 08. bis 14.12.): Szene 1 der Gedanke, Szene 2 die Einordnung, sonst wie bisher.",
-  "variante": "hook_zuerst"
+  "variante": "hook_zuerst",
+  "eingeplant_am": "2026-12-08"
  },
  {
   "id": "2026-12-08-neumond-schuetze",
