@@ -1,0 +1,46 @@
+name: Kopfsatz Karussell rendern
+# Seit 08.12.: Sonntags-Karussell. Rendert die Folien, sobald eine neue karussell/<datum>.json auf main liegt.
+# Posten macht n8n („Kopfsatz – Karussell“) sonntags 19 Uhr Berlin. Der Reel-Ablauf (reel.yml) bleibt davon unberührt.
+on:
+  push:
+    branches: [main]
+    paths: ['karussell/*.json']
+  workflow_dispatch:
+    inputs:
+      datum:
+        description: 'Bestimmtes Karussell neu rendern (JJJJ-MM-TT), leer = alle geprüften ohne Bilder'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: karussell
+  cancel-in-progress: false
+jobs:
+  karussell:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Schriften bereitstellen
+        run: |
+          mkdir -p public/fonts
+          cp node_modules/@fontsource/geist-sans/files/geist-sans-latin-{400,500,600,700,800}-normal.woff2 public/fonts/
+          cp node_modules/@fontsource/instrument-serif/files/instrument-serif-latin{,-ext}-400-{normal,italic}.woff2 public/fonts/
+      - name: Folien rendern
+        id: bau
+        env:
+          KARUSSELL_ID: ${{ inputs.datum }}
+        run: node scripts/karussell.mjs
+      - name: Folien ablegen
+        if: steps.bau.outputs.fertig == 'ja'
+        run: |
+          git config user.name "kopfsatz-maschine"
+          git config user.email "kopfsatz-maschine@users.noreply.github.com"
+          git add karussell/
+          git commit -m "Karussell ${{ steps.bau.outputs.ids }}"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
