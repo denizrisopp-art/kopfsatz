@@ -1301,10 +1301,11 @@
   "caption": "Widder Sternzeichen: Was jeder Widder denkt, aber nie sagt.\n\n„Ich bin nicht sauer. Ich bin nur schneller als du.“\nErst machen. Dann denken. Nach fünf Minuten ist es vorbei.\n\nLass ihn kurz. Dann ist er wieder da.\n\nSchick das deinem Widder.",
   "hashtags": "#sternzeichen #widder #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-07",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Widder. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Hook zuerst (07.12., Experiment Woche 1 vom 08. bis 14.12.): Szene 1 der Gedanke, Szene 2 die Einordnung, sonst wie bisher.",
-  "variante": "hook_zuerst"
+  "variante": "hook_zuerst",
+  "eingeplant_am": "2026-12-09"
  },
  {
   "id": "2026-12-10-mischel-marshmallow",
