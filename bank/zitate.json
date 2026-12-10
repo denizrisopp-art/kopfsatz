@@ -1392,10 +1392,11 @@
   "caption": "Steinbock Sternzeichen: Was jeder Steinbock denkt, aber nie sagt.\n\n„Ich hab Gefühle. Ich hab nur auch einen Plan.“\nArbeitet, bis es passt. Treu wie kaum einer.\n\nPlan mit ihm. Spontan geht selten.\n\nSchick das deinem Steinbock.",
   "hashtags": "#sternzeichen #steinbock #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-07",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Steinbock. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Hook zuerst (07.12., Experiment Woche 1 vom 08. bis 14.12.): Szene 1 der Gedanke, Szene 2 die Einordnung, sonst wie bisher.",
-  "variante": "hook_zuerst"
+  "variante": "hook_zuerst",
+  "eingeplant_am": "2026-12-10"
  },
  {
   "id": "2026-12-11-seligman-hilflos",
