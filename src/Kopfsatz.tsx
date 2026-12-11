@@ -45,6 +45,8 @@ export interface KopfsatzProps {
   these?: boolean; // Serie 2: These in eigenen Worten statt wörtlichem Zitat (keine Anführungszeichen)
   modus?: 'sterne'; // seit 29.11.: Sterne-Format (Sternzeichen, Ranking, Mond) statt Studien-Check
   etiketten?: string[]; // Sterne: Etiketten für Szene 2, 3, 4, 6; Szene 2 leer = großes Anführungszeichen
+  format?: 'ein-satz'; // seit 11.12. (Deniz): genau ein Satz im Bild, ganze Länge, kein Etikett, kein Logo, Ziel unter 15 s
+  satz?: string; // Ein-Satz-Format: der eine Satz im Bild (mit *Hervorhebung*); leer = hook
   karte?: { art: 'zeichen' | 'drei' | 'mond'; titel: string; unter?: string; zeilen?: string[]; phase?: number }; // Sterne: Szene 5
 }
 
@@ -581,6 +583,27 @@ const Karte: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
   );
 };
 
+// ---------- Ein-Satz-Format (seit 11.12., Regeln von Deniz) ----------
+// Genau ein Satz, groß, ab Bild 0 voll sichtbar (kein Einflug, kein Intro), steht bis zum letzten Bild.
+// Kein Etikett, kein Logo, kein weiterer Text. Hintergrund wie bisher (Aurora, Sterne, Orb).
+const SatzSzene: React.FC<{ satz: string }> = ({ satz }) => {
+  const rein = satz.replace(/\*/g, '');
+  const lang = Math.max(...rein.split(/\s+/).map((w) => w.length)) > 11;
+  const g = rein.length > 70 ? 92 : rein.length > 48 ? 106 : 124;
+  const groesse = lang ? Math.min(g, 100) : g;
+  return (
+    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', alignItems: 'center', paddingBottom: 200 }}>
+      <Woerter
+        text={satz}
+        start={0}
+        statisch
+        style={{ fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}
+        hlStyle={{ fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round(groesse * 1.12) }}
+      />
+    </div>
+  );
+};
+
 // ---------- Komposition ----------
 // Der Stempel-Ton schlägt etwa 0,25 s nach seinem Start an; mit 8 Bildern Versatz fällt der Anschlag
 // auf Bild 16 der Urteil-Szene, wo der Stempel im Bild aufsetzt (spring ab Bild 10 erreicht dort 1).
@@ -589,7 +612,8 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
   const d = p.szenen ?? STANDARD_SZENEN;
   const starts = d.reduce<number[]>((acc, x, i) => [...acc, i === 0 ? 0 : acc[i - 1] + d[i - 1]], []);
   const gesamt = d.reduce((a, b) => a + b, 0);
-  const teile: React.ReactNode[] = [
+  const einSatz = p.format === 'ein-satz';
+  const teile: React.ReactNode[] = einSatz ? [] : [
     <Hook p={p} />,
     <Zitat p={p} />,
     <TextSzene etikett={p.etiketten?.[1] || 'Was das heißt'} text={p.gemeint} farbe={p.modus === 'sterne' ? C.teilweise : undefined} />,
@@ -606,10 +630,10 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
       {p.musik ? (
         <Audio
           src={staticFile(p.musik)}
-          volume={(f) => (p.musikLautstaerke ?? 0.11) * interpolate(f, [0, 12, gesamt - 24, gesamt], [0, 1, 1, 0], clamp)}
+          volume={(f) => (p.musikLautstaerke ?? 0.11) * (einSatz ? interpolate(f, [gesamt - 9, gesamt], [1, 0], clamp) : interpolate(f, [0, 12, gesamt - 24, gesamt], [0, 1, 1, 0], clamp))}
         />
       ) : null}
-      {p.stempel ? (
+      {p.stempel && !einSatz ? (
         <Sequence from={starts[4] + STEMPEL_AB} durationInFrames={45}>
           <Audio src={staticFile(p.stempel)} volume={0.35} />
         </Sequence>
@@ -621,6 +645,7 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
             </Sequence>
           ))
         : null}
+      {einSatz ? <SatzSzene satz={p.satz || p.hook} /> : null}
       {teile.map((t, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={d[i]}>
           <Szene dauer={d[i]} sofort={i === 0}>
