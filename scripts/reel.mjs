@@ -9,6 +9,8 @@ import { renderMedia, renderStill, selectComposition } from '@remotion/renderer'
 const FPS = 30;
 const MIN = [45, 110, 60, 150, 54, 66, 66]; // Mindestlänge je Szene in Bildern
 const MIN_STERNE = [45, 72, 45, 45, 54, 45, 60]; // seit 29.11.: kurzes Sterne-Format
+const MIN_SATZ = [1, 1, 1, 1, 1, 1, 1]; // seit 11.12.: Ein-Satz-Format, Länge folgt nur der Stimme (kein Leerlauf)
+const ZIEL_SEK = 15; // Regel Deniz 11.12.: Reels unter 15 Sekunden
 const bank = JSON.parse(fs.readFileSync('bank/zitate.json', 'utf8'));
 const wunsch = (process.env.EINTRAG_ID || '').trim();
 // Seit 08.12.: drei Zeitpläne am Tag, weil GitHub geplante Läufe oft 9 bis 13 Stunden zu spät startet (07.12.: 20:54 Berlin).
@@ -88,7 +90,9 @@ const ton = teile.map((t, i) => {
   const naechster = i + 1 < teile.length ? Math.max(0, zeit(pos[i + 1]) - VOR) : ende + 0.25;
   return { start, ende: Math.min(naechster, sprechEnde(i) + NACH) };
 });
-const szenen = ton.map((t, i) => Math.max((eintrag.modus === 'sterne' ? MIN_STERNE : MIN)[i], Math.ceil((t.ende - t.start) * FPS) + 2));
+const einSatz = eintrag.format === 'ein-satz';
+const mins = einSatz ? MIN_SATZ : eintrag.modus === 'sterne' ? MIN_STERNE : MIN;
+const szenen = ton.map((t, i) => Math.max(mins[i], Math.ceil((t.ende - t.start) * FPS) + (einSatz ? 0 : 2)));
 // Ab wann das „Aber/Nur“ in Szene 4 gesprochen wird
 const s4 = teile[3];
 const m = s4.search(/\b(Aber|Doch)\b|\bNur\b/); // seit 27.11.: gesprochen ohne Doppelpunkt („Aber nur …“)
@@ -100,6 +104,7 @@ const props = {
   fakt_quelle: eintrag.fakt_quelle, aber: eintrag.aber, urteil: eintrag.urteil, tipp: eintrag.tipp, ende: eintrag.ende,
   szenen, audio: 'stimme.mp3', ton, aberAb, these: eintrag.these === true,
   modus: eintrag.modus, etiketten: eintrag.etiketten, karte: eintrag.karte,
+  format: eintrag.format, satz: eintrag.satz,
 };
 // Musikbett und Stempel-Ton (seit 28.11.): einmal mit Eleven Music bzw. ElevenLabs Sound Effects aus Deniz' Plan erzeugt,
 // liegen im Repo unter public/musik/ und public/ton/ (Herkunft in QUELLE.md). Das Bett wechselt nach der Position des
@@ -122,6 +127,9 @@ if (fs.existsSync(path.join(pub, 'ton/stempel.ogg'))) props.stempel = 'ton/stemp
 fs.writeFileSync('props.json', JSON.stringify(props, null, 1));
 console.log('Szenen (Bilder):', szenen.join(', '), '| Dauer:', (szenen.reduce((a, b) => a + b, 0) / FPS).toFixed(1), 's');
 
+const dauerPlan = szenen.reduce((a, b) => a + b, 0) / FPS;
+if (dauerPlan >= ZIEL_SEK) console.log(`WARNUNG: Reel ${dauerPlan.toFixed(1)} s, Ziel unter ${ZIEL_SEK} s (Regel 11.12.). Sprechtext kürzen.`);
+
 // 3) Rendern
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts') });
 const composition = await selectComposition({ serveUrl, id: 'Kopfsatz', inputProps: props });
@@ -134,6 +142,18 @@ try {
   console.log('Titelbild: out/titel.jpg');
 } catch (f) {
   console.log('Titelbild fehlt:', String(f).slice(0, 200));
+}
+// 4) Technische Prüfung (seit 11.12., Regeln von Deniz): Länge, volle Auflösung, Ton, Leerlauf am Anfang und Ende.
+// Meldet nur (Telegram-Text über n8n sieht es nicht), bricht nie ab. Ergebnis in out/pruefung.json und im Actions-Protokoll.
+try {
+  const { pruefeReel } = await import('./pruefe-reel.mjs');
+  const pr = pruefeReel('out/reel.mp4', { stimmeAb: zS[0] ?? 0, stimmeBis: ende, format: eintrag.format || eintrag.modus || 'standard' });
+  pr.id = eintrag.id;
+  fs.writeFileSync('out/pruefung.json', JSON.stringify(pr, null, 1));
+  console.log('PRUEFUNG:', pr.ok ? 'ok' : 'WARNUNG', JSON.stringify(pr));
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Prüfung ${eintrag.id}\n\n\`\`\`\n${JSON.stringify(pr, null, 1)}\n\`\`\`\n`);
+} catch (f) {
+  console.log('Prüfung nicht gelaufen:', String(f).slice(0, 200));
 }
 fs.appendFileSync(process.env.GITHUB_OUTPUT || '/dev/null', `fertig=ja\nid=${eintrag.id}\n`);
 console.log('Fertig:', eintrag.id);
