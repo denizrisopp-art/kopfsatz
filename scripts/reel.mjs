@@ -106,6 +106,23 @@ const props = {
   modus: eintrag.modus, etiketten: eintrag.etiketten, karte: eintrag.karte,
   format: eintrag.format, satz: eintrag.satz,
 };
+// Seit 13.12.: Sprechzeit je Wort des Ein-Satz-Satzes, damit das gerade gesprochene Wort sich hebt (Karaoke).
+// Wörter werden der Reihe nach im gesprochenen Text gesucht; nicht gefunden = null (Wort bleibt ruhig).
+if (einSatz) {
+  const norm = (w) => w.toLowerCase().replace(/[^a-zäöüß0-9']/g, '');
+  const satzWoerter = String(eintrag.satz || eintrag.hook).replace(/\*/g, ' ').split(/\s+/).filter(Boolean)
+    .reduce((acc, w) => { if (acc.length && /^[.,:;!?…]+$/.test(w)) acc[acc.length - 1] += w; else acc.push(w); return acc; }, []);
+  const sprech = [];
+  volltext.replace(/\S+/g, (w, at) => { sprech.push({ w: norm(w), at, len: w.length }); return w; });
+  let k = 0;
+  props.wortZeiten = satzWoerter.map((w) => {
+    const n = norm(w);
+    for (let j = k; j < Math.min(sprech.length, k + 4); j++) {
+      if (n && sprech[j].w === n) { k = j + 1; const a = sprech[j].at, e = a + sprech[j].len - 1; return { start: zS[a], ende: zE[Math.min(e, zE.length - 1)] }; }
+    }
+    return null;
+  });
+}
 // Musikbett und Stempel-Ton (seit 28.11.): einmal mit Eleven Music bzw. ElevenLabs Sound Effects aus Deniz' Plan erzeugt,
 // liegen im Repo unter public/musik/ und public/ton/ (Herkunft in QUELLE.md). Das Bett wechselt nach der Position des
 // Eintrags in der Bank. Die Lautstärke gleicht die Betten an: 0,11 bezogen auf ein Bett mit -18 LUFS (gemessen 28.11.).
