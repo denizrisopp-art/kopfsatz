@@ -46,6 +46,7 @@ export interface KopfsatzProps {
   modus?: 'sterne'; // seit 29.11.: Sterne-Format (Sternzeichen, Ranking, Mond) statt Studien-Check
   etiketten?: string[]; // Sterne: Etiketten für Szene 2, 3, 4, 6; Szene 2 leer = großes Anführungszeichen
   format?: 'ein-satz'; // seit 11.12. (Deniz): genau ein Satz im Bild, ganze Länge, kein Etikett, kein Logo, Ziel unter 15 s
+  wortZeiten?: ({ start: number; ende: number } | null)[]; // Ein-Satz: Sprechzeit je Wort des Satzes (Sekunden), aus reel.mjs
   satz?: string; // Ein-Satz-Format: der eine Satz im Bild (mit *Hervorhebung*); leer = hook
   karte?: { art: 'zeichen' | 'drei' | 'mond'; titel: string; unter?: string; zeilen?: string[]; phase?: number }; // Sterne: Szene 5
 }
@@ -586,21 +587,69 @@ const Karte: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
 // ---------- Ein-Satz-Format (seit 11.12., Regeln von Deniz) ----------
 // Genau ein Satz, groß, ab Bild 0 voll sichtbar (kein Einflug, kein Intro), steht bis zum letzten Bild.
 // Kein Etikett, kein Logo, kein weiterer Text. Hintergrund wie bisher (Aurora, Sterne, Orb).
-const SatzSzene: React.FC<{ satz: string }> = ({ satz }) => {
+const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zeiten?: ({ start: number; ende: number } | null)[] }> = ({ satz, grenzen, gesamt, zeiten }) => {
+  // Seit 13.12.: belebt wie die alten Szenen, ohne zweiten Text. Der Satz steht ab Bild 0 voll da (Hook, Titelbild),
+  // dann: Akzentlinie zieht ein, das gerade gesprochene Wort hebt sich (Karaoke), langsamer Push-in mit Drift,
+  // an jedem Sprechteil ein kleiner Impuls (Satz federt, Linie läuft neu), der Orb wandert wie bisher mit.
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const rein = satz.replace(/\*/g, '');
   const lang = Math.max(...rein.split(/\s+/).map((w) => w.length)) > 11;
   const g = rein.length > 70 ? 92 : rein.length > 48 ? 106 : 124;
   const groesse = lang ? Math.min(g, 100) : g;
+  const woerter = zerlege(satz);
+  const t = f / fps;
+  const stoss = grenzen.slice(1).reduce((m, gr) => {
+    const d = f - gr;
+    return d < 0 || d > 24 ? m : Math.max(m, Math.sin((d / 24) * Math.PI) * (1 - d / 24));
+  }, 0);
+  const zoom = interpolate(f, [0, gesamt], [1, 1.06]) + stoss * 0.025;
+  const driftX = Math.sin(f / 55) * 10;
+  const driftY = interpolate(f, [0, gesamt], [0, -36]) + Math.cos(f / 47) * 6;
+  const kipp = Math.sin(f / 70) * 1.6;
+  const strich = interpolate(f, [4, 30], [0, 1], { ...clamp, easing: ease });
+  const letzte = [0, ...grenzen.slice(1)].filter((gr) => f >= gr).pop() ?? 0;
+  const lauf = interpolate(f - letzte, [0, 22], [0, 1], { ...clamp, easing: ease });
+  const glanz = interpolate(f - letzte, [0, 26], [-30, 130], clamp);
   return (
-    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', alignItems: 'center', paddingBottom: 200 }}>
-      <Woerter
-        text={satz}
-        start={0}
-        statisch
-        style={{ fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}
-        hlStyle={{ fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round(groesse * 1.12) }}
-      />
+    <>
+    <AbsoluteFill style={{ background: `radial-gradient(circle at 40% 42%, rgba(164,147,255,${0.22 * stoss}) 0%, transparent 55%)` }} />
+    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: 200, perspective: 1600 }}>
+      <div style={{ transform: `translate(${driftX}px, ${driftY}px) scale(${zoom}) rotateY(${kipp}deg)`, transformOrigin: '30% 50%' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.26em', fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}>
+          {woerter.map((w, i) => {
+            const z = zeiten?.[i];
+            const an = z ? interpolate(t, [z.start - 0.05, z.start + 0.08, z.ende + 0.05, z.ende + 0.3], [0, 1, 1, 0], clamp) : 0;
+            const hlPuls = w.hl ? 0.5 + 0.5 * Math.sin(f / 9) : 0;
+            // Welle durch den Satz an jedem Sprechteil ab Teil 3 (dann ist der Satz gesprochen)
+            const welle = grenzen.slice(2).reduce((m, gr) => {
+              const d = f - gr - i * 2;
+              return d < 0 || d > 16 ? m : Math.max(m, Math.sin((d / 16) * Math.PI));
+            }, 0);
+            return (
+              <span
+                key={i}
+                style={{
+                  display: 'inline-block',
+                  transform: `translateY(${-an * 12 - welle * 22}px) scale(${1 + an * 0.08 + welle * 0.04})`,
+                  opacity: 1 - welle * 0.3,
+                  filter: welle > 0.05 ? `blur(${welle * 3}px)` : undefined,
+                  ...(an > 0.05 && !w.hl ? { color: `rgba(${Math.round(245 - an * 81)},${Math.round(241 - an * 94)},${Math.round(234 + an * 21)},1)` } : {}),
+                  textShadow: an > 0 ? `0 0 ${28 * an}px rgba(164,147,255,${0.55 * an})` : w.hl ? `0 0 ${18 + hlPuls * 18}px rgba(164,147,255,${0.25 + hlPuls * 0.2})` : undefined,
+                  ...(w.hl ? { color: C.akzent, fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round(groesse * 1.12) } : {}),
+                }}
+              >
+                {w.w}
+              </span>
+            );
+          })}
+        </div>
+        <div style={{ marginTop: 36, height: 8, width: 420 * strich * (0.55 + 0.45 * lauf), borderRadius: 4, overflow: 'hidden', background: `linear-gradient(90deg, ${C.akzent}, ${C.koralle})`, position: 'relative' }}>
+          <div style={{ position: 'absolute', top: 0, bottom: 0, left: `${glanz}%`, width: '28%', background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.85), transparent)' }} />
+        </div>
+      </div>
     </div>
+    </>
   );
 };
 
@@ -645,7 +694,7 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
             </Sequence>
           ))
         : null}
-      {einSatz ? <SatzSzene satz={p.satz || p.hook} /> : null}
+      {einSatz ? <SatzSzene satz={p.satz || p.hook} grenzen={starts} gesamt={gesamt} zeiten={p.wortZeiten} /> : null}
       {teile.map((t, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={d[i]}>
           <Szene dauer={d[i]} sofort={i === 0}>
