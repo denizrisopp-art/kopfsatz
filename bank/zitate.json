@@ -2285,7 +2285,7 @@
    "Dann spart ihr Zeit.",
    "Schick das deiner Waage."
   ],
-  "caption": "Waage Sternzeichen: Deine Waage mag dein Outfit. Hätte aber noch eine Idee.\n\nWas jede Waage denkt, aber nie sagt.\nSieht sofort, was nicht passt. Aber sie macht alles schöner.\n\nTrifft das zu oder übertrieben?\n\nSchick das deiner Waage.",
+  "caption": "Waage Sternzeichen: Deine Waage mag dein Outfit. Hätte aber noch eine Idee.\n\nWas jede Waage denkt, aber nie sagt.\nSieht sofort, was nicht passt. Aber sie macht alles schöner.\n\nTrifft das zu oder übertrieben?\n\nSchick das deiner Waage.\n\nMorgen: Was der Löwe denkt, aber nie sagt.",
   "hashtags": "#sternzeichen #waagesternzeichen #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
@@ -2294,6 +2294,60 @@
   "eingeplant_am": "2026-12-06",
   "format": "ein-satz",
   "satz": "Deine *Waage* mag dein Outfit. Hätte aber noch eine Idee.",
+  "variante": "ein_satz"
+ },
+ {
+  "id": "2026-12-26-loewe-kopfsatz-2",
+  "modus": "sterne",
+  "serie": "Der Kopfsatz von Waage",
+  "hook": "Dein *Löwe* will kein Foto. Außer das gute.",
+  "hook_alt": "Dein Löwe will kein Foto. Außer das gute.",
+  "zitat": "Was jeder *Löwe* denkt, aber nie sagt.",
+  "autor": "jede Waage",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Dann noch eins. Von links.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber er strahlt für alle mit.",
+  "urteil": "teilweise",
+  "tipp": "Sag ihm, dass er gut aussieht. Er glaubt's dir sofort.",
+  "ende": "Schick das deinem *Löwen*.",
+  "etiketten": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Löwe",
+   "unter": "Feuerzeichen · 23.07. bis 23.08."
+  },
+  "sprechtext": [
+   "Dein Löwe will kein Foto.",
+   "Außer das gute.",
+   "Dann noch eins. Von links.",
+   "Aber er strahlt für alle mit.",
+   "Sag ihm, dass er gut aussieht.",
+   "Er glaubt's dir sofort.",
+   "Schick das deinem Löwen."
+  ],
+  "caption": "Löwe Sternzeichen: Dein Löwe will kein Foto. Außer das gute.\n\nWas jeder Löwe denkt, aber nie sagt.\nDann noch eins. Von links. Aber er strahlt für alle mit.\n\nTrifft das zu oder übertrieben?\n\nSchick das deinem Löwen.",
+  "hashtags": "#sternzeichen #löwe #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-13",
+  "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Löwe. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
+  "eingeplant_am": "2026-12-06",
+  "format": "ein-satz",
+  "satz": "Dein *Löwe* will kein Foto. Außer das gute.",
   "variante": "ein_satz"
  }
 ]
