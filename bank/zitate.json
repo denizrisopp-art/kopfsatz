@@ -1685,8 +1685,9 @@
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Zwillinge. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "variante": "ein_satz",
-  "format": "ein-satz",
-  "satz": "Dein *Zwilling* googelt nur kurz was. Seit drei Stunden."
+  "format": "szenen",
+  "satz": "Dein *Zwilling* googelt nur kurz was. Seit drei Stunden.",
+  "caption_tiktok": "Zwillinge Sternzeichen: Dein Zwilling googelt nur kurz was. Seit drei Stunden.\nTrifft das zu? Ja oder nein.\nSchick das deinem Zwilling.\n#sternzeichen #zwillinge #astrologie #horoskop"
  },
  {
   "id": "2026-12-15-drei-nie-sorry",
@@ -1741,9 +1742,10 @@
   "status": "geprueft",
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „3 Sternzeichen, die …“. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Du kennst *einen*, der nie Sorry sagt.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Sternzeichen Ranking: 3 Sternzeichen, die nie Sorry sagen.\nWelches Zeichen fehlt? Nur ein Wort.\nSchick das dem, der dir noch eins schuldet.\n#sternzeichen #astrologie #horoskop #sternzeichenhumor"
  },
  {
   "id": "2026-12-16-drei-zerdenken",
@@ -1798,9 +1800,10 @@
   "status": "geprueft",
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „3 Sternzeichen, die …“. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Du kennst *einen*, der alles zerdenkt.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Sternzeichen Ranking: 3 Sternzeichen, die alles zerdenken.\nWelches Zeichen fehlt? Nur ein Wort.\nSchick das dem, der gerade wieder grübelt.\n#sternzeichen #astrologie #horoskop #sternzeichenhumor"
  },
  {
   "id": "2026-12-17-drei-geschenke",
@@ -1855,9 +1858,10 @@
   "status": "geprueft",
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „3 Sternzeichen, die …“. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Du kennst *einen*, der Geschenke in letzter Minute kauft.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Sternzeichen Ranking: 3 Sternzeichen, die Geschenke in letzter Minute kaufen.\nWelches Zeichen fehlt? Nur ein Wort.\nSchick das dem, der noch nichts hat.\n#sternzeichen #astrologie #horoskop #sternzeichenhumor"
  },
  {
   "id": "2026-12-18-drei-mitlesen",
@@ -1912,9 +1916,10 @@
   "status": "geprueft",
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „3 Sternzeichen, die …“. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Du kennst *einen*, der im Gruppenchat nur mitliest.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Sternzeichen Ranking: 3 Sternzeichen, die im Gruppenchat nur mitlesen.\nWelches Zeichen fehlt? Nur ein Wort.\nSchick das in den Gruppenchat.\n#sternzeichen #astrologie #horoskop #sternzeichenhumor"
  },
  {
   "id": "2026-12-19-drei-bestellen",
@@ -1969,9 +1974,10 @@
   "status": "geprueft",
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „3 Sternzeichen, die …“. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Du kennst *einen*, der beim Bestellen ewig braucht.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Sternzeichen Ranking: 3 Sternzeichen, die beim Bestellen ewig brauchen.\nWelches Zeichen fehlt? Nur ein Wort.\nSchick das dem, der immer als Letzter bestellt.\n#sternzeichen #astrologie #horoskop #sternzeichenhumor"
  },
  {
   "id": "2026-12-20-schuetze-kopfsatz-2",
@@ -2023,9 +2029,10 @@
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Schütze. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "eingeplant_am": "2026-11-30",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Dein *Schütze* sagt Ja zum Trip, bevor du fertig erzählt hast.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Schütze Sternzeichen: Dein Schütze sagt Ja zum Trip, bevor du fertig erzählt hast.\nTrifft das zu? Ja oder nein.\nSchick das deinem Schützen.\n#sternzeichen #schütze #astrologie #horoskop"
  },
  {
   "id": "2026-12-21-steinbock-kopfsatz-2",
@@ -2077,9 +2084,10 @@
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Steinbock. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "eingeplant_am": "2026-12-10",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Dein *Steinbock* hat Urlaub. Und checkt trotzdem Mails.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Steinbock Sternzeichen: Dein Steinbock hat Urlaub. Und checkt trotzdem Mails.\nTrifft das zu? Ja oder nein.\nSchick das deinem Steinbock.\n#sternzeichen #steinbock #astrologie #horoskop"
  },
  {
   "id": "2026-12-22-skorpion-kopfsatz-2",
@@ -2131,9 +2139,10 @@
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Skorpion. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "eingeplant_am": "2026-12-02",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Dein *Skorpion* hat deine Story gesehen. Sagt aber nichts.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Skorpion Sternzeichen: Dein Skorpion hat deine Story gesehen. Sagt aber nichts.\nTrifft das zu? Ja oder nein.\nSchick das deinem Skorpion.\n#sternzeichen #skorpion #astrologie #horoskop"
  },
  {
   "id": "2026-12-23-jungfrau-kopfsatz-2",
@@ -2185,9 +2194,10 @@
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Jungfrau. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "eingeplant_am": "2026-12-05",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Deine *Jungfrau* räumt bei dir auf. Während du noch redest.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Jungfrau Sternzeichen: Deine Jungfrau räumt bei dir auf. Während du noch redest.\nTrifft das zu? Ja oder nein.\nSchick das deiner Jungfrau.\n#sternzeichen #jungfrausternzeichen #astrologie #horoskop"
  },
  {
   "id": "2026-12-24-krebs-kopfsatz-2",
@@ -2239,9 +2249,10 @@
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Krebs. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "eingeplant_am": "2026-12-08",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Dein *Krebs* weint schon beim ersten Weihnachtslied.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Krebs Sternzeichen: Dein Krebs weint schon beim ersten Weihnachtslied.\nTrifft das zu? Ja oder nein.\nSchick das deinem Krebs.\n#sternzeichen #krebssternzeichen #astrologie #horoskop"
  },
  {
   "id": "2026-12-25-waage-kopfsatz-2",
@@ -2293,9 +2304,10 @@
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Waage. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "eingeplant_am": "2026-12-06",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Deine *Waage* mag dein Outfit. Hätte aber noch eine Idee.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Waage Sternzeichen: Deine Waage mag dein Outfit. Hätte aber noch eine Idee.\nTrifft das zu? Ja oder nein.\nSchick das deiner Waage.\n#sternzeichen #waagesternzeichen #astrologie #horoskop"
  },
  {
   "id": "2026-12-26-loewe-kopfsatz-2",
@@ -2347,8 +2359,9 @@
   "geprueft_am": "2026-12-13",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Löwe. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "eingeplant_am": "2026-12-06",
-  "format": "ein-satz",
+  "format": "szenen",
   "satz": "Dein *Löwe* will kein Foto. Außer das gute.",
-  "variante": "ein_satz"
+  "variante": "ein_satz",
+  "caption_tiktok": "Löwe Sternzeichen: Dein Löwe will kein Foto. Außer das gute.\nTrifft das zu? Ja oder nein.\nSchick das deinem Löwen.\n#sternzeichen #löwe #astrologie #horoskop"
  }
 ]

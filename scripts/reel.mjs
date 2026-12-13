@@ -90,7 +90,8 @@ const ton = teile.map((t, i) => {
   const naechster = i + 1 < teile.length ? Math.max(0, zeit(pos[i + 1]) - VOR) : ende + 0.25;
   return { start, ende: Math.min(naechster, sprechEnde(i) + NACH) };
 });
-const einSatz = eintrag.format === 'ein-satz';
+// Seit 14.12. (Deniz 13.12.): Format „szenen“ = wechselnde Szenen je Sprechteil, gleiche Längenregeln wie ein-satz.
+const einSatz = eintrag.format === 'ein-satz' || eintrag.format === 'szenen';
 const mins = einSatz ? MIN_SATZ : eintrag.modus === 'sterne' ? MIN_STERNE : MIN;
 const szenen = ton.map((t, i) => Math.max(mins[i], Math.ceil((t.ende - t.start) * FPS) + (einSatz ? 0 : 2)));
 // Ab wann das „Aber/Nur“ in Szene 4 gesprochen wird
@@ -98,6 +99,57 @@ const s4 = teile[3];
 const m = s4.search(/\b(Aber|Doch)\b|\bNur\b/); // seit 27.11.: gesprochen ohne Doppelpunkt („Aber nur …“)
 const aberAb = m > 0 ? Math.max(40, Math.round((zeit(pos[3] + m) - ton[3].start) * FPS) - 4) : 112;
 
+const ZEICHEN = ['Widder', 'Stier', 'Zwillinge', 'Zwilling', 'Krebs', 'Löwe', 'Löwen', 'Jungfrau', 'Waage', 'Skorpion', 'Schütze', 'Schützen', 'Steinbock', 'Wassermann', 'Fische', 'Fisch'];
+const ZEICHEN_RE = new RegExp(`(?<![*\\p{L}])(${ZEICHEN.join('|')})(?![*\\p{L}])`, 'gu');
+const hebeZeichen = (t) => String(t).replace(ZEICHEN_RE, '*$1*');
+// Follow-Grund im Bild (Flocke 13.12.: gehört ins Video, nicht nur in die Caption), nicht gesprochen.
+// Wechselt nach Tag: gerade = „Morgen: …“ (nächster geprüfter Eintrag), ungerade = Serien-Versprechen.
+function folgeGrund(e) {
+  const tag = Number(String(e.id).slice(8, 10)) || 0;
+  const naechster = bank.filter((x) => x.status === 'geprueft' && x.id > e.id).sort((a, b) => a.id.localeCompare(b.id))[0];
+  if (tag % 2 === 0 && naechster) {
+    if (naechster.karte?.art === 'zeichen') return `Morgen: ${naechster.karte.titel}`;
+    if (naechster.karte?.art === 'drei') return 'Morgen: neues Ranking';
+  }
+  return 'Folgen: jeden Tag ein Zeichen';
+}
+function szenenPlan(e, teile) {
+  const norm = (x) => String(x).toLowerCase().replace(/\*/g, '').replace(/[^a-zäöüß0-9]/g, '');
+  const satz = String(e.satz || e.hook);
+  let h = 0, acc = '';
+  while (h < teile.length - 2) { acc += norm(teile[h]); h++; if (acc.length >= norm(satz).length) break; }
+  const plan = [{ art: 'hook', teile: h, text: satz }];
+  const letzte = teile.length - 1;
+  const zeilen = e.karte?.art === 'drei' ? e.karte.zeilen || [] : [];
+  let platz = zeilen.length || 3;
+  const reihe = ['typisch', 'karte', 'tipp'];
+  const hl = (satz.match(/\*([^*]+)\*/) || [])[1];
+  const zeichenName = hl && ZEICHEN.includes(hl) ? hl : e.karte?.art === 'zeichen' ? e.karte.titel : '';
+  let r = 0, nachAber = false;
+  for (let i = h; i < teile.length; i++) {
+    const t = teile[i].trim();
+    if (i === letzte) { plan.push({ art: 'ende', teile: 1, text: hebeZeichen(t), etikett: folgeGrund(e) }); continue; }
+    const name = (t.match(/^(?:Und\s+)?([\p{L}]+)\./u) || [])[1];
+    if (zeilen.length && name && ZEICHEN.includes(name)) {
+      const rest = t.replace(/^(?:Und\s+)?[\p{L}]+\.\s*/u, '');
+      if (!rest && i + 1 < letzte) { plan.push({ art: 'platz', teile: 2, titel: name, nr: platz--, text: teile[i + 1].trim() }); i++; }
+      else plan.push({ art: 'platz', teile: 1, titel: name, nr: platz--, text: rest });
+      continue;
+    }
+    if (/^(Aber|Doch)\b/.test(t)) { plan.push({ art: 'aber', teile: 1, text: hebeZeichen(t.replace(/^(Aber|Doch)\s+/, '')), etikett: t.split(/\s+/)[0] }); nachAber = true; continue; }
+    let art = reihe[Math.min(r, reihe.length - 1)];
+    if (nachAber && art === 'typisch') art = 'karte';
+    r = reihe.indexOf(art) + 1;
+    const b = { art, teile: 1, text: hebeZeichen(t) };
+    if (art === 'typisch' && zeichenName) b.etikett = `Typisch ${zeichenName}`;
+    if (art === 'karte') {
+      if (e.karte?.art === 'zeichen') { b.titel = e.karte.titel; b.unter = e.karte.unter; }
+      else b.art = 'tipp';
+    }
+    plan.push(b);
+  }
+  return plan;
+}
 const props = {
   serie: eintrag.serie, hook: eintrag.hook, zitat: eintrag.zitat, autor: eintrag.autor, jahr: String(eintrag.jahr ?? ''), werk: eintrag.werk || '',
   gemeint: eintrag.gemeint, fakt_zahl: Number(eintrag.fakt_zahl), fakt_einheit: eintrag.fakt_einheit, fakt_text: eintrag.fakt_text,
@@ -123,6 +175,9 @@ if (einSatz) {
     return null;
   });
 }
+// Seit 14.12.: Szenenplan für das Format „szenen“. Jede Szene zeigt den gerade gesprochenen Teil.
+// Hook = die ersten Sprechteile, die zusammen den Satz (satz bzw. hook) ergeben; er steht ab Bild 0 voll da.
+if (eintrag.format === 'szenen') props.szenenPlan = szenenPlan(eintrag, teile);
 // Musikbett und Stempel-Ton (seit 28.11.): einmal mit Eleven Music bzw. ElevenLabs Sound Effects aus Deniz' Plan erzeugt,
 // liegen im Repo unter public/musik/ und public/ton/ (Herkunft in QUELLE.md). Das Bett wechselt nach der Position des
 // Eintrags in der Bank. Die Lautstärke gleicht die Betten an: 0,11 bezogen auf ein Bett mit -18 LUFS (gemessen 28.11.).
