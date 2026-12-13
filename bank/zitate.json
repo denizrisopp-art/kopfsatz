@@ -1627,12 +1627,13 @@
   "caption": "Fische Sternzeichen: Dein Fisch hört dir zu. Er ist nur kurz woanders.\n\nWas jeder Fisch denkt, aber nie sagt.\nWeint bei Werbung. Aber er spürt sofort, wie's dir geht.\n\nTrifft das zu oder übertrieben?\n\nSchick das deinem Fisch.\n\nMorgen: Was der Zwilling denkt, aber nie sagt.",
   "hashtags": "#sternzeichen #fische #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-12",
   "notiz": "Serie „Der Kopfsatz von …“, Sternzeichen Fische. Ein-Satz-Format (Deniz' Regeln vom 11.12., Handbuch 6c, REGELN-REICHWEITE.md): genau ein Satz im Bild, Teilen-Impuls im ersten gesprochenen Satz, unter 15 s; Kommentar-Frage und Ankündigung in der Caption. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "variante": "ein_satz",
   "format": "ein-satz",
-  "satz": "Dein *Fisch* hört dir zu. Er ist nur kurz woanders."
+  "satz": "Dein *Fisch* hört dir zu. Er ist nur kurz woanders.",
+  "eingeplant_am": "2026-12-13"
  },
  {
   "id": "2026-12-14-zwillinge-kopfsatz-2",
