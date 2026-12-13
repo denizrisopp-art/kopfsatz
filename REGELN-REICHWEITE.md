@@ -13,13 +13,32 @@ nächsten Beitrags bleiben, aber in der Caption bzw. kurz gesprochen, nicht als 
    Die Caption behält die Zeile „Schick das deinem [Sternzeichen].“
 2. **Durchsehen sichern.** Hook ab Sekunde 0, der Satz kommt ohne Vorspann. Ziel unter 15 Sekunden. Kein Intro,
    keine Leerlauf-Frames am Anfang oder Ende.
-3. **Text im Bild minimal.** Genau ein Satz, groß und gut lesbar. Kein zusätzlicher Text (kein Etikett, kein Logo),
-   keine Ränder, volle Auflösung 1080 × 1920, kein Wasserzeichen.
+3. **Wechselnde Szenen (seit 14.12.2026, Deniz 13.12.: ersetzt „genau ein Satz im Bild“).** Jede Szene zeigt genau den
+   Sprechteil, der gerade läuft, groß und lesbar: Hook (ab Bild 0 voll da), „Typisch <Zeichen>“, „Aber …“, Zeichen-Karte bzw.
+   Platz 3/2/1 beim Ranking, „So klappt's“, Schluss „Schick das …“ mit Logo und Follow-Grund. Rund 1,2 bis 2 s pro Bild,
+   jeder Schnitt bringt neue Information. Text nur in der sicheren Zone (oben 220, unten 420, rechts 140 px frei).
+   Keine Ränder, volle Auflösung 1080 × 1920, kein Wasserzeichen. Die letzten 6 Bilder zeigen wieder den Hook (Loop).
 4. **Ton.** Weiterhin Original-Audio (eigene Sprechspur, kein fremder Sound). KI-Kennzeichnung bleibt in der Bio.
 5. **Auswertung.** Shares und Saves stehen in jeder Auswertung an erster Stelle, vor Views. Hat ein Reel nach
    48 Stunden 0 Shares, steht kurz in der Auswertung, warum der Satz nicht teilbar war, und die nächsten Sätze werden angepasst.
 
+## Ergänzung 13.12.2026 (Recherche und Flocke)
+
+- **Sends vor allem anderen.** Instagram nennt für Reels Wiedergabezeit, Likes pro Reichweite und Sends pro Reichweite
+  (Mosseri, laut Flocke; Saves sind nicht in den Top 3). Darum: Zeichen bzw. Person in Sekunde 1, Neugier in der Behauptung,
+  nicht im Zeichen („Dein Stier würde nie zugeben, dass …“ statt „Dieses Sternzeichen …“).
+- **Twist früh.** Das „Aber …“ steht spätestens bei Sekunde 8.
+- **Follow-Grund im Bild** (Schluss-Szene, nicht gesprochen): an geraden Tagen „Morgen: <nächstes Zeichen>“, sonst
+  „Folgen: jeden Tag ein Zeichen“. Kommentar-Frage bleibt in der Caption.
+- **Caption:** erste Zeile Suchtext „<Zeichen> Sternzeichen: <Hook>“, dann 3 bis 5 konkrete Hashtags.
+- **Trial Reels:** über die API möglich (`trial_params`), Instagram schaltet sie aber erst ab etwa 1.000 Followern frei;
+  bei uns kommen ohnehin über 99 % der Views von Nicht-Followern. Ab 1.000 Followern neu prüfen.
+
 ## Technische Umsetzung im Repo
+
+- **Seit 14.12.:** Bank-Eintrag mit `"format": "szenen"`: `reel.mjs` baut daraus den Szenenplan (`szenenPlan` in den Props),
+  die Vorlage zeigt je Sprechteil eine eigene Szene. Ohne Änderung an n8n und an der Bank-Struktur (7 Sprechteile).
+  `"ein-satz"` bleibt als Rückfall möglich.
 
 - Bank-Eintrag mit `"format": "ein-satz"` und `"satz": "…"` (leer = `hook`): Vorlage zeigt ab Bild 0 bis zum letzten Bild
   nur diesen einen Satz, ohne Etikett, Logo, Stempel oder Einflug. Die Länge folgt nur der Stimme (keine Mindestlängen je Szene).

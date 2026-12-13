@@ -45,7 +45,8 @@ export interface KopfsatzProps {
   these?: boolean; // Serie 2: These in eigenen Worten statt wörtlichem Zitat (keine Anführungszeichen)
   modus?: 'sterne'; // seit 29.11.: Sterne-Format (Sternzeichen, Ranking, Mond) statt Studien-Check
   etiketten?: string[]; // Sterne: Etiketten für Szene 2, 3, 4, 6; Szene 2 leer = großes Anführungszeichen
-  format?: 'ein-satz'; // seit 11.12. (Deniz): genau ein Satz im Bild, ganze Länge, kein Etikett, kein Logo, Ziel unter 15 s
+  format?: 'ein-satz' | 'szenen'; // szenen: seit 14.12. wechselnde Szenen je Sprechteil, unter 15 s (szenenPlan aus reel.mjs)
+  szenenPlan?: SzenenBild[]; // seit 11.12. (Deniz): genau ein Satz im Bild, ganze Länge, kein Etikett, kein Logo, Ziel unter 15 s
   wortZeiten?: ({ start: number; ende: number } | null)[]; // Ein-Satz: Sprechzeit je Wort des Satzes (Sekunden), aus reel.mjs
   satz?: string; // Ein-Satz-Format: der eine Satz im Bild (mit *Hervorhebung*); leer = hook
   karte?: { art: 'zeichen' | 'drei' | 'mond'; titel: string; unter?: string; zeilen?: string[]; phase?: number }; // Sterne: Szene 5
@@ -80,13 +81,14 @@ const Woerter: React.FC<{
   statisch?: boolean;
   hlStyle?: React.CSSProperties;
   style?: React.CSSProperties;
-}> = ({ text, start, stagger = 3, statisch, hlStyle, style }) => {
+  dauer?: number;
+}> = ({ text, start, stagger = 3, statisch, hlStyle, style, dauer = 16 }) => {
   const f = useCurrentFrame();
   const woerter = zerlege(text);
   return (
     <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.26em', ...style }}>
       {woerter.map((x, i) => {
-        const p = statisch ? 1 : interpolate(f - start - i * stagger, [0, 16], [0, 1], { ...clamp, easing: ease });
+        const p = statisch ? 1 : interpolate(f - start - i * stagger, [0, dauer], [0, 1], { ...clamp, easing: ease });
         return (
           <span
             key={i}
@@ -653,6 +655,209 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
   );
 };
 
+// ---------- Szenen-Format (seit 14.12., Deniz 13.12.: wechselnde Szenen wie früher, Hook ab Bild 0, unter 15 s) ----------
+// Jede Szene zeigt genau das, was gerade gesprochen wird (Bild und Ton laufen synchron, auch ohne Ton lesbar).
+// Der Plan kommt aus reel.mjs (szenenPlan): Hook (Karaoke, ab Bild 0 voll da), dann je Sprechteil eine eigene Szene
+// mit eigenem Aufbau: Typisch, Aber, Zeichen-Karte, Platz (Ranking), Tipp, Ende. Harte, schnelle Schnitte (Punch-in),
+// letzte Bilder blenden zurück auf den Hook (Loop für TikTok/Rewatch).
+export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'tipp' | 'ende';
+export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number }
+
+const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.ReactNode }> = ({ dauer, sofort, children }) => {
+  const f = useCurrentFrame();
+  const rein = sofort ? 1 : interpolate(f, [0, 5], [0, 1], { ...clamp, easing: ease });
+  const raus = interpolate(f, [dauer - 3, dauer], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
+  const punch = sofort ? 1 : interpolate(f, [0, 9], [1.09, 1], { ...clamp, easing: ease });
+  const drift = interpolate(f, [0, dauer], [1, 1.03]);
+  return (
+    <AbsoluteFill style={{ opacity: Math.min(rein, 1 - raus), transform: `scale(${punch * drift + raus * 0.03})`, filter: raus > 0.05 ? `blur(${raus * 8}px)` : undefined }}>
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+// Großer Zeichenname als ruhige Kulisse hinter dem Text (Bildwechsel ohne zusätzlichen Lesetext)
+const Kulisse: React.FC<{ text: string; top?: number }> = ({ text, top = 1180 }) => {
+  const f = useCurrentFrame();
+  return (
+    <div style={{ position: 'absolute', left: -40, right: -40, top, textAlign: 'center', fontFamily: SERIF, fontStyle: 'italic', fontSize: text.length > 8 ? 230 : 300, lineHeight: 1, color: 'transparent', WebkitTextStroke: '2px rgba(164,147,255,0.28)', transform: `translateX(${interpolate(f, [0, 60], [40, -20])}px)`, whiteSpace: 'nowrap' }}>
+      {text}
+    </div>
+  );
+};
+
+const GrossText: React.FC<{ text: string; start?: number; groesse?: number; serif?: boolean; mitte?: boolean; hlFarbe?: string }> = ({ text, start = 0, groesse, serif, mitte, hlFarbe = C.akzent }) => {
+  const n = text.replace(/\*/g, '').length;
+  const g = groesse ?? (n > 40 ? 84 : n > 26 ? 96 : 112);
+  return (
+    <Woerter
+      text={text}
+      start={start}
+      stagger={1}
+      dauer={9}
+      style={{
+        fontFamily: serif ? SERIF : SANS,
+        fontWeight: serif ? 400 : 800,
+        fontSize: serif ? g * 1.08 : g,
+        lineHeight: serif ? 1.04 : 1.05,
+        letterSpacing: serif ? '-0.01em' : '-0.035em',
+        color: C.text,
+        justifyContent: mitte ? 'center' : undefined,
+        textAlign: mitte ? 'center' : undefined,
+      }}
+      hlStyle={{ color: hlFarbe, fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round((serif ? g * 1.08 : g) * 1.1) }}
+    />
+  );
+};
+
+const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = ({ b, dauer, zeichen }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = spring({ frame: f - 2, fps, config: { damping: 13, stiffness: 150 } });
+  if (b.art === 'typisch')
+    return (
+      <>
+        <Kulisse text={zeichen} />
+        <Block top={600}>
+          <Etikett text={b.etikett || `Typisch ${zeichen}`} farbe={C.teilweise} />
+        </Block>
+        <Block top={730}>
+          <GrossText text={b.text} start={1} />
+        </Block>
+      </>
+    );
+  if (b.art === 'aber') {
+    const blitz = interpolate(f, [0, 3, 14], [0, 0.5, 0], clamp);
+    return (
+      <>
+        <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, rgba(255,122,92,${blitz}) 0%, transparent 60%)` }} />
+        <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 560, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 50 }}>
+          <Etikett text={b.etikett || 'Aber'} farbe={C.koralle} />
+          <GrossText text={b.text} start={2} serif mitte hlFarbe={C.koralle} />
+        </div>
+      </>
+    );
+  }
+  if (b.art === 'karte' || b.art === 'platz') {
+    const gold = C.teilweise;
+    const textStart = b.textAb ?? 4;
+    return (
+      <>
+        <div
+          style={{
+            position: 'absolute', left: LINKS, top: 520, width: BREITE, boxSizing: 'border-box', padding: '52px 56px 58px', borderRadius: 44,
+            background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.16)',
+            boxShadow: `0 30px 120px rgba(0,0,0,0.45), inset 0 0 90px ${gold}18`,
+            opacity: Math.min(1, s * 1.4), transform: `scale(${1.2 - 0.2 * s}) rotate(${(1 - s) * -5}deg)`,
+          }}
+        >
+          {b.art === 'platz' ? (
+            <div style={{ display: 'flex', alignItems: 'baseline', gap: 30 }}>
+              <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 150, lineHeight: 1, color: gold, letterSpacing: '-0.05em' }}>{b.nr}</span>
+              <span style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: (b.titel || '').length > 9 ? 112 : 136, lineHeight: 1, color: C.text }}>{b.titel}</span>
+            </div>
+          ) : (
+            <>
+              <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: (b.titel || '').length > 10 ? 118 : 148, lineHeight: 1, letterSpacing: '-0.02em', color: C.text }}>{b.titel}</div>
+              {b.unter ? <div style={{ marginTop: 22, fontFamily: SANS, fontWeight: 600, fontSize: 36, lineHeight: 1.25, color: gold }}>{b.unter}</div> : null}
+            </>
+          )}
+        </div>
+        {b.text ? (
+          <Block top={b.art === 'platz' ? 860 : 930}>
+            <GrossText text={b.text} start={textStart} groesse={88} />
+          </Block>
+        ) : null}
+      </>
+    );
+  }
+  if (b.art === 'tipp')
+    return (
+      <>
+        <Block top={600}>
+          <Etikett text={b.etikett || "So klappt's"} farbe={C.bestaetigt} />
+        </Block>
+        <Block top={730}>
+          <GrossText text={b.text} start={1} hlFarbe={C.bestaetigt} />
+        </Block>
+      </>
+    );
+  // ende
+  const logo = interpolate(f, [8, 20], [0, 1], { ...clamp, easing: ease });
+  return (
+    <>
+      <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 260, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 70 }}>
+        <GrossText text={b.text} start={0} serif mitte groesse={100} />
+        <div style={{ opacity: logo, transform: `translateY(${(1 - logo) * 16}px)`, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
+          {b.etikett ? <Etikett text={b.etikett} farbe={C.akzent} statisch /> : null}
+          <Marke />
+        </div>
+      </div>
+    </>
+  );
+};
+
+const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; gesamt: number }> = ({ p, starts, d, gesamt }) => {
+  const plan = p.szenenPlan ?? [];
+  const zeichen = p.karte?.art === 'zeichen' ? p.karte.titel : '';
+  let k = 0;
+  const gruppen = plan.map((b) => {
+    const von = k;
+    k += Math.max(1, b.teile);
+    const bis = Math.min(k, d.length);
+    const from = starts[von] ?? 0;
+    const dauer = (bis < d.length ? starts[bis] : gesamt) - from;
+    return { b, von, from, dauer };
+  });
+  const hook = gruppen[0];
+  const LOOP = 6; // letzte Bilder: zurück auf den Hook (nahtloser Neustart)
+  const loop = interpolate(useCurrentFrame(), [gesamt - LOOP, gesamt - 2], [0, 1], clamp);
+  return (
+    <>
+      {gruppen.map((g, i) =>
+        g.b.art === 'hook' ? (
+          <Sequence key={i} from={g.from} durationInFrames={g.dauer}>
+            <SchnellSzene dauer={g.dauer} sofort>
+              <SatzSzene satz={g.b.text} grenzen={starts.slice(g.von, g.von + g.b.teile).map((x) => x - g.from)} gesamt={g.dauer} zeiten={p.wortZeiten} />
+            </SchnellSzene>
+          </Sequence>
+        ) : (
+          <Sequence key={i} from={g.from} durationInFrames={g.dauer}>
+            <SchnellSzene dauer={i === gruppen.length - 1 ? g.dauer - LOOP : g.dauer}>
+              <BildSzene b={g.b.art === 'platz' && g.b.teile > 1 ? { ...g.b, textAb: (starts[g.von + 1] ?? g.from) - g.from + 2 } : g.b} dauer={g.dauer} zeichen={zeichen} />
+            </SchnellSzene>
+          </Sequence>
+        )
+      )}
+      {hook && hook.b.art === 'hook' && loop > 0 ? (
+        <AbsoluteFill style={{ opacity: loop }}>
+          <SatzStandbild satz={hook.b.text} />
+        </AbsoluteFill>
+      ) : null}
+    </>
+  );
+};
+
+// Hook wie in Bild 0 (für den Loop am Ende): gleicher Satz, gleiche Größe, ohne Bewegung
+const SatzStandbild: React.FC<{ satz: string }> = ({ satz }) => {
+  const rein = satz.replace(/\*/g, '');
+  const lang = Math.max(...rein.split(/\s+/).map((w) => w.length)) > 11;
+  const g = rein.length > 70 ? 92 : rein.length > 48 ? 106 : 124;
+  const groesse = lang ? Math.min(g, 100) : g;
+  return (
+    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: 200 }}>
+      <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.26em', fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}>
+        {zerlege(satz).map((w, i) => (
+          <span key={i} style={{ display: 'inline-block', ...(w.hl ? { color: C.akzent, fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round(groesse * 1.12) } : {}) }}>
+            {w.w}
+          </span>
+        ))}
+      </div>
+      <div style={{ marginTop: 36, height: 8, width: 420 * 0.55, borderRadius: 4, background: `linear-gradient(90deg, ${C.akzent}, ${C.koralle})` }} />
+    </div>
+  );
+};
+
 // ---------- Komposition ----------
 // Der Stempel-Ton schlägt etwa 0,25 s nach seinem Start an; mit 8 Bildern Versatz fällt der Anschlag
 // auf Bild 16 der Urteil-Szene, wo der Stempel im Bild aufsetzt (spring ab Bild 10 erreicht dort 1).
@@ -661,7 +866,8 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
   const d = p.szenen ?? STANDARD_SZENEN;
   const starts = d.reduce<number[]>((acc, x, i) => [...acc, i === 0 ? 0 : acc[i - 1] + d[i - 1]], []);
   const gesamt = d.reduce((a, b) => a + b, 0);
-  const einSatz = p.format === 'ein-satz';
+  const szenenFormat = p.format === 'szenen' && !!p.szenenPlan?.length;
+  const einSatz = p.format === 'ein-satz' || szenenFormat; // gleiche Ton- und Längenregeln (kein Vorlauf, kein Stempel)
   const teile: React.ReactNode[] = einSatz ? [] : [
     <Hook p={p} />,
     <Zitat p={p} />,
@@ -694,7 +900,8 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
             </Sequence>
           ))
         : null}
-      {einSatz ? <SatzSzene satz={p.satz || p.hook} grenzen={starts} gesamt={gesamt} zeiten={p.wortZeiten} /> : null}
+      {einSatz && !szenenFormat ? <SatzSzene satz={p.satz || p.hook} grenzen={starts} gesamt={gesamt} zeiten={p.wortZeiten} /> : null}
+      {szenenFormat ? <SzenenFolge p={p} starts={starts} d={d} gesamt={gesamt} /> : null}
       {teile.map((t, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={d[i]}>
           <Szene dauer={d[i]} sofort={i === 0}>
