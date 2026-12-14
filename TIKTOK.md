@@ -22,7 +22,7 @@ ausgelöst vom n8n-Ablauf nach dem Instagram-Post (19 Uhr Berlin).
 
 ## Was für TikTok gilt
 
-1. **Gleich bleibt:** dasselbe Video, unter 15 Sekunden, seit 14.12. wechselnde Szenen (Hook ab Bild 0), eigene KI-Stimme und eigenes
+1. **Gleich bleibt:** dasselbe Video, seit 14.12. 15 bis 25 Sekunden (vorher unter 15 s), seit 14.12. wechselnde Szenen (Hook ab Bild 0), eigene KI-Stimme und eigenes
    Musikbett (Originalton), 19 Uhr, KI-Kennzeichnung (`isAiGenerated: true`) bleibt immer an.
 2. **Loop statt Ende:** Im Format `szenen` blenden die letzten 6 Bilder zurück auf den Hook, das letzte Bild gleicht dem ersten
    (im Format `ein-satz` war es ohnehin derselbe Satz). Kein Abspann, kein Nachlauf über 0,6 s,

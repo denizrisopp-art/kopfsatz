@@ -10,7 +10,7 @@ const FPS = 30;
 const MIN = [45, 110, 60, 150, 54, 66, 66]; // Mindestlänge je Szene in Bildern
 const MIN_STERNE = [45, 72, 45, 45, 54, 45, 60]; // seit 29.11.: kurzes Sterne-Format
 const MIN_SATZ = [1, 1, 1, 1, 1, 1, 1]; // seit 11.12.: Ein-Satz-Format, Länge folgt nur der Stimme (kein Leerlauf)
-const ZIEL_SEK = 15; // Regel Deniz 11.12.: Reels unter 15 Sekunden
+const ZIEL_MIN = 15, ZIEL_MAX = 25; // seit 14.12. (Flocke, von Deniz übernommen): strikt 15 bis 25 Sekunden
 const bank = JSON.parse(fs.readFileSync('bank/zitate.json', 'utf8'));
 const wunsch = (process.env.EINTRAG_ID || '').trim();
 // Seit 08.12.: drei Zeitpläne am Tag, weil GitHub geplante Läufe oft 9 bis 13 Stunden zu spät startet (07.12.: 20:54 Berlin).
@@ -113,6 +113,13 @@ function folgeGrund(e) {
   }
   return 'Folgen: jeden Tag ein Zeichen';
 }
+// Schluss: „Schick das …“ groß, eine gesprochene Ankündigung „Morgen: …“ steht als Etikett darunter
+// (dann kein zusätzlicher Follow-Grund); fehlt sie, kommt der Follow-Grund aus folgeGrund().
+function endeText(t, e) {
+  const m = t.match(/^(.*?)\s*(Morgen:.*)$/u);
+  if (m) return { text: hebeZeichen(m[1]), etikett: m[2].replace(/\.$/, ''), rest: hebeZeichen(m[1]) };
+  return { text: hebeZeichen(t), etikett: folgeGrund(e), rest: hebeZeichen(t) };
+}
 function szenenPlan(e, teile) {
   const norm = (x) => String(x).toLowerCase().replace(/\*/g, '').replace(/[^a-zäöüß0-9]/g, '');
   const satz = String(e.satz || e.hook);
@@ -128,7 +135,15 @@ function szenenPlan(e, teile) {
   let r = 0, nachAber = false;
   for (let i = h; i < teile.length; i++) {
     const t = teile[i].trim();
-    if (i === letzte) { plan.push({ art: 'ende', teile: 1, text: hebeZeichen(t), etikett: folgeGrund(e) }); continue; }
+    // Seit 15.12. (Flocke/Deniz 14.12.): Auswahl-Frage im Reel, z. B. „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“
+    const fr = t.match(/^(Trifft das zu\?)\s*(.*?\.)\s*(.*)$/u);
+    if (fr) {
+      const antworten = (fr[2].match(/(?<!\p{L})\p{Lu}{2,}(?!\p{L})/gu) || []);
+      const b = { art: 'frage', teile: 1, text: `${fr[1]} ${fr[2]}`, antworten };
+      if (fr[3]) { const en = endeText(fr[3], e); b.rest = en.rest; b.etikett = en.etikett; }
+      plan.push(b); continue;
+    }
+    if (i === letzte) { plan.push({ art: 'ende', teile: 1, ...endeText(t, e) }); continue; }
     const name = (t.match(/^(?:Und\s+)?([\p{L}]+)\./u) || [])[1];
     if (zeilen.length && name && ZEICHEN.includes(name)) {
       const rest = t.replace(/^(?:Und\s+)?[\p{L}]+\.\s*/u, '');
@@ -200,7 +215,7 @@ fs.writeFileSync('props.json', JSON.stringify(props, null, 1));
 console.log('Szenen (Bilder):', szenen.join(', '), '| Dauer:', (szenen.reduce((a, b) => a + b, 0) / FPS).toFixed(1), 's');
 
 const dauerPlan = szenen.reduce((a, b) => a + b, 0) / FPS;
-if (dauerPlan >= ZIEL_SEK) console.log(`WARNUNG: Reel ${dauerPlan.toFixed(1)} s, Ziel unter ${ZIEL_SEK} s (Regel 11.12.). Sprechtext kürzen.`);
+if (dauerPlan < ZIEL_MIN || dauerPlan > ZIEL_MAX) console.log(`WARNUNG: Reel ${dauerPlan.toFixed(1)} s, Vorgabe ${ZIEL_MIN} bis ${ZIEL_MAX} s (ANWEISUNGEN.md, 14.12.). Sprechtext anpassen.`);
 
 // 3) Rendern
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts') });

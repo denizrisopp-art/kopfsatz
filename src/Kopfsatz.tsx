@@ -172,10 +172,12 @@ const Orb: React.FC<{ grenzen: number[] }> = ({ grenzen }) => {
     [540, 640, 0.9, 0.85],
   ];
   const keys = grenzen.slice(0, ziele.length);
+  // Seit 14.12.: sehr kurze Szenen (z. B. „Widder.“ im Ranking, unter 18 Bildern) dürfen die Stützstellen nicht überkreuzen
+  const stellen = keys.flatMap((g, i) => (i === 0 ? [g] : [g - 4, g + 14])).reduce<number[]>((acc, v) => [...acc, acc.length ? Math.max(v, acc[acc.length - 1] + 1) : v], []);
   const wert = (k: number) =>
     interpolate(
       f,
-      keys.flatMap((g, i) => (i === 0 ? [g] : [g - 4, g + 14])),
+      stellen,
       ziele.flatMap((z, i) => (i === 0 ? [z[k]] : [ziele[i - 1][k], z[k]])),
       { ...clamp, easing: ease }
     );
@@ -621,7 +623,7 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
         <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.26em', fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}>
           {woerter.map((w, i) => {
             const z = zeiten?.[i];
-            const an = z ? interpolate(t, [z.start - 0.05, z.start + 0.08, z.ende + 0.05, z.ende + 0.3], [0, 1, 1, 0], clamp) : 0;
+            const an = z ? interpolate(t, [z.start - 0.05, z.start + 0.08, Math.max(z.start + 0.09, z.ende + 0.05), Math.max(z.start + 0.09, z.ende + 0.05) + 0.25], [0, 1, 1, 0], clamp) : 0;
             const hlPuls = w.hl ? 0.5 + 0.5 * Math.sin(f / 9) : 0;
             // Welle durch den Satz an jedem Sprechteil ab Teil 3 (dann ist der Satz gesprochen)
             const welle = grenzen.slice(2).reduce((m, gr) => {
@@ -660,8 +662,8 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
 // Der Plan kommt aus reel.mjs (szenenPlan): Hook (Karaoke, ab Bild 0 voll da), dann je Sprechteil eine eigene Szene
 // mit eigenem Aufbau: Typisch, Aber, Zeichen-Karte, Platz (Ranking), Tipp, Ende. Harte, schnelle Schnitte (Punch-in),
 // letzte Bilder blenden zurück auf den Hook (Loop für TikTok/Rewatch).
-export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'tipp' | 'ende';
-export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number }
+export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'tipp' | 'frage' | 'ende';
+export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number; antworten?: string[]; rest?: string }
 
 const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.ReactNode }> = ({ dauer, sofort, children }) => {
   const f = useCurrentFrame();
@@ -782,6 +784,33 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
         </Block>
       </>
     );
+  if (b.art === 'frage') {
+    // Seit 15.12. (Flocke/Deniz 14.12.): Auswahl-Frage im Bild, zwei Antwortwörter als Knöpfe
+    const ant = b.antworten ?? [];
+    const farben = [C.bestaetigt, C.koralle];
+    const restAb = 14;
+    return (
+      <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 300, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 44 }}>
+        <GrossText text={b.text} start={0} mitte groesse={104} />
+        <div style={{ display: 'flex', gap: 28, flexWrap: 'wrap', justifyContent: 'center' }}>
+          {ant.map((a, i) => {
+            const k = spring({ frame: f - 6 - i * 4, fps, config: { damping: 11, stiffness: 170 } });
+            return (
+              <div key={i} style={{ padding: '22px 46px', borderRadius: 999, border: `4px solid ${farben[i % 2]}`, background: `${farben[i % 2]}22`, fontFamily: SANS, fontWeight: 800, fontSize: 66, letterSpacing: '0.02em', color: C.text, opacity: Math.min(1, k * 1.4), transform: `scale(${0.6 + 0.4 * k})`, boxShadow: `0 0 40px ${farben[i % 2]}55` }}>
+                {a}
+              </div>
+            );
+          })}
+        </div>
+        {b.rest ? (
+          <div style={{ marginTop: 20, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
+            <GrossText text={b.rest} start={restAb} serif mitte groesse={70} />
+            {b.etikett ? <Etikett text={b.etikett} farbe={C.akzent} statisch /> : null}
+          </div>
+        ) : null}
+      </div>
+    );
+  }
   // ende
   const logo = interpolate(f, [8, 20], [0, 1], { ...clamp, easing: ease });
   return (
