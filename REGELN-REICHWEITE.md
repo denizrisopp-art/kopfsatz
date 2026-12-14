@@ -22,6 +22,22 @@ nächsten Beitrags bleiben, aber in der Caption bzw. kurz gesprochen, nicht als 
 5. **Auswertung.** Shares und Saves stehen in jeder Auswertung an erster Stelle, vor Views. Hat ein Reel nach
    48 Stunden 0 Shares, steht kurz in der Auswertung, warum der Satz nicht teilbar war, und die nächsten Sätze werden angepasst.
 
+## Referenz-Basis seit 14.12.2026 (Deniz: „gefällt mir extrem gut, Basis für alle künftigen Optimierungen“)
+
+Maßstab ist das Reel Zwillinge vom 14.12.2026 (Eintrag `zwillinge-kopfsatz-2`, Video `videos/2026-12-14-zwillinge-kopfsatz-2-181947.mp4`,
+Instagram Dg8F58GgdEs, Technik-Stand PR #7 / 922533b). Dieses Format ist gesetzt:
+
+- `"format": "szenen"`, 23,4 s (Rahmen 15 bis 25 s), Sprechtext 7 Teile, rund 290 bis 340 Zeichen, Stimme Irene ab Sekunde 0.
+- Szenenfolge: Hook mit Karaoke ab Bild 0 („Dein <Zeichen>: …“, konkrete widersprüchliche Pointe) → „Typisch <Zeichen>“ → „Aber …“
+  → Zeichen-Karte → Auswahl-Frage „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“ mit zwei Knöpfen → „Schick das deinem <Zeichen>.“
+  mit Logo und „Morgen: …“ → Loop zurück zum Hook.
+- Bewegung, Schrift (Geist Sans + Instrument Serif), Farben, Musik, schnelle Schnitte mit Punch-in bleiben wie im Referenz-Reel.
+- Caption Instagram und `caption_tiktok` wie im Referenz-Eintrag; TikTok bekommt dasselbe Video.
+
+**Optimieren heißt ab jetzt: gezielt einen Punkt ändern, nicht neu erfinden.** Pro Änderung genau eine Stellschraube
+(z. B. Hook-Satz, Länge eines Teils, Frage-Wortlaut, Farbe einer Szene), benennen, was gemessen wird, und mit dem Referenz-Reel
+vergleichen. Format, Szenenfolge oder Look als Ganzes umbauen nur mit ausdrücklichem OK von Deniz.
+
 ## Ergänzung 14.12.2026 (Leitung Flocke, von Deniz übernommen, gilt bis zum Check 17.12.)
 
 - Länge 15 bis 25 s, Sprechtext rund 290 bis 340 Zeichen (gemessen: 16 Zeichen pro Sekunde).
