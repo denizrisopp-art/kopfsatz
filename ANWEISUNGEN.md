@@ -2,38 +2,40 @@
 
 **Claude: Lies diese Datei vollständig, bevor du in diesem Repository arbeitest oder Inhalte für @kopfsatz erstellst. Sie ist die verbindliche Leitung von Deniz und Flocke für den Kanal. Wenn diese Datei und ältere Vorgaben sich widersprechen, gilt diese Datei. Flocke aktualisiert sie nach dem Performance-Check (montags und donnerstags); prüfe deshalb bei jeder Session, ob es eine neuere Version gibt.**
 
-Stand: 10. Dezember 2026 (Donnerstags-Check, Zeitraum seit Montag: 7. bis 10. Dezember 2026)
+Stand: 14. Dezember 2026 (Montags-Check, Wochenbilanz 7. bis 14. Dezember 2026)
 
-## Aktuelle Leitung bis zum nächsten Check am Montag, 14. Dezember 2026
+## Aktuelle Leitung bis zum nächsten Check am Donnerstag, 17. Dezember 2026
 
-- Das laufende Hook-zuerst-Experiment (8. bis 14. Dezember 2026) wird unverändert fortgeführt. Keine neue Variable, keine weitere Änderung bis zum Experimentende am 14. Dezember 2026.
-- Befund seit Montag: Die drei Reels Löwe (7. Dezember), Krebs (8. Dezember) und Widder (9. Dezember) hatten keine Kommentar-Frage und keine Ankündigung des nächsten Beitrags, obwohl beides verbindliche Vorgabe ist. Das ist keine neue Variable, sondern die Vorgaben 4 und 5 unten sind ab sofort in jedem Reel und in jeder Caption vollständig umzusetzen.
-- Hook zuerst strikt einhalten: Szene 1 ist der widersprüchliche Gedanke als großer Text und gesprochener Satz. Kein generischer Titel und keine Einleitung wie „Der Kopfsatz von …“ vor dem Hook. Beim Krebs-Reel stand die Einordnung vor dem Hook, seine Reels skip rate lag bei 77,5 % gegenüber 53 % beim Löwe-Reel mit Hook näher am Anfang.
-- Reihenfolge bis 14. Dezember 2026: 10. Dezember Steinbock, 11. Dezember Wassermann, 12. Dezember Stier, 13. Dezember Fische, 14. Dezember Zwillinge Runde 2 mit neuer Pointe (keine Wiederholung der Pointe vom 3. Dezember).
-- Stopp / Fortführen / Skalieren (Stand 10. Dezember 2026): STOPP: Titel oder Einleitung vor dem Hook sowie Reels ohne Kommentar-Frage und ohne Next-Ankündigung. FORTFÜHREN: Hook-zuerst-Experiment unverändert bis 14. Dezember, tägliches Reel, gleiche Länge, Stimme, Cover-Logik und Posting-Rhythmus. SKALIEREN: nichts. Kein Format wird auf Basis von drei Tagen skaliert; die Wochenbilanz erfolgt am Montag.
+- Wochenbilanz 7. bis 14. Dezember 2026: Views 544 (Vorperiode 1.185, minus 54,1 Prozent), Viewers 424 (Vorperiode 969, minus 56,2 Prozent), Content interactions 7 (Vorperiode 15), davon Likes 7, Comments 0, Saves 0, Shares nicht verfügbar. Profile Visits 5 (Vorperiode 4, plus 25 Prozent), Followers aktuell 6. Number of Reels 7.
+- Das Hook-zuerst-Experiment (8. bis 14. Dezember 2026) ist beendet. Entscheidung: Hook zuerst bleibt als verbindliche Regel bestehen (goldene Regel 2 des Manuskripts), wird aber nicht als bewiesener Gewinner skaliert. Beleg: Die Reels skip rate lag beim Löwe-Reel bei 53 Prozent (Views 143, Average watch time 10 Sekunden bei 19 Sekunden Länge), bei Steinbock, Stier und Fische dagegen bei 71,4 bis 72,7 Prozent, obwohl der Hook dort am Anfang stand. Der Hook allein entscheidet nicht, die konkrete Pointe des Hooks entscheidet mit.
+- Hauptproblem bleibt unverändert: Comments 0 bei allen sieben Reels der Woche, Saves 0, Follows 0 aus den geprüften Reels. Die Kommentar-Frage stand bei Stier und Fische nur in der Caption, im Reel selbst fehlte sie weiterhin. Genau hier setzt das neue Experiment an (siehe unten).
+- Zweiter Verstoß: Stier (10 Sekunden) und Fische (11 Sekunden) waren deutlich kürzer als die verbindlichen 15 bis 25 Sekunden. Länge ab sofort wieder strikt 15 bis 25 Sekunden einhalten, das ist keine Experiment-Variable, sondern die bestehende Vorgabe 3.
+- Erholung zum Wochenende: Stier (12. Dezember) Views 117 und Fische (13. Dezember) Views 113, nach dem Tief bei Steinbock (10. Dezember) mit Views 14, Wassermann (11. Dezember) Views 39 und Widder (9. Dezember) Views 59. Schwächste Beiträge der Woche: Steinbock 14, Wassermann 39, Krebs 48. Stärkster Beitrag der Woche: Löwe (7. Dezember) Views 143.
+- Stopp / Fortführen / Skalieren (Stand 14. Dezember 2026): STOPP: Reels unter 15 Sekunden; Kommentar-Frage nur in der Caption statt im Reel; Hooks ohne konkrete, widersprüchliche Pointe (Typ Steinbock-Satz, Views 14). FORTFÜHREN: Hook zuerst als Regel, tägliches Reel, gleiche Stimme, Cover-Logik und Posting-Rhythmus, Caption mit Frage und Next-Ankündigung wie bei Stier und Fische. SKALIEREN: Ranking-Format vorsichtig, ein Ranking-Reel am 16. Dezember. Beleg: Die beiden früheren Ranking-Reels erreichten Views 142 (1. Dezember) und 123 (4. Dezember) und lagen damit über dem Wochenschnitt dieser Woche von rund 76 Views pro Reel. Kein weiteres Format skalieren.
 
 ## Themen und Hook-Sätze der nächsten Beiträge
 
-- 10. Dezember, Steinbock: „Ich brauch keine Pause. Ich brauch nur alles unter Kontrolle.“
-- 11. Dezember, Wassermann: „Ich meld mich. Irgendwann zwischen jetzt und nie.“
-- 12. Dezember, Stier: „Mir ist egal, wo wir essen. Nur nicht da.“
-- 13. Dezember, Fische: „Ich hab nicht geträumt. Ich war nur kurz weg.“
-- 14. Dezember, Zwillinge Runde 2 (neue Pointe, neue Situation Schreiben/Warten): „Ich hab nur kurz nicht geantwortet. In meinem Kopf war es ein langes Gespräch.“
+- 14. Dezember, Zwillinge Runde 2 (neue Pointe, neue Situation Schreiben/Warten, keine Wiederholung vom 3. Dezember): „Ich hab nur kurz nicht geantwortet. In meinem Kopf war es ein langes Gespräch.“
+- 15. Dezember, Waage (letztes fehlendes Sternzeichen der Hauptserie): „Ich kann mich nicht entscheiden. Also entscheide ich gar nicht.“
+- 16. Dezember, Ranking: „3 Sternzeichen, die im Streit einfach leise werden.“ Reihenfolge: 3. Waage, 2. Krebs, 1. Skorpion, je ein konkreter Satz pro Sternzeichen.
+- 17. Dezember, Beziehung Skorpion: „Ich sag nichts. Aber ich hab alles gesehen.“
 
-Jedes Reel endet mit: „Trifft das zu oder ist das übertrieben?“, dann „Schick das deinem [Sternzeichen].“, dann der Ankündigung des nächsten Beitrags, zum Beispiel: „Morgen: Was der Wassermann denkt, aber nie sagt.“
+Jedes Reel endet ab sofort mit der neuen Auswahl-Kommentar-Frage im Reel selbst (siehe Experiment), dann „Schick das deinem [Sternzeichen].“, dann der Ankündigung des nächsten Beitrags, zum Beispiel: „Morgen: Was die Waage denkt, aber nie sagt.“
 
 ## Carousel-Regel (verbindlich, von Deniz am 8. Dezember 2026 angenommen)
 
 - Zusätzlich zum täglichen Reel kommt bei @kopfsatz einmal pro Woche ein Carousel, sonntags gegen 19 Uhr Europe/Berlin, nicht als Ersatz für das Reel.
-- Vor dem Ende des laufenden Hook-Experiments am 14. Dezember 2026 kein Carousel posten und keine weitere Variable ändern.
+- Vor dem Ende des laufenden Hook-Experiments am 14. Dezember 2026 kein Carousel posten und keine weitere Variable ändern. Das Hook-Experiment ist am 14. Dezember 2026 planmäßig zu Ende gegangen; das erste Carousel bleibt trotzdem beim geplanten Termin.
 - Das erste Carousel ist für Sonntag, 20. Dezember 2026, gegen 19 Uhr geplant, als Ranking oder Wochenrückblick.
-- Nächstes Sonntags-Carousel: 20. Dezember 2026, 19 Uhr, Thema Ranking „3 Sternzeichen, die nie zuerst schreiben“. Erste Folie mit starkem Text-Hook und Frage: „3 Sternzeichen, die nie zuerst schreiben – bei wem wartest du immer?“ Danach pro Folie ein Sternzeichen mit einem konkreten Satz, letzte Folie mit Kommentar-Frage „Trifft das zu oder ist das übertrieben?“ und Teilen-Aufforderung „Schick das deinem [Sternzeichen]“.
+- Nächstes Sonntags-Carousel: 20. Dezember 2026, 19 Uhr, Thema Ranking „3 Sternzeichen, die nie zuerst schreiben“. Erste Folie mit starkem Text-Hook und Frage: „3 Sternzeichen, die nie zuerst schreiben – bei wem wartest du immer?“ Danach pro Folie ein Sternzeichen mit einem konkreten Satz, letzte Folie mit Kommentar-Frage „Trifft das zu oder ist das übertrieben?“ und Teilen-Aufforderung „Schick das deinem [Sternzeichen]“. Themenwahl mit Datenbeleg: Das gleichnamige Ranking-Reel vom 1. Dezember erreichte Views 142 und gehört zu den stärksten Beiträgen des Kanals.
 
 ## Das laufende Experiment
 
-- Einzige veränderte Variable: Hook zuerst (der widersprüchliche Gedanke steht in den ersten 3 Sekunden als Text und Sprache, die Einordnung des Sternzeichens folgt danach).
-- Alles andere bleibt gleich: Format, Länge etwa 15 bis 25 Sekunden, Stimme, Cover-Logik, Posting-Rhythmus und Caption-Struktur.
-- Laufzeit: 8. bis 14. Dezember 2026. Entscheidung über Übernehmen, Verwerfen oder Weiter testen fällt im Montags-Check am 14. Dezember 2026 auf Basis der Wochenbilanz.
+- Name: Kommentar-Frage als Auswahl-Frage im Reel.
+- Einzige veränderte Variable: Die Kommentar-Frage steht neu im Reel selbst (gesprochen und als Text, in den letzten Sekunden) und ist als einfache Auswahl-Frage mit zwei kurzen Antwortworten formuliert, zum Beispiel: „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“ Bisher stand die offene Frage „Trifft das zu oder ist das übertrieben?“ nur in der Caption oder fehlte ganz.
+- Alles andere bleibt gleich: Hook zuerst, Format, Länge 15 bis 25 Sekunden, Stimme, Cover-Logik, Posting-Rhythmus und Caption-Struktur (Caption behält Frage und Next-Ankündigung wie bisher).
+- Laufzeit: 15. bis 21. Dezember 2026. Zwischenstand im Donnerstags-Check am 17. Dezember 2026, Entscheidung über Übernehmen, Verwerfen oder Weiter testen im Montags-Check am 21. Dezember 2026.
+- Messgröße: Comments pro Reel (Ausgangswert: 0 bei allen sieben Reels der Vorwoche), daneben Views und Reels skip rate.
 
 ## Verbindliche Vorgaben
 
