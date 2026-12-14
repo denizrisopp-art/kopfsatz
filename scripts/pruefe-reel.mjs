@@ -1,5 +1,5 @@
 // Technische Prüfung eines fertigen Reels (seit 11.12.2026, Regeln von Deniz):
-// unter 15 s, 1080 × 1920, Ton vorhanden, Stimme ab Sekunde 0 (kein Intro), kein Leerlauf am Ende,
+// seit 14.12. 15 bis 25 s (vorher unter 15 s), 1080 × 1920, Ton vorhanden, Stimme ab Sekunde 0 (kein Intro), kein Leerlauf am Ende,
 // keine schwarzen oder stillen Bilder am Anfang oder Ende. Nutzt ffprobe/ffmpeg von Remotion (oder vom System).
 // Einzeln: node scripts/pruefe-reel.mjs videos/<datei>.mp4
 import { execSync } from 'node:child_process';
@@ -20,7 +20,7 @@ export function pruefeReel(datei, { stimmeAb = null, stimmeBis = null, format = 
   const still = [...log.matchAll(/silence_start: ([\d.]+)/g)].map((m) => Number(m[1]));
   const r = {
     dauer_s: Number(dauer.toFixed(2)),
-    unter_15s: dauer < 15,
+    laenge_15_25s: dauer >= 15 && dauer <= 25, // seit 14.12. (vorher unter 15 s)
     aufloesung: `${v.width}x${v.height}`,
     volle_aufloesung: v.width === 1080 && v.height === 1920,
     ton: Boolean(a),
@@ -32,7 +32,7 @@ export function pruefeReel(datei, { stimmeAb = null, stimmeBis = null, format = 
     format,
   };
   const fehler = [];
-  if (!r.unter_15s) fehler.push('laenge');
+  if (!r.laenge_15_25s) fehler.push('laenge');
   if (!r.volle_aufloesung) fehler.push('aufloesung');
   if (!r.ton) fehler.push('ton');
   if (r.schwarz_anfang || r.schwarz_ende) fehler.push('schwarzbild');

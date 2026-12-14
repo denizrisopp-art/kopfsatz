@@ -11,16 +11,23 @@ nächsten Beitrags bleiben, aber in der Caption bzw. kurz gesprochen, nicht als 
 1. **Teilen ist das oberste Ziel.** Jeder Satz lässt beim Lesen sofort an eine konkrete Person denken, der man ihn schicken will.
    Der Share-Impuls steht in den ersten 2 Sekunden (im Satz bzw. im gesprochenen Anfang), nicht nur am Ende.
    Die Caption behält die Zeile „Schick das deinem [Sternzeichen].“
-2. **Durchsehen sichern.** Hook ab Sekunde 0, der Satz kommt ohne Vorspann. Ziel unter 15 Sekunden. Kein Intro,
+2. **Durchsehen sichern.** Hook ab Sekunde 0, der Satz kommt ohne Vorspann. **Länge seit 14.12.2026 strikt 15 bis 25 Sekunden** (Flocke, Montags-Check, von Deniz übernommen; ersetzt „unter 15 Sekunden“). Kein Intro,
    keine Leerlauf-Frames am Anfang oder Ende.
 3. **Wechselnde Szenen (seit 14.12.2026, Deniz 13.12.: ersetzt „genau ein Satz im Bild“).** Jede Szene zeigt genau den
    Sprechteil, der gerade läuft, groß und lesbar: Hook (ab Bild 0 voll da), „Typisch <Zeichen>“, „Aber …“, Zeichen-Karte bzw.
-   Platz 3/2/1 beim Ranking, „So klappt's“, Schluss „Schick das …“ mit Logo und Follow-Grund. Rund 1,2 bis 2 s pro Bild,
+   Platz 3/2/1 beim Ranking, „So klappt's“, Schluss „Schick das …“ mit Logo und Follow-Grund. Rund 1,2 bis 3 s pro Bild,
    jeder Schnitt bringt neue Information. Text nur in der sicheren Zone (oben 220, unten 420, rechts 140 px frei).
    Keine Ränder, volle Auflösung 1080 × 1920, kein Wasserzeichen. Die letzten 6 Bilder zeigen wieder den Hook (Loop).
 4. **Ton.** Weiterhin Original-Audio (eigene Sprechspur, kein fremder Sound). KI-Kennzeichnung bleibt in der Bio.
 5. **Auswertung.** Shares und Saves stehen in jeder Auswertung an erster Stelle, vor Views. Hat ein Reel nach
    48 Stunden 0 Shares, steht kurz in der Auswertung, warum der Satz nicht teilbar war, und die nächsten Sätze werden angepasst.
+
+## Ergänzung 14.12.2026 (Leitung Flocke, von Deniz übernommen, gilt bis zum Check 17.12.)
+
+- Länge 15 bis 25 s, Sprechtext rund 290 bis 340 Zeichen (gemessen: 16 Zeichen pro Sekunde).
+- Vorletzter Sprechteil ist die Auswahl-Frage „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“: eigene Szene mit zwei Antwort-Knöpfen.
+- Letzter Sprechteil: „Schick das deinem <Zeichen>. Morgen: …“; die Ankündigung steht im Bild unter dem Satz.
+- Experiment 15. bis 21.12.: nur diese Frage im Reel ist neu, Messgröße Comments pro Reel.
 
 ## Ergänzung 13.12.2026 (Recherche und Flocke)
 
