@@ -2,7 +2,7 @@
 
 **Claude: Lies diese Datei vollständig, bevor du in diesem Repository arbeitest oder Inhalte für @kopfsatz erstellst. Sie ist die verbindliche Leitung von Deniz und Flocke für den Kanal. Wenn diese Datei und ältere Vorgaben sich widersprechen, gilt diese Datei. Flocke aktualisiert sie nach dem Performance-Check (montags und donnerstags); prüfe deshalb bei jeder Session, ob es eine neuere Version gibt.**
 
-Stand: 17. Dezember 2026 (Donnerstags-Check, Zeitraum seit dem Montags-Check: 14. bis 17. Dezember 2026)
+Stand: 17. Dezember 2026 (Donnerstags-Check, Zeitraum seit dem Montags-Check: 14. bis 17. Dezember 2026; aktualisiert am 17. Dezember 2026 mittags mit der neuen Hook-Regel auf ausdrückliche Anweisung von Deniz)
 
 ## Aktuelle Leitung bis zum nächsten Check am Montag, 21. Dezember 2026
 
@@ -13,17 +13,26 @@ Stand: 17. Dezember 2026 (Donnerstags-Check, Zeitraum seit dem Montags-Check: 14
 - Was nicht funktioniert hat: Der Waage-Hook „Ich kann mich nicht entscheiden. Also entscheide ich gar nicht.“ ist zu allgemein, ohne konkrete Situation und ohne Widerspruch mit Pointe. Reels skip rate 100 Prozent heisst: Jeder hat in den ersten 3 Sekunden weggewischt. Solche generischen Hooks ab sofort stoppen (siehe Stopp-Liste). Zum Vergleich: Das Ranking hatte mit dem konkreten Einstieg „Du kennst einen, der im Streit einfach leise wird“ die beste Reels skip rate der drei Reels (66,7 Prozent).
 - Stopp / Fortführen / Skalieren (Stand 17. Dezember 2026): STOPP: Generische Hooks ohne konkrete Situation und Pointe (Typ Waage-Satz vom 15. Dezember, Views 5, Reels skip rate 100 Prozent). FORTFÜHREN: Laufendes Kommentar-Experiment unverändert bis 21. Dezember; Hook zuerst; Länge strikt 15 bis 25 Sekunden; tägliches Reel, gleiche Stimme, Cover-Logik und Posting-Rhythmus; Caption mit Auswahl-Frage und Next-Ankündigung. SKALIEREN: Nichts Neues skalieren. Das Ranking-Format bleibt vorsichtig im Plan (beste Reels skip rate der drei neuen Reels), wird aber wegen nur 45 Views nicht ausgebaut.
 
+## Hook-Regel NEU (Deniz, 17. Dezember 2026, ersetzt alle bisherigen Hook-Formulierungen)
+
+Jeder Hook ist ab sofort EIN plakatives Urteil in ganz einfachen Worten, das jeder in der ersten Sekunde versteht und bei dem man sofort denkt: „What the fuck.“ Keine Beobachtung ohne Urteil, keine verschachtelten Sätze, keine Sätze, bei denen man erst fragen muss, was daran schlimm oder besonders ist.
+
+- Bauform: ein Satz, ein Sternzeichen oder eine klar benannte Gruppe, ein hartes Wertwort (Superlativ wie größte, schlimmste, treueste oder ein Absolutwort wie NIE, IMMER, GARANTIERT), ein Thema, zu dem jeder eine Meinung hat: Lügen, Treue, Fremdgehen, Ex, Eifersucht, Vergessen.
+- Beispiele in genau dieser Bauart: „Waagen sind die größten Lügner in Beziehungen.“ „Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“ „Diese 3 Sternzeichen gehen fremd, sobald es langweilig wird.“ „Fische verlieben sich in jeden, der nett zu ihnen ist.“ „Dein Ex war kein schlechter Mensch. Er war Zwilling.“
+- Beleg aus der Nische: @herr_david erreicht mit glasklaren Alltags-Urteilen („Wie man Sternzeichen beruhigt, wenn sie SAUER sind“) 13.000 Likes und 990 Kommentare; @sternenhimmel.de mit dem Superlativ-Hook „Die ehrlichsten Sternzeichen“ 5.546 Likes und 1.004 Kommentare. Die bisherigen @kopfsatz-Hooks waren dagegen Beobachtungen („Ich kann mich nicht entscheiden“) und sind an der Skip-Rate gescheitert.
+- Der Hook steht wie bisher in den ersten 3 Sekunden als großer Text und gesprochener Satz. Erst danach kommen die zwei Beobachtungen und die Pointe. Das Kommentar-Experiment (Auswahl-Frage am Ende) bleibt unverändert, die Hook-Regel ist die einzige von Deniz angeordnete Änderung.
+
 ## Themen und Hook-Sätze der nächsten Beiträge
 
-- 17. Dezember, Beziehung Skorpion (bereits angekündigt mit „Morgen: Was der Skorpion denkt, aber nie sagt“): „Ich sag nichts. Aber ich hab alles gesehen.“
-- 18. Dezember, Jungfrau: „Ich bin nicht kritisch. Ich seh nur, was falsch ist.“
-- 19. Dezember, Löwe Runde 2 (Löwe war mit Views 143 am 7. Dezember der stärkste Beitrag der Vorwoche; neue Situation, keine Wiederholung): „Ich brauch keine Aufmerksamkeit. Aber schau mal, was ich gemacht hab.“
-- 20. Dezember, Widder: „Ich warte nicht. Ich hab schon dreimal neu angefangen.“ Dazu am selben Tag das erste Sonntags-Carousel um 19 Uhr (siehe Carousel-Regel unten), das Reel wird dadurch nicht ersetzt.
-- 21. Dezember, Krebs Beziehung (nur falls der Montags-Check keine andere Vorgabe gibt): „Ich bin nicht beleidigt. Ich merk mir nur alles.“
+- 17. Dezember, Beziehung Skorpion (bereits angekündigt mit „Morgen: Was der Skorpion denkt, aber nie sagt“), NEUER Hook nach der neuen Regel: „Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“ (ersetzt den bisher geplanten Hook „Ich sag nichts. Aber ich hab alles gesehen.“)
+- 18. Dezember, Jungfrau: „Jungfrauen finden an ALLEM einen Fehler. Auch an dir.“
+- 19. Dezember, Löwe Runde 2 (Löwe war mit Views 143 am 7. Dezember der stärkste Beitrag der Vorwoche; neue Situation, keine Wiederholung): „Löwen sind die größten Selbstdarsteller von allen.“
+- 20. Dezember, Widder: „Widder verlieben sich in 3 Tagen. Und vergessen dich in 2.“ Dazu am selben Tag das erste Sonntags-Carousel um 19 Uhr (siehe Carousel-Regel unten), das Reel wird dadurch nicht ersetzt.
+- 21. Dezember, Krebs Beziehung (nur falls der Montags-Check keine andere Vorgabe gibt): „Krebse verzeihen dir. Aber sie vergessen es NIE.“
 
 Jedes Reel endet weiter mit der Auswahl-Kommentar-Frage im Reel selbst: „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“, dann „Schick das deinem [Sternzeichen].“, dann der Ankündigung des nächsten Beitrags.
 
-Jeder Hook braucht eine konkrete Situation oder einen konkreten Widerspruch mit Pointe. Ein Hook, der nur eine Eigenschaft behauptet (wie der Waage-Satz), wird nicht produziert.
+Jeder Hook folgt der neuen Hook-Regel oben: ein plakatives Urteil, in einer Sekunde verständlich. Hooks, die nur eine Eigenschaft oder Beobachtung beschreiben (wie der Waage-Satz vom 15. Dezember), werden nicht produziert.
 
 ## Carousel-Regel (verbindlich, von Deniz am 8. Dezember 2026 angenommen)
 
@@ -46,7 +55,7 @@ Bitte übernimm für den Instagram-Kanal @kopfsatz ab sofort diese Vorgaben:
 
 1. **Klare Positionierung:** Der Kanal steht für „Was dein Sternzeichen denkt, aber nie sagt“. Keine Inhalte über große Denker oder allgemeine Psychologie, solange Deniz nichts anderes vorgibt. Bio und Profilname sind bereits angepasst und bleiben unverändert.
 
-2. **Hook zuerst:** Jedes Reel beginnt in den ersten 3 Sekunden mit dem widersprüchlichen Gedanken als großem Text und gesprochenem Satz, zum Beispiel: „Ich hab geantwortet. Nur in Gedanken.“ Erst danach folgt die Einordnung, um welches Sternzeichen es geht. Kein generischer Titel am Anfang. Der Hook braucht eine konkrete Situation oder Pointe, keine blosse Eigenschafts-Behauptung.
+2. **Hook zuerst:** Jedes Reel beginnt in den ersten 3 Sekunden mit dem Hook als großem Text und gesprochenem Satz. Der Hook folgt der Hook-Regel NEU oben (Deniz, 17. Dezember 2026): ein plakatives Urteil in einfachen Worten, zum Beispiel „Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“ Erst danach folgt die Einordnung, um welches Sternzeichen es geht. Kein generischer Titel am Anfang, keine Beobachtung ohne Urteil.
 
 3. **Aufbau jedes Reels:** Hook-Satz, dann zwei kurze, konkrete Beobachtungen, dann eine ehrliche Pointe. Länge etwa 15 bis 25 Sekunden. Untertitel groß und gut lesbar, Cover mit Sternzeichen und Hook-Satz.
 
