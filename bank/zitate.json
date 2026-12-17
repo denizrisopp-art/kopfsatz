@@ -1982,8 +1982,8 @@
   "id": "2026-12-17-skorpion-kopfsatz",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
-  "hook": "Dein *Skorpion*: Ich sag nichts. Aber ich hab alles gesehen.",
-  "hook_alt": "Dein Skorpion: Ich sag nichts. Aber ich hab alles gesehen.",
+  "hook": "Skorpione vergessen *NICHTS*. Nie. Auch nicht in 10 Jahren.",
+  "hook_alt": "Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.",
   "zitat": "Was jeder *Skorpion* denkt, aber nie sagt.",
   "autor": "",
   "jahr": "",
@@ -2013,24 +2013,25 @@
    "unter": "Wasserzeichen · 24.10. bis 22.11."
   },
   "sprechtext": [
-   "Dein Skorpion: Ich sag nichts.",
-   "Aber ich hab alles gesehen.",
+   "Skorpione vergessen NICHTS.",
+   "Nie. Auch nicht in 10 Jahren.",
    "Wer wann online war. Wer was geliked hat.",
    "Aber er fragt nie nach. Er wartet, bis du's erzählst.",
    "Sei ehrlich zu ihm. Dann ist er der Treueste.",
    "Trifft das zu? Schreib JA oder ÜBERTRIEBEN.",
    "Schick das deinem Skorpion. Morgen: Was der Schütze denkt, aber nie sagt."
   ],
-  "caption": "Skorpion Sternzeichen: Dein Skorpion: Ich sag nichts. Aber ich hab alles gesehen.\n\nWas jeder Skorpion denkt, aber nie sagt.\nWer wann online war. Wer was geliked hat. Aber er fragt nie nach. Er wartet, bis du's erzählst.\n\nTrifft das zu? Schreib JA oder ÜBERTRIEBEN.\n\nSchick das deinem Skorpion.\n\nMorgen: Was der Schütze denkt, aber nie sagt.",
+  "caption": "Skorpion Sternzeichen: Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.\n\nWas jeder Skorpion denkt, aber nie sagt.\nWer wann online war. Wer was geliked hat. Aber er fragt nie nach. Er wartet, bis du's erzählst.\n\nTrifft das zu? Schreib JA oder ÜBERTRIEBEN.\n\nSchick das deinem Skorpion.\n\nMorgen: Was der Schütze denkt, aber nie sagt.",
   "hashtags": "#sternzeichen #skorpion #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-14",
   "notiz": "Beziehung Skorpion, Hook von Flocke (Check 14.12.). Format szenen, 15 bis 25 s, Auswahl-Frage im Reel (ANWEISUNGEN.md 14.12.). Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung.",
   "variante": "szenen_frage",
   "format": "szenen",
   "satz": "Dein *Skorpion*: Ich sag nichts. Aber ich hab alles gesehen.",
-  "caption_tiktok": "Skorpion Sternzeichen: Dein Skorpion: Ich sag nichts. Aber ich hab alles gesehen.\nTrifft das zu? Schreib JA oder ÜBERTRIEBEN.\nSchick das deinem Skorpion.\n#sternzeichen #skorpion #astrologie #horoskop"
+  "caption_tiktok": "Skorpion Sternzeichen: Dein Skorpion: Ich sag nichts. Aber ich hab alles gesehen.\nTrifft das zu? Schreib JA oder ÜBERTRIEBEN.\nSchick das deinem Skorpion.\n#sternzeichen #skorpion #astrologie #horoskop",
+  "eingeplant_am": "2026-12-17"
  },
  {
   "id": "2026-12-18-drei-mitlesen",
