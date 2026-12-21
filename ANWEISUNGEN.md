@@ -2,74 +2,60 @@
 
 **Claude: Lies diese Datei vollständig, bevor du in diesem Repository arbeitest oder Inhalte für @kopfsatz erstellst. Sie ist die verbindliche Leitung von Deniz und Flocke für den Kanal. Wenn diese Datei und ältere Vorgaben sich widersprechen, gilt diese Datei. Flocke aktualisiert sie nach dem Performance-Check (montags und donnerstags); prüfe deshalb bei jeder Session, ob es eine neuere Version gibt.**
 
-Stand: 17. Dezember 2026 (Donnerstags-Check, Zeitraum seit dem Montags-Check: 14. bis 17. Dezember 2026; aktualisiert am 17. Dezember 2026 mittags mit der neuen Hook-Regel auf ausdrückliche Anweisung von Deniz)
+Stand: 21. Dezember 2026 (Montags-Check, Wochenbilanz, Berichtszeitraum 2026-12-14 bis 2026-12-21, Vergleichsperiode wie vom Connector zurückgegeben 2026-12-06 bis 2026-12-13)
 
-## Aktuelle Leitung bis zum nächsten Check am Montag, 21. Dezember 2026
+## Aktuelle Leitung bis zum nächsten Check am Donnerstag, 24. Dezember 2026
 
-- Zeitraum 14. bis 17. Dezember 2026 (Account-Insights, Berichtszeitraum 2026-12-14 bis 2026-12-17, Vergleichsperiode 2026-12-10 bis 2026-12-13): Views 104 (Vorperiode 284, minus 63,4 Prozent), Viewers 93 (Vorperiode 255, minus 63,5 Prozent), Content interactions 0 (Vorperiode 2), davon Likes 0, Comments 0, Saves 0, Shares nicht verfügbar. Profile Visits 0 (Vorperiode 2), Profile activity 0. Followers aktuell 8 (Montags-Check: 6, plus 2; die Follows pro Reel stehen bei allen drei geprüften Reels auf 0, die zwei neuen Follower sind keinem einzelnen Reel zuordenbar). Number of Reels 3, Number of Posts 0.
-- Die drei Reels seit Montag: Zwillinge (14. Dezember) Views 54, Reels skip rate 70,2 Prozent, Average watch time 4 Sekunden bei 23 Sekunden Länge. Ranking „3 Sternzeichen, die im Streit einfach leise werden“ (16. Dezember) Views 45, Reels skip rate 66,7 Prozent, Average watch time 5 Sekunden bei 24 Sekunden Länge. Waage (15. Dezember) Views 5, Reels skip rate 100 Prozent, Average watch time 2 Sekunden bei 22 Sekunden Länge. Alle drei: Likes 0, Comments 0, Saves 0, Follows 0.
-- Experiment-Zwischenstand: Die Auswahl-Kommentar-Frage „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“ steht jetzt nachweislich im Reel selbst (mit Auswahl-Buttons) und in der Caption, bei allen drei Reels. Ergebnis bisher: Comments weiter 0. Das ist noch keine klare Richtung gegen das Experiment: Nur 104 Views im gesamten Zeitraum, davon allein 50 am 14. Dezember, und das Waage-Reel ist mit 5 Views praktisch nicht ausgespielt worden. Entscheidung am Donnerstag deshalb: Experiment unverändert bis zum Montags-Check am 21. Dezember 2026 weiterführen, dort wird über Übernehmen, Verwerfen oder Weiter testen entschieden. Keine zweite Variable ändern.
-- Was gefixt ist: Die Länge stimmt wieder. Zwillinge 23 Sekunden, Waage 22 Sekunden, Ranking 24 Sekunden, alle im verbindlichen Korridor 15 bis 25 Sekunden. Das bleibt Vorgabe, keine Experiment-Variable.
-- Was nicht funktioniert hat: Der Waage-Hook „Ich kann mich nicht entscheiden. Also entscheide ich gar nicht.“ ist zu allgemein, ohne konkrete Situation und ohne Widerspruch mit Pointe. Reels skip rate 100 Prozent heisst: Jeder hat in den ersten 3 Sekunden weggewischt. Solche generischen Hooks ab sofort stoppen (siehe Stopp-Liste). Zum Vergleich: Das Ranking hatte mit dem konkreten Einstieg „Du kennst einen, der im Streit einfach leise wird“ die beste Reels skip rate der drei Reels (66,7 Prozent).
-- Stopp / Fortführen / Skalieren (Stand 17. Dezember 2026): STOPP: Generische Hooks ohne konkrete Situation und Pointe (Typ Waage-Satz vom 15. Dezember, Views 5, Reels skip rate 100 Prozent). FORTFÜHREN: Laufendes Kommentar-Experiment unverändert bis 21. Dezember; Hook zuerst; Länge strikt 15 bis 25 Sekunden; tägliches Reel, gleiche Stimme, Cover-Logik und Posting-Rhythmus; Caption mit Auswahl-Frage und Next-Ankündigung. SKALIEREN: Nichts Neues skalieren. Das Ranking-Format bleibt vorsichtig im Plan (beste Reels skip rate der drei neuen Reels), wird aber wegen nur 45 Views nicht ausgebaut.
+- Wochenbilanz 14. bis 21. Dezember 2026: Views 591 (Vorperiode 588, +0,5 %), Viewers 512 (Vorperiode 459, +11,5 %), Content interactions 5 (Vorperiode 7, -28,6 %), Likes 4, Comments 0, Saves 0, Shares: Status „Not available“ (kein Wert, nicht 0). Profile Visits 1 (Vorperiode 5, -80 %), Profile activity 1 (Vorperiode 5, -80 %). Followers (Total Followers): 8, unverändert zum Donnerstags-Check. Number of Reels 7, Number of Posts 0, Number of Stories 0. Alle Views kamen laut Breakdown zu 100 % von Non-followers.
+- Die 7 Reels der Woche (Views, Lifetime-Stand 21.12.): Skorpion 17.12. Views 129 – https://www.instagram.com/reel/DhD1LeSO1RS/ ; Steinbock 19.12. Views 122 – https://www.instagram.com/reel/DhI6_tDRLmp/ ; Schütze 18.12. Views 107 – https://www.instagram.com/reel/DhGWMU0BGK2/ ; Jungfrau 20.12. Views 106 – https://www.instagram.com/reel/DhLfymcBMzF/ ; Zwillinge 14.12. Views 55 – https://www.instagram.com/reel/Dg8F58GgdEs/ ; Ranking „3 Sternzeichen, die im Streit einfach leise werden“ 16.12. Views 52 – https://www.instagram.com/reel/DhBUK7Vz16s/ ; Waage 15.12. Views 6 – https://www.instagram.com/reel/Dg-n0YjhDRe/
+- Stärkster Beleg der Woche: Das Skorpion-Reel mit dem Urteil-Hook nach der neuen Hook-Regel („Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“) hat Reels skip rate 48,2 % und Average watch time 9s bei 23s Länge – deutlich besser als Steinbock (Reels skip rate 71,7 %, Average watch time 3s) und Waage (Reels skip rate 100 %, Average watch time 2s, Views 6). Urteil-Hooks sind damit der einzige klare Gewinner der Woche.
+- Experiment-Entscheidung: Das Kommentar-Experiment „Auswahl-Frage JA oder ÜBERTRIEBEN im Reel“ (15. bis 21.12.) wird VERWORFEN. Ergebnis: Comments 0 bei allen 7 Reels, Account-Comments 0 trotz 591 Views. Die Auswahl-Frage hat keinen einzigen Kommentar erzeugt. Neues Experiment ab 21.12. siehe unten – nur die Schluss-Frage ändert sich, sonst nichts.
+- ALARM Carousel: Das für Sonntag, 20. Dezember 2026, 19 Uhr geplante erste Carousel „3 Sternzeichen, die nie zuerst schreiben“ wurde NICHT veröffentlicht (Number of Posts 0, Post-Liste der Woche leer). Das Reel ersetzt das Carousel nicht. Das Carousel wird am Sonntag, 27. Dezember 2026, 19 Uhr nachgeholt (Thema unten). Bitte in der Bestätigung ausdrücklich erklären, warum es am 20.12. ausgefallen ist.
+- Abweichung vom Plan: Geplant waren 18.12. Jungfrau, 19.12. Löwe Runde 2, 20.12. Widder. Veröffentlicht wurden 18.12. Schütze, 19.12. Steinbock, 20.12. Jungfrau (mit Hooks im alten Beobachtungs-Stil statt Urteil-Hook). Ab sofort gilt die Themenliste unten exakt; Themen, Reihenfolge und Hook-Sätze nicht eigenständig tauschen.
+- Stopp / Fortführen / Skalieren (Stand 21. Dezember 2026): STOPP: Auswahl-Frage JA/ÜBERTRIEBEN als Kommentar-Hebel (0 Comments in 7 Reels); Beobachtungs-Hooks ohne Urteil entgegen der Hook-Regel NEU; eigenmächtige Themen-/Reihenfolgewechsel; ein Sonntag ohne Carousel. FORTFÜHREN: Urteil-Hook-Regel von Deniz (17.12.) für jedes Reel; tägliches Reel; Länge 15 bis 25 Sekunden; Hook in den ersten 3 Sekunden als Text und Sprache; Teilen-Aufforderung „Schick das deinem [Sternzeichen]“; Next-Ankündigung am Ende; Caption-Struktur. SKALIEREN: Urteil-Hooks zum Standard für alle Reels machen (Skorpion-Beleg: beste Views, beste Reels skip rate, beste Average watch time der Woche). Kein anderes Format skalieren – Ranking diese Woche nur Views 52.
 
 ## Hook-Regel NEU (Deniz, 17. Dezember 2026, ersetzt alle bisherigen Hook-Formulierungen)
 
-Jeder Hook ist ab sofort EIN plakatives Urteil in ganz einfachen Worten, das jeder in der ersten Sekunde versteht und bei dem man sofort denkt: „What the fuck.“ Keine Beobachtung ohne Urteil, keine verschachtelten Sätze, keine Sätze, bei denen man erst fragen muss, was daran schlimm oder besonders ist.
-
-- Bauform: ein Satz, ein Sternzeichen oder eine klar benannte Gruppe, ein hartes Wertwort (Superlativ wie größte, schlimmste, treueste oder ein Absolutwort wie NIE, IMMER, GARANTIERT), ein Thema, zu dem jeder eine Meinung hat: Lügen, Treue, Fremdgehen, Ex, Eifersucht, Vergessen.
-- Beispiele in genau dieser Bauart: „Waagen sind die größten Lügner in Beziehungen.“ „Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“ „Diese 3 Sternzeichen gehen fremd, sobald es langweilig wird.“ „Fische verlieben sich in jeden, der nett zu ihnen ist.“ „Dein Ex war kein schlechter Mensch. Er war Zwilling.“
-- Beleg aus der Nische: @herr_david erreicht mit glasklaren Alltags-Urteilen („Wie man Sternzeichen beruhigt, wenn sie SAUER sind“) 13.000 Likes und 990 Kommentare; @sternenhimmel.de mit dem Superlativ-Hook „Die ehrlichsten Sternzeichen“ 5.546 Likes und 1.004 Kommentare. Die bisherigen @kopfsatz-Hooks waren dagegen Beobachtungen („Ich kann mich nicht entscheiden“) und sind an der Skip-Rate gescheitert.
-- Der Hook steht wie bisher in den ersten 3 Sekunden als großer Text und gesprochener Satz. Erst danach kommen die zwei Beobachtungen und die Pointe. Das Kommentar-Experiment (Auswahl-Frage am Ende) bleibt unverändert, die Hook-Regel ist die einzige von Deniz angeordnete Änderung.
+Jeder Hook ist EIN plakatives Urteil in ganz einfachen Worten, das jeder in der ersten Sekunde versteht. Bauform: ein Satz, ein Sternzeichen oder eine klar benannte Gruppe, ein hartes Wertwort (Superlativ wie größte, schlimmste, treueste oder Absolutwort wie NIE, IMMER, GARANTIERT), ein Thema, zu dem jeder eine Meinung hat: Lügen, Treue, Fremdgehen, Ex, Eifersucht, Vergessen. Beispiele: „Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“ „Jungfrauen finden an ALLEM einen Fehler. Auch an dir.“ Der Hook steht in den ersten 3 Sekunden als großer Text und gesprochener Satz. Erst danach kommen zwei Beobachtungen und die Pointe. Keine Beobachtung ohne Urteil, keine verschachtelten Sätze.
 
 ## Themen und Hook-Sätze der nächsten Beiträge
 
-- 17. Dezember, Beziehung Skorpion (bereits angekündigt mit „Morgen: Was der Skorpion denkt, aber nie sagt“), NEUER Hook nach der neuen Regel: „Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“ (ersetzt den bisher geplanten Hook „Ich sag nichts. Aber ich hab alles gesehen.“)
-- 18. Dezember, Jungfrau: „Jungfrauen finden an ALLEM einen Fehler. Auch an dir.“
-- 19. Dezember, Löwe Runde 2 (Löwe war mit Views 143 am 7. Dezember der stärkste Beitrag der Vorwoche; neue Situation, keine Wiederholung): „Löwen sind die größten Selbstdarsteller von allen.“
-- 20. Dezember, Widder: „Widder verlieben sich in 3 Tagen. Und vergessen dich in 2.“ Dazu am selben Tag das erste Sonntags-Carousel um 19 Uhr (siehe Carousel-Regel unten), das Reel wird dadurch nicht ersetzt.
-- 21. Dezember, Krebs Beziehung (nur falls der Montags-Check keine andere Vorgabe gibt): „Krebse verzeihen dir. Aber sie vergessen es NIE.“
+- 21. Dezember, Krebs (im Jungfrau-Reel bereits angekündigt: „Morgen: Was der Krebs denkt, aber nie sagt“): „Krebse verzeihen dir. Aber sie vergessen es NIE.“
+- 22. Dezember, Widder (am 20.12. ausgefallen, wird nachgeholt): „Widder sind die Ungeduldigsten von allen. Zwei Minuten Warten sind Folter.“
+- 23. Dezember, Löwe Runde 2 (am 19.12. ausgefallen, wird nachgeholt; neue Situation, keine Wiederholung der Pointe vom 7. Dezember): „Löwen sind die größten Selbstdarsteller von allen.“
+- 24. Dezember, Fische: „Fische verlieben sich in jeden, der nett zu ihnen ist.“
 
-Jedes Reel endet weiter mit der Auswahl-Kommentar-Frage im Reel selbst: „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“, dann „Schick das deinem [Sternzeichen].“, dann der Ankündigung des nächsten Beitrags.
-
-Jeder Hook folgt der neuen Hook-Regel oben: ein plakatives Urteil, in einer Sekunde verständlich. Hooks, die nur eine Eigenschaft oder Beobachtung beschreiben (wie der Waage-Satz vom 15. Dezember), werden nicht produziert.
+Jedes Reel endet ab sofort mit der neuen Experiment-Frage (siehe Experiment), dann „Schick das deinem [Sternzeichen].“, dann der Ankündigung des nächsten Beitrags.
 
 ## Carousel-Regel (verbindlich, von Deniz am 8. Dezember 2026 angenommen)
 
 - Zusätzlich zum täglichen Reel kommt bei @kopfsatz einmal pro Woche ein Carousel, sonntags gegen 19 Uhr Europe/Berlin, nicht als Ersatz für das Reel.
-- Vor dem Ende des laufenden Hook-Experiments am 14. Dezember 2026 kein Carousel posten und keine weitere Variable ändern. Das Hook-Experiment ist am 14. Dezember 2026 planmäßig zu Ende gegangen; das erste Carousel bleibt beim geplanten Termin.
-- Das erste Carousel ist für Sonntag, 20. Dezember 2026, gegen 19 Uhr geplant, als Ranking oder Wochenrückblick.
-- Nächstes Sonntags-Carousel: Sonntag, 20. Dezember 2026, 19 Uhr Europe/Berlin, Thema Ranking „3 Sternzeichen, die nie zuerst schreiben“. Erste Folie mit starkem Text-Hook und Frage: „3 Sternzeichen, die nie zuerst schreiben – bei wem wartest du immer?“ Danach pro Folie ein Sternzeichen mit einem konkreten Satz (Vorschlag: 3. Zwillinge „Ich hab nur kurz nicht geantwortet. In meinem Kopf war es ein langes Gespräch.“, 2. Skorpion „Ich sag nichts. Aber ich hab alles gesehen.“, 1. Steinbock „Ich hab Gefühle. Ich hab nur auch einen Plan.“), letzte Folie mit Kommentar-Frage „Trifft das zu oder ist das übertrieben?“ und Teilen-Aufforderung „Schick das deinem [Sternzeichen]“. Themenwahl mit Datenbeleg: Das gleichnamige Ranking-Reel vom 1. Dezember erreichte Views 142 und gehört zu den stärksten Beiträgen des Kanals; das Ranking vom 16. Dezember hatte die beste Reels skip rate (66,7 Prozent) der drei Reels seit Montag.
+- Vor dem Ende des laufenden Hook-Experiments am 14. Dezember 2026 kein Carousel posten und keine weitere Variable ändern. Das Hook-Experiment ist am 14. Dezember 2026 planmäßig zu Ende gegangen.
+- Das erste Carousel war für Sonntag, 20. Dezember 2026, gegen 19 Uhr geplant und ist ausgefallen (Number of Posts 0 in der Wochenbilanz 14. bis 21.12.).
+- Nächstes Sonntags-Carousel: Sonntag, 27. Dezember 2026, 19 Uhr Europe/Berlin, Thema Ranking „3 Sternzeichen, die nie zuerst schreiben“ (Nachholtermin). Erste Folie mit starkem Text-Hook und Frage: „3 Sternzeichen, die NIE zuerst schreiben – bei wem wartest du immer?“ Danach pro Folie ein Sternzeichen mit einem konkreten Satz (3. Zwillinge „Ich hab nur kurz nicht geantwortet. In meinem Kopf war es ein langes Gespräch.“, 2. Skorpion „Ich sag nichts. Aber ich hab alles gesehen.“, 1. Steinbock „Ich hab Gefühle. Ich hab nur auch einen Plan.“), letzte Folie mit Kommentar-Frage „Trifft das zu oder ist das übertrieben?“ und Teilen-Aufforderung „Schick das deinem [Sternzeichen]“. Datenbeleg: Das gleichnamige Ranking-Reel vom 1. Dezember erreichte Views 143 und gehört zu den stärksten Beiträgen des Kanals.
 
 ## Das laufende Experiment
 
-- Name: Kommentar-Frage als Auswahl-Frage im Reel.
-- Einzige veränderte Variable: Die Kommentar-Frage steht im Reel selbst (gesprochen und als Text, in den letzten Sekunden) und ist als einfache Auswahl-Frage mit zwei kurzen Antwortworten formuliert: „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“ Bisher stand die offene Frage „Trifft das zu oder ist das übertrieben?“ nur in der Caption oder fehlte ganz.
-- Alles andere bleibt gleich: Hook zuerst, Format, Länge 15 bis 25 Sekunden, Stimme, Cover-Logik, Posting-Rhythmus und Caption-Struktur (Caption behält Frage und Next-Ankündigung wie bisher).
-- Laufzeit: 15. bis 21. Dezember 2026. Zwischenstand im Donnerstags-Check am 17. Dezember 2026: Comments weiter 0 bei nur 104 Views im Zeitraum, keine klare Richtung, Experiment unverändert weiterführen. Entscheidung über Übernehmen, Verwerfen oder Weiter testen im Montags-Check am 21. Dezember 2026.
-- Messgröße: Comments pro Reel (Ausgangswert: 0 bei allen sieben Reels der Woche vor dem Experiment und 0 bei den drei Reels seit Montag), daneben Views und Reels skip rate.
+- Name: Kommentar-Frage als persönliche Sternzeichen-Frage statt Auswahl-Frage.
+- Einzige veränderte Variable: Die Schluss-Frage im Reel (gesprochen und als Text, letzte Sekunden) und in der Caption lautet ab 21.12.: „Welches Sternzeichen macht das bei dir? Schreib es in die Kommentare.“ Sie ersetzt die Auswahl-Frage „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“, die in 7 Reels 0 Comments brachte und hiermit verworfen ist.
+- Alles andere bleibt gleich: Urteil-Hook zuerst, Format, Länge 15 bis 25 Sekunden, Stimme, Cover-Logik, Posting-Rhythmus, Teilen-Aufforderung, Next-Ankündigung und Caption-Struktur.
+- Laufzeit: 21. bis 28. Dezember 2026. Zwischenprüfung im Donnerstags-Check am 24. Dezember 2026, Entscheidung über Übernehmen, Verwerfen oder Weiter testen im Montags-Check am 28. Dezember 2026.
+- Messgröße: Comments pro Reel (Ausgangswert: 0 bei allen 7 Reels des Auswahl-Experiments), daneben Views und Reels skip rate.
 
 ## Verbindliche Vorgaben
 
 Bitte übernimm für den Instagram-Kanal @kopfsatz ab sofort diese Vorgaben:
 
-1. **Klare Positionierung:** Der Kanal steht für „Was dein Sternzeichen denkt, aber nie sagt“. Keine Inhalte über große Denker oder allgemeine Psychologie, solange Deniz nichts anderes vorgibt. Bio und Profilname sind bereits angepasst und bleiben unverändert.
-
-2. **Hook zuerst:** Jedes Reel beginnt in den ersten 3 Sekunden mit dem Hook als großem Text und gesprochenem Satz. Der Hook folgt der Hook-Regel NEU oben (Deniz, 17. Dezember 2026): ein plakatives Urteil in einfachen Worten, zum Beispiel „Skorpione vergessen NICHTS. Nie. Auch nicht in 10 Jahren.“ Erst danach folgt die Einordnung, um welches Sternzeichen es geht. Kein generischer Titel am Anfang, keine Beobachtung ohne Urteil.
-
-3. **Aufbau jedes Reels:** Hook-Satz, dann zwei kurze, konkrete Beobachtungen, dann eine ehrliche Pointe. Länge etwa 15 bis 25 Sekunden. Untertitel groß und gut lesbar, Cover mit Sternzeichen und Hook-Satz.
-
-4. **Kommentare und Teilen:** Am Ende immer eine einfache Frage stellen, aktuell als Auswahl-Frage im Reel: „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“ Danach darf die Teilen-Aufforderung kommen: „Schick das deinem [Sternzeichen].“
-
-5. **Follow-Grund:** Am Ende jedes Reels ankündigen, was als Nächstes kommt, zum Beispiel: „Morgen: Was der Steinbock denkt, aber nie sagt.“ So verstehen Zuschauer, warum sie folgen sollten.
-
-6. **Serie statt Wiederholung:** Zuerst alle zwölf Sternzeichen in der Serie „denkt, aber nie sagt“ abschließen (mit der Waage am 15. Dezember abgeschlossen). Danach Rankings, Vergleiche und Beziehungs-Themen testen, zum Beispiel „3 Sternzeichen, die nie zuerst schreiben“. Kein Sternzeichen mit derselben Pointe wiederholen.
-
-7. **Caption-Struktur:** Erste Zeile mit Sternzeichen und Hook, danach der Satz aus dem Reel, dann die Kommentar-Frage und die Teilen-Aufforderung. Hashtags: #sternzeichen, das jeweilige Sternzeichen, #astrologie und #horoskop.
-
-8. **Experiment-Regel:** Nur eine Sache pro Experiment ändern. Format, Länge, Stimme, Posting-Rhythmus und Caption-Struktur sonst gleich lassen, damit die Wirkung sauber messbar bleibt.
-
+1. **Klare Positionierung:** Der Kanal steht für „Was dein Sternzeichen denkt, aber nie sagt“. Keine Inhalte über große Denker oder allgemeine Psychologie, solange Deniz nichts anderes vorgibt. Bio und Profilname bleiben unverändert.
+2. **Hook zuerst, als Urteil:** Jedes Reel beginnt in den ersten 3 Sekunden mit dem Urteil-Hook nach der Hook-Regel NEU oben als großem Text und gesprochenem Satz. Kein generischer Titel am Anfang, keine Beobachtung ohne Urteil.
+3. **Aufbau jedes Reels:** Hook-Satz, dann zwei kurze, konkrete Beobachtungen, dann eine ehrliche Pointe. Länge 15 bis 25 Sekunden. Untertitel groß und gut lesbar, Cover mit Sternzeichen und Hook-Satz.
+4. **Kommentare und Teilen:** Am Ende immer die Experiment-Frage „Welches Sternzeichen macht das bei dir? Schreib es in die Kommentare.“, danach „Schick das deinem [Sternzeichen].“
+5. **Follow-Grund:** Am Ende jedes Reels ankündigen, was als Nächstes kommt. So verstehen Zuschauer, warum sie folgen sollten.
+6. **Serie statt Wiederholung:** Kein Sternzeichen mit derselben Pointe wiederholen. Themenliste und Reihenfolge aus dieser Datei exakt einhalten, nicht eigenständig tauschen.
+7. **Caption-Struktur:** Erste Zeile mit Sternzeichen und Hook, danach der Satz aus dem Reel, dann die Experiment-Frage und die Teilen-Aufforderung. Hashtags: #sternzeichen, das jeweilige Sternzeichen, #astrologie und #horoskop.
+8. **Experiment-Regel:** Nur eine Sache pro Experiment ändern. Format, Länge, Stimme, Posting-Rhythmus und Caption-Struktur sonst gleich lassen.
 9. **Qualität:** Keine Wasserzeichen von Drittplattformen, keine kopierten Inhalte, keine Heil- oder Zukunftsversprechen. Astrologie als Unterhaltung formulieren, nicht als Tatsache.
+10. **Carousel-Pflicht:** Jeden Sonntag gegen 19 Uhr Europe/Berlin ein Carousel zusätzlich zum Reel. Ausfall wie am 20.12. in der Bestätigung erklären.
 
 ## Zusammenarbeit
 
