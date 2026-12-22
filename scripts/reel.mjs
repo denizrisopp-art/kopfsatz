@@ -136,6 +136,15 @@ function szenenPlan(e, teile) {
   for (let i = h; i < teile.length; i++) {
     const t = teile[i].trim();
     // Seit 15.12. (Flocke/Deniz 14.12.): Auswahl-Frage im Reel, z. B. „Trifft das zu? Schreib JA oder ÜBERTRIEBEN.“
+    // Seit 22.12. (ANWEISUNGEN.md 21.12.): Kommentar-Frage „Welches Sternzeichen macht das bei dir? Schreib es in die Kommentare.“
+    const kf = t.match(/^(Welche[sr]?\s+(?:Sternzeichen|Zeichen)\b[^?]*\?)\s*((?:Schreib|Sag|Verrat)[^.!]*[.!])?\s*(.*)$/u);
+    if (kf) {
+      const andere = ['Skorpion', 'Zwillinge', 'Widder', 'Krebs', 'Löwe', 'Jungfrau', 'Waage', 'Fische', 'Stier', 'Schütze', 'Steinbock', 'Wassermann']
+        .filter((z) => z !== zeichenName && z + 'n' !== zeichenName);
+      const b = { art: 'frage', teile: 1, kommentar: true, text: kf[1], aufruf: (kf[2] || 'Schreib es in die Kommentare.').trim(), antworten: andere.slice(0, 3) };
+      if (kf[3]) { const en = endeText(kf[3], e); b.rest = en.rest; b.etikett = en.etikett; }
+      plan.push(b); continue;
+    }
     const fr = t.match(/^(Trifft das zu\?)\s*(.*?\.)\s*(.*)$/u);
     if (fr) {
       const antworten = (fr[2].match(/(?<!\p{L})\p{Lu}{2,}(?!\p{L})/gu) || []);
