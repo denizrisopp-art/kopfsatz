@@ -663,7 +663,7 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
 // mit eigenem Aufbau: Typisch, Aber, Zeichen-Karte, Platz (Ranking), Tipp, Ende. Harte, schnelle Schnitte (Punch-in),
 // letzte Bilder blenden zurück auf den Hook (Loop für TikTok/Rewatch).
 export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'tipp' | 'frage' | 'ende';
-export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number; antworten?: string[]; rest?: string }
+export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string }
 
 const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.ReactNode }> = ({ dauer, sofort, children }) => {
   const f = useCurrentFrame();
@@ -709,6 +709,47 @@ const GrossText: React.FC<{ text: string; start?: number; groesse?: number; seri
       }}
       hlStyle={{ color: hlFarbe, fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round((serif ? g * 1.08 : g) * 1.1) }}
     />
+  );
+};
+
+// Seit 22.12. (ANWEISUNGEN.md 21.12.): Kommentar-Frage. Frage groß, darunter ein Kommentarfeld,
+// in das nacheinander Sternzeichen getippt werden (Cursor blinkt), plus Sprechblasen-Symbol und Aufruf.
+const KommentarFrage: React.FC<{ b: SzenenBild }> = ({ b }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const feld = spring({ frame: f - 8, fps, config: { damping: 13, stiffness: 160 } });
+  const namen = b.antworten?.length ? b.antworten : ['Skorpion', 'Zwillinge', 'Widder'];
+  // Tippen: je Name 3 Bilder pro Buchstabe, 10 Bilder stehen lassen, dann der nächste
+  let t = Math.max(0, f - 14), idx = 0, getippt = '';
+  for (;;) {
+    const n = namen[idx % namen.length];
+    const lang = n.length * 3 + 10;
+    if (t < lang) { getippt = n.slice(0, Math.min(n.length, Math.floor(t / 3) + 1)); break; }
+    t -= lang; idx++;
+    if (idx > 40) break;
+  }
+  const cursor = Math.floor(f / 8) % 2 === 0 ? 1 : 0;
+  const puls = 1 + 0.06 * Math.max(0, Math.sin((f - 14) / 6));
+  return (
+    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 300, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 52 }}>
+      <GrossText text={b.text} start={0} mitte groesse={100} />
+      <div style={{ opacity: Math.min(1, feld * 1.3), transform: `translateY(${(1 - feld) * 40}px) scale(${0.9 + 0.1 * feld})`, display: 'flex', alignItems: 'center', gap: 26, width: '92%', padding: '26px 34px', borderRadius: 999, background: '#ffffff12', border: `3px solid ${C.akzent}88`, boxShadow: `0 0 50px ${C.akzent}44` }}>
+        <svg width={64} height={64} viewBox="0 0 24 24" style={{ flex: 'none', transform: `scale(${puls})` }}>
+          <path d="M12 3C6.5 3 2 6.8 2 11.5c0 2.3 1.1 4.4 2.9 6L4 21.5l4.6-2.2c1.1.3 2.2.5 3.4.5 5.5 0 10-3.8 10-8.3S17.5 3 12 3z" fill={C.akzent} />
+        </svg>
+        <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 64, color: C.text, whiteSpace: 'nowrap' }}>
+          {getippt}
+          <span style={{ opacity: cursor, color: C.akzent, marginLeft: 4 }}>|</span>
+        </div>
+      </div>
+      {b.aufruf ? <Etikett text={b.aufruf.replace(/[.!]$/, '')} start={12} farbe={C.koralle} /> : null}
+      {b.rest ? (
+        <div style={{ marginTop: 10, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
+          <GrossText text={b.rest} start={14} serif mitte groesse={70} />
+          {b.etikett ? <Etikett text={b.etikett} farbe={C.akzent} statisch /> : null}
+        </div>
+      ) : null}
+    </div>
   );
 };
 
@@ -784,6 +825,7 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
         </Block>
       </>
     );
+  if (b.art === 'frage' && b.kommentar) return <KommentarFrage b={b} />;
   if (b.art === 'frage') {
     // Seit 15.12. (Flocke/Deniz 14.12.): Auswahl-Frage im Bild, zwei Antwortwörter als Knöpfe
     const ant = b.antworten ?? [];
