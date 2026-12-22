@@ -38,6 +38,21 @@ Instagram Dg8F58GgdEs, Technik-Stand PR #7 / 922533b). Dieses Format ist gesetzt
 (z. B. Hook-Satz, Länge eines Teils, Frage-Wortlaut, Farbe einer Szene), benennen, was gemessen wird, und mit dem Referenz-Reel
 vergleichen. Format, Szenenfolge oder Look als Ganzes umbauen nur mit ausdrücklichem OK von Deniz.
 
+## Du-Szenen seit 22.12.2026 (Deniz, 22.12.: „sofort ab heute“)
+
+Test über 7 Reels vom 22. bis 28.12.2026. Für diese Reels ersetzt dieser Abschnitt Themen, Reihenfolge, Hook-Sätze und die
+gesprochene Ankündigung aus `ANWEISUNGEN.md` (Stand 21.12.). Danach gilt wieder die Leitung aus `ANWEISUNGEN.md`,
+falls Deniz nichts anderes entscheidet.
+
+- **Reihenfolge (nicht tauschen):** 22. Löwe, 23. Fische, 24. Stier, 25. Skorpion („Du antwortest … nicht“), 26. Wassermann,
+  27. Waage, 28. Zwillinge („Du streitest mit …“). Die acht vorher geplanten Folgen folgen unverändert ab 29.12.
+- **Hook:** eine Szene zwischen dir und dem Zeichen, zwei kurze Sätze, mit hartem Wort (NIE, IMMER, GENAUSO).
+- **Länge:** 15 bis 17 s, Sprechtext rund 217 bis 240 Zeichen (gemessen: 13,5 bis 14,8 Zeichen pro Sekunde).
+- **„Morgen: …“** steht nur in der Caption, wird nicht gesprochen.
+- **Unverändert:** Look, Szenenfolge, Stimme, Kommentar-Frage vom 21.12., „Schick das deinem <Zeichen>.“, Karussell am 27.12.
+- **Messgröße:** mindestens 7 Shares über alle 7 Reels auf TikTok (je 48 h nach dem Post) und im Schnitt 8 s Wiedergabe.
+  Das Kommentar-Experiment bis 28.12. ist dadurch nicht mehr sauber vergleichbar.
+
 ## Ergänzung 14.12.2026 (Leitung Flocke, von Deniz übernommen, gilt bis zum Check 17.12.)
 
 - Länge 15 bis 25 s, Sprechtext rund 290 bis 340 Zeichen (gemessen: 16 Zeichen pro Sekunde).
