@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-27",
+ "datum": "2026-12-27",
+ "status": "geprueft",
+ "serie": "Sonntags-Ranking",
+ "folien": [
+  {
+   "art": "hook",
+   "gedanke": "Ich hab dein Profil dreimal angeschaut. *Geschrieben* hab ich nicht.",
+   "titel": "3 Sternzeichen, die NIE zuerst schreiben.",
+   "frage": "Bei wem wartest du immer? →"
+  },
+  {
+   "art": "platz",
+   "platz": 3,
+   "zeichen": "Zwillinge",
+   "satz": "Ich hab nur kurz nicht geantwortet. In meinem Kopf war es ein langes *Gespräch*."
+  },
+  {
+   "art": "platz",
+   "platz": 2,
+   "zeichen": "Skorpion",
+   "satz": "Ich sag nichts. Aber ich hab alles *gesehen*."
+  },
+  {
+   "art": "platz",
+   "platz": 1,
+   "zeichen": "Steinbock",
+   "satz": "Ich hab Gefühle. Ich hab nur auch einen *Plan*."
+  },
+  {
+   "art": "ende",
+   "frage": "Trifft das zu oder ist das *übertrieben*?",
+   "teilen": "Schick das deinem Steinbock.",
+   "naechstes": "Jeden Sonntag ein neues Ranking."
+  }
+ ],
+ "caption": "3 Sternzeichen, die NIE zuerst schreiben. Bei wem wartest du immer?\n\n3. Zwillinge: Ich hab nur kurz nicht geantwortet. In meinem Kopf war es ein langes Gespräch.\n2. Skorpion: Ich sag nichts. Aber ich hab alles gesehen.\n1. Steinbock: Ich hab Gefühle. Ich hab nur auch einen Plan.\n\nTrifft das zu oder ist das übertrieben?\n\nSchick das deinem Steinbock.",
+ "hashtags": "#sternzeichen #zwillinge #skorpion #steinbock #astrologie #horoskop",
+ "notiz": "Nachholtermin des ausgefallenen Karussells vom 20.12. (ANWEISUNGEN.md 21.12.): Thema, Zeichen und Sätze von Flocke vorgegeben. Gedankenstrich aus der Vorgabe durch zwei Zeilen ersetzt. Typen-Spiel, Astrologie als Unterhaltung."
+}
