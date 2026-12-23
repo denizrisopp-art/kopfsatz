@@ -2847,7 +2847,7 @@
    "Hör sie ganz an. Das Beste kommt am Ende.",
    "Schick das deinem Zwilling."
   ],
-  "caption": "Zwillinge Sternzeichen: Du streitest mit deinem Zwilling. Er hat IMMER das letzte Wort.\n\nVier Minuten Sprachnachricht. Aber morgen hat er alles vergessen.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Zwilling.\n\nMorgen: Was der Widder denkt, aber nie sagt.",
+  "caption": "Zwillinge Sternzeichen: Du streitest mit deinem Zwilling. Er hat IMMER das letzte Wort.\n\nVier Minuten Sprachnachricht. Aber morgen hat er alles vergessen.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Zwilling.\n\nMorgen: Dein Widder, wenn du absagst.",
   "hashtags": "#sternzeichen #zwillinge #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
@@ -2859,7 +2859,595 @@
   "caption_tiktok": "Zwillinge Sternzeichen: Du streitest mit deinem Zwilling. Er hat IMMER das letzte Wort.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Zwilling.\n#sternzeichen #zwillinge #astrologie #horoskop"
  },
  {
-  "id": "2026-12-29-widder-kopfsatz-2",
+  "id": "2026-12-29-widder-du-szene",
+  "modus": "sterne",
+  "serie": "Wenn du absagst",
+  "hook": "Du sagst deinem Widder ab. Er steht *SCHON* vor der Tür.",
+  "hook_alt": "Du sagst deinem Widder ab. Er steht SCHON vor der Tür.",
+  "zitat": "Was jeder *Widder* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Das Treffen war eigentlich erst um acht.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber böse ist er nur zwei Minuten.",
+  "urteil": "teilweise",
+  "tipp": "Mach auf. Er hat eh schon geklingelt.",
+  "ende": "Schick das deinem *Widder*.",
+  "etiketten": [
+   "",
+   "Typisch Widder",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Widder",
+   "unter": "Feuerzeichen · 21.03. bis 20.04."
+  },
+  "sprechtext": [
+   "Du sagst deinem Widder ab.",
+   "Er steht SCHON vor der Tür.",
+   "Das Treffen war eigentlich erst um acht.",
+   "Aber böse ist er nur zwei Minuten.",
+   "Dann plant er dich für morgen ein. Um sieben.",
+   "Mach auf. Er hat eh schon geklingelt.",
+   "Schick das deinem Widder."
+  ],
+  "caption": "Widder Sternzeichen: Du sagst deinem Widder ab. Er steht SCHON vor der Tür.\n\nDas Treffen war eigentlich erst um acht. Aber böse ist er nur zwei Minuten.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Widder.\n\nMorgen: Dein Krebs, wenn du absagst.",
+  "hashtags": "#sternzeichen #widder #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-23",
+  "notiz": "Du-Szene mit Chat im Hook (Deniz, 23.12.: ab 29.12., siehe REGELN-REICHWEITE.md). Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_chat",
+  "format": "szenen",
+  "satz": "Du sagst deinem Widder ab. Er steht *SCHON* vor der Tür.",
+  "chat": {
+   "name": "Dein Widder",
+   "status": "online",
+   "nachrichten": [
+    {
+     "von": "du",
+     "text": "Schaff es heute nicht.",
+     "zeit": "18:40",
+     "ab": 0
+    },
+    {
+     "von": "er",
+     "text": "Zu spät.",
+     "zeit": "18:41",
+     "ab": 0.25
+    },
+    {
+     "von": "er",
+     "text": "Bin schon da.",
+     "zeit": "18:42",
+     "ab": 0.47
+    },
+    {
+     "von": "er",
+     "text": "Mach auf.",
+     "zeit": "18:42",
+     "ab": 0.7
+    }
+   ]
+  },
+  "caption_tiktok": "Widder Sternzeichen: Du sagst deinem Widder ab. Er steht SCHON vor der Tür.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Widder.\n#sternzeichen #widder #astrologie #horoskop"
+ },
+ {
+  "id": "2026-12-30-krebs-du-szene",
+  "modus": "sterne",
+  "serie": "Wenn du absagst",
+  "hook": "Du sagst deinem Krebs ab. Er hat *IMMER* schon gekocht.",
+  "hook_alt": "Du sagst deinem Krebs ab. Er hat IMMER schon gekocht.",
+  "zitat": "Was jeder *Krebs* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Für zwei. Mit Nachtisch und Kerze.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber er stellt dir eine Portion kalt.",
+  "urteil": "teilweise",
+  "tipp": "Hol sie morgen ab. Und bleib zum Essen.",
+  "ende": "Schick das deinem *Krebs*.",
+  "etiketten": [
+   "",
+   "Typisch Krebs",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Krebs",
+   "unter": "Wasserzeichen · 22.06. bis 22.07."
+  },
+  "sprechtext": [
+   "Du sagst deinem Krebs ab.",
+   "Er hat IMMER schon gekocht.",
+   "Für zwei. Mit Nachtisch und Kerze.",
+   "Aber er stellt dir eine Portion kalt.",
+   "Mit einem Zettel drauf. Und einem kleinen Herz.",
+   "Hol sie morgen ab. Und bleib zum Essen.",
+   "Schick das deinem Krebs."
+  ],
+  "caption": "Krebs Sternzeichen: Du sagst deinem Krebs ab. Er hat IMMER schon gekocht.\n\nFür zwei. Mit Nachtisch und Kerze. Aber er stellt dir eine Portion kalt.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Krebs.\n\nMorgen: Deine Jungfrau, wenn du absagst.",
+  "hashtags": "#sternzeichen #krebs #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-23",
+  "notiz": "Du-Szene mit Chat im Hook (Deniz, 23.12.: ab 29.12., siehe REGELN-REICHWEITE.md). Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_chat",
+  "format": "szenen",
+  "satz": "Du sagst deinem Krebs ab. Er hat *IMMER* schon gekocht.",
+  "chat": {
+   "name": "Dein Krebs",
+   "status": "online",
+   "nachrichten": [
+    {
+     "von": "du",
+     "text": "Muss leider absagen.",
+     "zeit": "18:12",
+     "ab": 0
+    },
+    {
+     "von": "er",
+     "text": "Kein Problem.",
+     "zeit": "18:13",
+     "ab": 0.25
+    },
+    {
+     "von": "er",
+     "text": "Das Essen hält sich.",
+     "zeit": "18:14",
+     "ab": 0.47
+    },
+    {
+     "von": "er",
+     "text": "Drei Tage.",
+     "zeit": "18:14",
+     "ab": 0.7
+    }
+   ]
+  },
+  "caption_tiktok": "Krebs Sternzeichen: Du sagst deinem Krebs ab. Er hat IMMER schon gekocht.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Krebs.\n#sternzeichen #krebs #astrologie #horoskop"
+ },
+ {
+  "id": "2026-12-31-jungfrau-du-szene",
+  "modus": "sterne",
+  "serie": "Wenn du absagst",
+  "hook": "Du sagst deiner Jungfrau Silvester ab. Sie hatte *IMMER* einen Plan B.",
+  "hook_alt": "Du sagst deiner Jungfrau Silvester ab. Sie hatte IMMER einen Plan B.",
+  "zitat": "Was jede *Jungfrau* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Und C. Und eine Liste für D.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber Plan A warst du.",
+  "urteil": "teilweise",
+  "tipp": "Komm doch noch. Dein Platz hat ein Namensschild.",
+  "ende": "Schick das deiner *Jungfrau*.",
+  "etiketten": [
+   "",
+   "Typisch Jungfrau",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Jungfrau",
+   "unter": "Erdzeichen · 24.08. bis 23.09."
+  },
+  "sprechtext": [
+   "Du sagst deiner Jungfrau Silvester ab.",
+   "Sie hatte IMMER einen Plan B.",
+   "Und C. Und eine Liste für D.",
+   "Aber Plan A warst du.",
+   "Die Raketen sind trotzdem nach Farbe sortiert.",
+   "Komm doch noch. Dein Platz hat ein Namensschild.",
+   "Schick das deiner Jungfrau."
+  ],
+  "caption": "Jungfrau Sternzeichen: Du sagst deiner Jungfrau Silvester ab. Sie hatte IMMER einen Plan B.\n\nUnd C. Und eine Liste für D. Aber Plan A warst du.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deiner Jungfrau.\n\nMorgen: Dein Schütze, wenn du absagst.",
+  "hashtags": "#sternzeichen #jungfrau #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-23",
+  "notiz": "Du-Szene mit Chat im Hook (Deniz, 23.12.: ab 29.12., siehe REGELN-REICHWEITE.md). Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_chat",
+  "format": "szenen",
+  "satz": "Du sagst deiner Jungfrau Silvester ab. Sie hatte *IMMER* einen Plan B.",
+  "chat": {
+   "name": "Deine Jungfrau",
+   "status": "online",
+   "nachrichten": [
+    {
+     "von": "du",
+     "text": "Schaffe Silvester nicht.",
+     "zeit": "16:05",
+     "ab": 0
+    },
+    {
+     "von": "er",
+     "text": "Ok. Dann Plan B.",
+     "zeit": "16:06",
+     "ab": 0.25
+    },
+    {
+     "von": "er",
+     "text": "Liste kommt gleich.",
+     "zeit": "16:07",
+     "ab": 0.47
+    },
+    {
+     "von": "er",
+     "text": "Liste_final_3.pdf",
+     "zeit": "16:07",
+     "ab": 0.7
+    }
+   ]
+  },
+  "caption_tiktok": "Jungfrau Sternzeichen: Du sagst deiner Jungfrau Silvester ab. Sie hatte IMMER einen Plan B.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deiner Jungfrau.\n#sternzeichen #jungfrau #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-01-schuetze-du-szene",
+  "modus": "sterne",
+  "serie": "Wenn du absagst",
+  "hook": "Du sagst deinem Schützen ab. Er ist selbst *GAR NICHT* da.",
+  "hook_alt": "Du sagst deinem Schützen ab. Er ist selbst GAR NICHT da.",
+  "zitat": "Was jeder *Schütze* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Er sitzt spontan im Zug nach Prag.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber er hat an dich gedacht.",
+  "urteil": "teilweise",
+  "tipp": "Pack ein. Der nächste Zug fährt um acht.",
+  "ende": "Schick das deinem *Schützen*.",
+  "etiketten": [
+   "",
+   "Typisch Schütze",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Schütze",
+   "unter": "Feuerzeichen · 23.11. bis 21.12."
+  },
+  "sprechtext": [
+   "Du sagst deinem Schützen ab.",
+   "Er ist selbst GAR NICHT da.",
+   "Er sitzt spontan im Zug nach Prag.",
+   "Aber er hat an dich gedacht.",
+   "Dein Ticket hat er auch schon gekauft. Seit gestern.",
+   "Pack ein. Der nächste Zug fährt um acht.",
+   "Schick das deinem Schützen."
+  ],
+  "caption": "Schütze Sternzeichen: Du sagst deinem Schützen ab. Er ist selbst GAR NICHT da.\n\nEr sitzt spontan im Zug nach Prag. Aber er hat an dich gedacht.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Schützen.\n\nMorgen: Dein Steinbock, wenn du reden willst.",
+  "hashtags": "#sternzeichen #schütze #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-23",
+  "notiz": "Du-Szene mit Chat im Hook (Deniz, 23.12.: ab 29.12., siehe REGELN-REICHWEITE.md). Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_chat",
+  "format": "szenen",
+  "satz": "Du sagst deinem Schützen ab. Er ist selbst *GAR NICHT* da.",
+  "chat": {
+   "name": "Dein Schütze",
+   "status": "online",
+   "nachrichten": [
+    {
+     "von": "du",
+     "text": "Kann heute doch nicht.",
+     "zeit": "17:21",
+     "ab": 0
+    },
+    {
+     "von": "er",
+     "text": "Perfekt.",
+     "zeit": "17:22",
+     "ab": 0.25
+    },
+    {
+     "von": "er",
+     "text": "Bin im Zug nach Prag.",
+     "zeit": "17:23",
+     "ab": 0.47
+    },
+    {
+     "von": "er",
+     "text": "Kommst du?",
+     "zeit": "17:23",
+     "ab": 0.7
+    }
+   ]
+  },
+  "caption_tiktok": "Schütze Sternzeichen: Du sagst deinem Schützen ab. Er ist selbst GAR NICHT da.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Schützen.\n#sternzeichen #schütze #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-02-steinbock-du-szene",
+  "modus": "sterne",
+  "serie": "Wenn du reden willst",
+  "hook": "Du schreibst deinem Steinbock: Wir müssen reden. Er schickt *SOFORT* einen Termin.",
+  "hook_alt": "Du schreibst deinem Steinbock: Wir müssen reden. Er schickt SOFORT einen Termin.",
+  "zitat": "Was jeder *Steinbock* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Dienstag, 18 Uhr. Mit Tagesordnung.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber für dich sagt er alles andere ab.",
+  "urteil": "teilweise",
+  "tipp": "Sei pünktlich.",
+  "ende": "Schick das deinem *Steinbock*.",
+  "etiketten": [
+   "",
+   "Typisch Steinbock",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Steinbock",
+   "unter": "Erdzeichen · 22.12. bis 20.01."
+  },
+  "sprechtext": [
+   "Du schreibst deinem Steinbock: Wir müssen reden.",
+   "Er schickt SOFORT einen Termin.",
+   "Dienstag, 18 Uhr. Mit Tagesordnung.",
+   "Aber für dich sagt er alles andere ab.",
+   "Punkt drei heißt: Umarmung. Zehn Minuten.",
+   "Sei pünktlich.",
+   "Schick das deinem Steinbock."
+  ],
+  "caption": "Steinbock Sternzeichen: Du schreibst deinem Steinbock: Wir müssen reden. Er schickt SOFORT einen Termin.\n\nDienstag, 18 Uhr. Mit Tagesordnung. Aber für dich sagt er alles andere ab.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Steinbock.\n\nMorgen: Dein Löwe, wenn du reden willst.",
+  "hashtags": "#sternzeichen #steinbock #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-23",
+  "notiz": "Du-Szene mit Chat im Hook (Deniz, 23.12.: ab 29.12., siehe REGELN-REICHWEITE.md). Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_chat",
+  "format": "szenen",
+  "satz": "Du schreibst deinem Steinbock: Wir müssen reden. Er schickt *SOFORT* einen Termin.",
+  "chat": {
+   "name": "Dein Steinbock",
+   "status": "online",
+   "nachrichten": [
+    {
+     "von": "du",
+     "text": "Wir müssen reden.",
+     "zeit": "12:30",
+     "ab": 0
+    },
+    {
+     "von": "er",
+     "text": "Di, 18 Uhr passt.",
+     "zeit": "12:31",
+     "ab": 0.25
+    },
+    {
+     "von": "er",
+     "text": "Dauer: 45 Minuten.",
+     "zeit": "12:32",
+     "ab": 0.47
+    },
+    {
+     "von": "er",
+     "text": "Tagesordnung folgt.",
+     "zeit": "12:32",
+     "ab": 0.7
+    }
+   ]
+  },
+  "caption_tiktok": "Steinbock Sternzeichen: Du schreibst deinem Steinbock: Wir müssen reden. Er schickt SOFORT einen Termin.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Steinbock.\n#sternzeichen #steinbock #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-03-loewe-du-szene-2",
+  "modus": "sterne",
+  "serie": "Wenn du reden willst",
+  "hook": "Du schreibst deinem Löwen: Wir müssen reden. Er denkt, es geht *NUR* um ihn.",
+  "hook_alt": "Du schreibst deinem Löwen: Wir müssen reden. Er denkt, es geht NUR um ihn.",
+  "zitat": "Was jeder *Löwe* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Er hat sich extra die Haare gemacht.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber wenn du traurig bist, hört er zu.",
+  "urteil": "teilweise",
+  "tipp": "Sag ihm, dass es stimmt.",
+  "ende": "Schick das deinem *Löwen*.",
+  "etiketten": [
+   "",
+   "Typisch Löwe",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Löwe",
+   "unter": "Feuerzeichen · 23.07. bis 23.08."
+  },
+  "sprechtext": [
+   "Du schreibst deinem Löwen: Wir müssen reden.",
+   "Er denkt, es geht NUR um ihn.",
+   "Er hat sich extra die Haare gemacht.",
+   "Aber wenn du traurig bist, hört er zu.",
+   "Und danach sagt er: Ich war ein super Zuhörer.",
+   "Sag ihm, dass es stimmt.",
+   "Schick das deinem Löwen."
+  ],
+  "caption": "Löwe Sternzeichen: Du schreibst deinem Löwen: Wir müssen reden. Er denkt, es geht NUR um ihn.\n\nEr hat sich extra die Haare gemacht. Aber wenn du traurig bist, hört er zu.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Löwen.\n\nMorgen: Deine Waage, wenn du reden willst.",
+  "hashtags": "#sternzeichen #löwe #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-23",
+  "notiz": "Du-Szene mit Chat im Hook (Deniz, 23.12.: ab 29.12., siehe REGELN-REICHWEITE.md). Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_chat",
+  "format": "szenen",
+  "satz": "Du schreibst deinem Löwen: Wir müssen reden. Er denkt, es geht *NUR* um ihn.",
+  "chat": {
+   "name": "Dein Löwe",
+   "status": "online",
+   "nachrichten": [
+    {
+     "von": "du",
+     "text": "Wir müssen reden.",
+     "zeit": "19:48",
+     "ab": 0
+    },
+    {
+     "von": "er",
+     "text": "Über mich?",
+     "zeit": "19:49",
+     "ab": 0.25
+    },
+    {
+     "von": "er",
+     "text": "Bin bereit.",
+     "zeit": "19:50",
+     "ab": 0.47
+    },
+    {
+     "von": "er",
+     "text": "Welches Hemd?",
+     "zeit": "19:50",
+     "ab": 0.7
+    }
+   ]
+  },
+  "caption_tiktok": "Löwe Sternzeichen: Du schreibst deinem Löwen: Wir müssen reden. Er denkt, es geht NUR um ihn.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Löwen.\n#sternzeichen #löwe #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-04-waage-du-szene-2",
+  "modus": "sterne",
+  "serie": "Wenn du reden willst",
+  "hook": "Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich *SOFORT*.",
+  "hook_alt": "Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich SOFORT.",
+  "zitat": "Was jede *Waage* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Sie weiß noch gar nicht, wofür.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber sie meint es wirklich ernst.",
+  "urteil": "teilweise",
+  "tipp": "Sag ihr, worum es geht. Schnell.",
+  "ende": "Schick das deiner *Waage*.",
+  "etiketten": [
+   "",
+   "Typisch Waage",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Waage",
+   "unter": "Luftzeichen · 24.09. bis 23.10."
+  },
+  "sprechtext": [
+   "Du schreibst deiner Waage: Wir müssen reden.",
+   "Sie entschuldigt sich SOFORT.",
+   "Sie weiß noch gar nicht, wofür.",
+   "Aber sie meint es wirklich ernst.",
+   "Blumen sind bestellt. Zwei Sorten, zur Auswahl.",
+   "Sag ihr, worum es geht. Schnell.",
+   "Schick das deiner Waage."
+  ],
+  "caption": "Waage Sternzeichen: Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich SOFORT.\n\nSie weiß noch gar nicht, wofür. Aber sie meint es wirklich ernst.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deiner Waage.\n\nMorgen: Was der Widder denkt, aber nie sagt.",
+  "hashtags": "#sternzeichen #waagesternzeichen #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-23",
+  "notiz": "Du-Szene mit Chat im Hook (Deniz, 23.12.: ab 29.12., siehe REGELN-REICHWEITE.md). Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_chat",
+  "format": "szenen",
+  "satz": "Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich *SOFORT*.",
+  "chat": {
+   "name": "Deine Waage",
+   "status": "online",
+   "nachrichten": [
+    {
+     "von": "du",
+     "text": "Wir müssen reden.",
+     "zeit": "20:03",
+     "ab": 0
+    },
+    {
+     "von": "er",
+     "text": "Tut mir leid.",
+     "zeit": "20:04",
+     "ab": 0.25
+    },
+    {
+     "von": "er",
+     "text": "Egal, was es war.",
+     "zeit": "20:05",
+     "ab": 0.47
+    },
+    {
+     "von": "er",
+     "text": "Rosen oder Tulpen?",
+     "zeit": "20:05",
+     "ab": 0.7
+    }
+   ]
+  },
+  "caption_tiktok": "Waage Sternzeichen: Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich SOFORT.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deiner Waage.\n#sternzeichen #waagesternzeichen #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-05-widder-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Widder sind die *Ungeduldigsten* von allen. Zwei Minuten Warten sind Folter.",
@@ -2906,7 +3494,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Widder. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-22 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Widder. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-22 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-29 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Widder sind die *Ungeduldigsten* von allen. Zwei Minuten Warten sind Folter.",
@@ -2914,7 +3502,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2026-12-30-loewe-kopfsatz-2",
+  "id": "2027-01-06-loewe-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Löwen sind die größten *Selbstdarsteller*. Von allen.",
@@ -2961,7 +3549,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Löwe. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-23 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Löwe. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-23 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-30 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Löwen sind die größten *Selbstdarsteller*. Von allen.",
@@ -2969,7 +3557,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2026-12-31-fische-kopfsatz-2",
+  "id": "2027-01-07-fische-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Fische verlieben sich in *jeden*, der nett zu ihnen ist.",
@@ -3016,7 +3604,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Fische. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-24 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Fische. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-24 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-31 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Fische verlieben sich in *jeden*, der nett zu ihnen ist.",
@@ -3024,7 +3612,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-01-stier-kopfsatz-2",
+  "id": "2027-01-08-stier-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Stiere teilen *ALLES*. Außer ihr Essen.",
@@ -3071,7 +3659,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Stier. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-25 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Stier. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-25 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-01 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Stiere teilen *ALLES*. Außer ihr Essen.",
@@ -3079,7 +3667,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-02-drei-drama",
+  "id": "2027-01-09-drei-drama",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese 3 Sternzeichen machen aus *ALLEM* ein Drama.",
@@ -3130,7 +3718,7 @@
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Ranking. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.). Typen-Spiel, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-26 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Ranking. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.). Typen-Spiel, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-26 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-02 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "format": "szenen",
   "satz": "Diese 3 Sternzeichen machen aus *ALLEM* ein Drama.",
   "variante": "szenen_frage",
@@ -3138,7 +3726,7 @@
   "eingeplant_am": "2026-12-16"
  },
  {
-  "id": "2027-01-03-wassermann-kopfsatz-2",
+  "id": "2027-01-10-wassermann-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Wassermänner verschwinden. Und melden sich nach drei Wochen mit einem *Meme*.",
@@ -3185,7 +3773,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Wassermann. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-27 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Wassermann. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-27 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-03 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Wassermänner verschwinden. Und melden sich nach drei Wochen mit einem *Meme*.",
@@ -3193,7 +3781,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-04-waage-kopfsatz-2",
+  "id": "2027-01-11-waage-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Waagen sagen IMMER, es ist egal. Es ist *NIE* egal.",
@@ -3240,7 +3828,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Waage. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-28 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Waage. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-28 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-04 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Waagen sagen IMMER, es ist egal. Es ist *NIE* egal.",
@@ -3248,7 +3836,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-05-zwillinge-kopfsatz-3",
+  "id": "2027-01-12-zwillinge-kopfsatz-3",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",
@@ -3295,7 +3883,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Zwillinge. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-29 verschoben, Du-Szenen laufen vor (Deniz).",
+  "notiz": "Zwillinge. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-29 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-05 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",

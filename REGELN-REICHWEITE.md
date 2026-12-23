@@ -56,6 +56,18 @@ falls Deniz nichts anderes entscheidet.
 - **Messgröße:** mindestens 7 Shares über alle 7 Reels auf TikTok (je 48 h nach dem Post) und im Schnitt 8 s Wiedergabe.
   Das Kommentar-Experiment vom 21.12. endet damit vorzeitig am 22.12. Der Löwe vom 22.12. lief noch mit Frage im Video.
 
+## Chat im Hook seit 29.12.2026 (Deniz, 23.12.: „Ja, ab 29.12.“)
+
+Sieben Du-Szenen vom 29.12.2026 bis 04.01.2027 mit Chat-Karte unter dem Hook-Satz. Es gelten die Regeln der Du-Szenen oben
+(Länge, Schluss ohne Kommentar-Frage im Video, „Morgen: …“ nur in der Caption). Neu ist nur der Hook:
+
+- **Reihenfolge:** 29. Widder, 30. Krebs, 31. Jungfrau, 01. Schütze („Du sagst … ab“), 02. Steinbock, 03. Löwe, 04. Waage
+  („Wir müssen reden“). Die acht älteren Folgen rücken auf 05. bis 12.01.
+- **Bank-Feld `chat`:** Name, Status und Nachrichten (`von` du/er, `ab` = Anteil der Hook-Dauer). Erste Nachricht mit `ab: 0`,
+  damit Bild 0 und der Loop nicht leer sind. Höchstens 4 kurze Nachrichten. Ohne das Feld bleibt der Hook reiner Text.
+- **Neutral bleiben:** keine echte Chat-App nachbauen (Farben, Logos, Häkchen).
+- **Vergleich:** gegen die sieben Du-Szenen ohne Chat vom 22. bis 28.12., zuerst Shares, dann Wiedergabezeit.
+
 ## Ergänzung 14.12.2026 (Leitung Flocke, von Deniz übernommen, gilt bis zum Check 17.12.)
 
 - Länge 15 bis 25 s, Sprechtext rund 290 bis 340 Zeichen (gemessen: 16 Zeichen pro Sekunde).
