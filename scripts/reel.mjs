@@ -126,6 +126,7 @@ function szenenPlan(e, teile) {
   let h = 0, acc = '';
   while (h < teile.length - 2) { acc += norm(teile[h]); h++; if (acc.length >= norm(satz).length) break; }
   const plan = [{ art: 'hook', teile: h, text: satz }];
+  if (e.chat) plan[0].chat = e.chat; // optional: Chat-Karte unter dem Hook-Satz (ChatDaten in Kopfsatz.tsx)
   const letzte = teile.length - 1;
   const zeilen = e.karte?.art === 'drei' ? e.karte.zeilen || [] : [];
   let platz = zeilen.length || 3;

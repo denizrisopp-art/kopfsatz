@@ -591,7 +591,7 @@ const Karte: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
 // ---------- Ein-Satz-Format (seit 11.12., Regeln von Deniz) ----------
 // Genau ein Satz, groß, ab Bild 0 voll sichtbar (kein Einflug, kein Intro), steht bis zum letzten Bild.
 // Kein Etikett, kein Logo, kein weiterer Text. Hintergrund wie bisher (Aurora, Sterne, Orb).
-const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zeiten?: ({ start: number; ende: number } | null)[] }> = ({ satz, grenzen, gesamt, zeiten }) => {
+const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zeiten?: ({ start: number; ende: number } | null)[]; chat?: ChatDaten }> = ({ satz, grenzen, gesamt, zeiten, chat }) => {
   // Seit 13.12.: belebt wie die alten Szenen, ohne zweiten Text. Der Satz steht ab Bild 0 voll da (Hook, Titelbild),
   // dann: Akzentlinie zieht ein, das gerade gesprochene Wort hebt sich (Karaoke), langsamer Push-in mit Drift,
   // an jedem Sprechteil ein kleiner Impuls (Satz federt, Linie läuft neu), der Orb wandert wie bisher mit.
@@ -600,7 +600,7 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
   const rein = satz.replace(/\*/g, '');
   const lang = Math.max(...rein.split(/\s+/).map((w) => w.length)) > 11;
   const g = rein.length > 70 ? 92 : rein.length > 48 ? 106 : 124;
-  const groesse = lang ? Math.min(g, 100) : g;
+  const groesse = Math.min(lang ? Math.min(g, 100) : g, chat ? 100 : 999);
   const woerter = zerlege(satz);
   const t = f / fps;
   const stoss = grenzen.slice(1).reduce((m, gr) => {
@@ -609,7 +609,7 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
   }, 0);
   const zoom = interpolate(f, [0, gesamt], [1, 1.06]) + stoss * 0.025;
   const driftX = Math.sin(f / 55) * 10;
-  const driftY = interpolate(f, [0, gesamt], [0, -36]) + Math.cos(f / 47) * 6;
+  const driftY = interpolate(f, [0, gesamt], [0, chat ? -8 : -36]) + Math.cos(f / 47) * 6;
   const kipp = Math.sin(f / 70) * 1.6;
   const strich = interpolate(f, [4, 30], [0, 1], { ...clamp, easing: ease });
   const letzte = [0, ...grenzen.slice(1)].filter((gr) => f >= gr).pop() ?? 0;
@@ -618,7 +618,7 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
   return (
     <>
     <AbsoluteFill style={{ background: `radial-gradient(circle at 40% 42%, rgba(164,147,255,${0.22 * stoss}) 0%, transparent 55%)` }} />
-    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: 200, perspective: 1600 }}>
+    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: chat ? 880 : 200, perspective: 1600 }}>
       <div style={{ transform: `translate(${driftX}px, ${driftY}px) scale(${zoom}) rotateY(${kipp}deg)`, transformOrigin: '30% 50%' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.26em', fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}>
           {woerter.map((w, i) => {
@@ -653,6 +653,7 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
         </div>
       </div>
     </div>
+    {chat ? <ChatKarte chat={chat} dauer={gesamt} /> : null}
     </>
   );
 };
@@ -662,8 +663,61 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
 // Der Plan kommt aus reel.mjs (szenenPlan): Hook (Karaoke, ab Bild 0 voll da), dann je Sprechteil eine eigene Szene
 // mit eigenem Aufbau: Typisch, Aber, Zeichen-Karte, Platz (Ranking), Tipp, Ende. Harte, schnelle Schnitte (Punch-in),
 // letzte Bilder blenden zurück auf den Hook (Loop für TikTok/Rewatch).
+// Chat im Hook: neutrale Karte im Kopfsatz-Look (keine echte App nachgebaut). ab = Anteil der Hook-Dauer (0 = ab Bild 0 da).
+export interface ChatNachricht { von: 'du' | 'er'; text?: string; zeit?: string; ab: number; sprach?: string }
+export interface ChatDaten { name: string; status: string; nachrichten: ChatNachricht[]; tipptAb?: number }
+const ChatKarte: React.FC<{ chat: ChatDaten; dauer: number; still?: boolean }> = ({ chat, dauer, still }) => {
+  const jetzt = useCurrentFrame();
+  const f = still ? 0 : jetzt;
+  const { fps } = useVideoConfig();
+  const tippt = chat.tipptAb != null && f >= chat.tipptAb * dauer;
+  return (
+    <div style={{ position: 'absolute', left: LINKS, top: 850, width: BREITE, height: 640, boxSizing: 'border-box', padding: '34px 38px', borderRadius: 44, background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.16)', boxShadow: `0 30px 120px rgba(0,0,0,0.45), inset 0 0 90px ${C.akzent}18`, fontFamily: SANS, color: C.text }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 24, paddingBottom: 26, borderBottom: '1px solid rgba(255,255,255,0.12)' }}>
+        <div style={{ width: 84, height: 84, borderRadius: '50%', background: `linear-gradient(135deg, ${C.tief}, ${C.akzent})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SERIF, fontStyle: 'italic', fontSize: 58, lineHeight: 1 }}>{chat.name.split(' ').pop()![0]}</div>
+        <div>
+          <div style={{ fontWeight: 700, fontSize: 42, letterSpacing: '-0.02em' }}>{chat.name}</div>
+          <div style={{ marginTop: 4, fontWeight: 500, fontSize: 30, color: tippt ? C.akzent : C.leise }}>{tippt ? 'schreibt …' : chat.status}</div>
+        </div>
+      </div>
+      <div style={{ marginTop: 26, display: 'flex', flexDirection: 'column', gap: 16 }}>
+        {chat.nachrichten.map((n, i) => {
+          const start = Math.round(n.ab * dauer);
+          if (f < start) return null;
+          const a = n.ab === 0 ? 1 : spring({ frame: f - start, fps, config: { damping: 13, stiffness: 190 } });
+          const du = n.von === 'du';
+          return (
+            <div key={i} style={{ alignSelf: du ? 'flex-end' : 'flex-start', display: 'flex', alignItems: 'flex-end', gap: 18, padding: '19px 30px', borderRadius: 38, borderBottomLeftRadius: du ? 38 : 10, borderBottomRightRadius: du ? 10 : 38, background: du ? C.akzent : 'rgba(255,255,255,0.13)', color: du ? C.grund : C.text, opacity: Math.min(1, a * 1.5), transform: `translateY(${(1 - a) * 30}px) scale(${0.8 + 0.2 * a})`, transformOrigin: du ? '100% 100%' : '0% 100%' }}>
+              {n.sprach ? (
+                <div style={{ display: 'flex', alignItems: 'center', gap: 22, height: 53 }}>
+                  <svg width={40} height={44} viewBox="0 0 20 22"><path d="M2 1.5v19L19 11z" fill={C.koralle} /></svg>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                    {Array.from({ length: 30 }, (_, k) => {
+                      const h = 12 + 40 * Math.abs(Math.sin(k * 1.7) * Math.cos(k * 0.6));
+                      return <div key={k} style={{ width: 7, height: h, borderRadius: 4, background: k < (f - start) / 3 ? C.koralle : 'rgba(245,241,234,0.45)' }} />;
+                    })}
+                  </div>
+                  <span style={{ fontWeight: 700, fontSize: 38 }}>{n.sprach}</span>
+                </div>
+              ) : (
+                <span style={{ fontWeight: 600, fontSize: 44, lineHeight: 1.2, letterSpacing: '-0.015em' }}>{n.text}</span>
+              )}
+              {n.zeit ? <span style={{ fontWeight: 500, fontSize: 26, opacity: 0.65, paddingBottom: 4 }}>{n.zeit}</span> : null}
+            </div>
+          );
+        })}
+        {tippt ? (
+          <div style={{ alignSelf: 'flex-start', display: 'flex', gap: 12, padding: '24px 30px', borderRadius: 38, borderBottomLeftRadius: 10, background: 'rgba(255,255,255,0.13)' }}>
+            {[0, 1, 2].map((k) => <div key={k} style={{ width: 16, height: 16, borderRadius: 8, background: C.text, opacity: 0.35 + 0.65 * Math.max(0, Math.sin(f / 4 - k * 0.9)) }} />)}
+          </div>
+        ) : null}
+      </div>
+    </div>
+  );
+};
+
 export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'tipp' | 'frage' | 'ende';
-export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string }
+export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string; chat?: ChatDaten }
 
 const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.ReactNode }> = ({ dauer, sofort, children }) => {
   const f = useCurrentFrame();
@@ -889,7 +943,7 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
         g.b.art === 'hook' ? (
           <Sequence key={i} from={g.from} durationInFrames={g.dauer}>
             <SchnellSzene dauer={g.dauer} sofort>
-              <SatzSzene satz={g.b.text} grenzen={starts.slice(g.von, g.von + g.b.teile).map((x) => x - g.from)} gesamt={g.dauer} zeiten={p.wortZeiten} />
+              <SatzSzene satz={g.b.text} grenzen={starts.slice(g.von, g.von + g.b.teile).map((x) => x - g.from)} gesamt={g.dauer} zeiten={p.wortZeiten} chat={g.b.chat} />
             </SchnellSzene>
           </Sequence>
         ) : (
@@ -902,7 +956,7 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
       )}
       {hook && hook.b.art === 'hook' && loop > 0 ? (
         <AbsoluteFill style={{ opacity: loop }}>
-          <SatzStandbild satz={hook.b.text} />
+          <SatzStandbild satz={hook.b.text} chat={hook.b.chat} />
         </AbsoluteFill>
       ) : null}
     </>
@@ -910,13 +964,14 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
 };
 
 // Hook wie in Bild 0 (für den Loop am Ende): gleicher Satz, gleiche Größe, ohne Bewegung
-const SatzStandbild: React.FC<{ satz: string }> = ({ satz }) => {
+const SatzStandbild: React.FC<{ satz: string; chat?: ChatDaten }> = ({ satz, chat }) => {
   const rein = satz.replace(/\*/g, '');
   const lang = Math.max(...rein.split(/\s+/).map((w) => w.length)) > 11;
   const g = rein.length > 70 ? 92 : rein.length > 48 ? 106 : 124;
-  const groesse = lang ? Math.min(g, 100) : g;
+  const groesse = Math.min(lang ? Math.min(g, 100) : g, chat ? 100 : 999);
   return (
-    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: 200 }}>
+    <>
+    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: chat ? 880 : 200 }}>
       <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.26em', fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}>
         {zerlege(satz).map((w, i) => (
           <span key={i} style={{ display: 'inline-block', ...(w.hl ? { color: C.akzent, fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round(groesse * 1.12) } : {}) }}>
@@ -926,6 +981,8 @@ const SatzStandbild: React.FC<{ satz: string }> = ({ satz }) => {
       </div>
       <div style={{ marginTop: 36, height: 8, width: 420 * 0.55, borderRadius: 4, background: `linear-gradient(90deg, ${C.akzent}, ${C.koralle})` }} />
     </div>
+    {chat ? <ChatKarte chat={chat} dauer={1} still /> : null}
+    </>
   );
 };
 
