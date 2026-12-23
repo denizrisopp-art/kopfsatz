@@ -49,9 +49,12 @@ falls Deniz nichts anderes entscheidet.
 - **Hook:** eine Szene zwischen dir und dem Zeichen, zwei kurze Sätze, mit hartem Wort (NIE, IMMER, GENAUSO).
 - **Länge:** 15 bis 17 s, Sprechtext rund 217 bis 240 Zeichen (gemessen: 13,5 bis 14,8 Zeichen pro Sekunde).
 - **„Morgen: …“** steht nur in der Caption, wird nicht gesprochen.
-- **Unverändert:** Look, Szenenfolge, Stimme, Kommentar-Frage vom 21.12., „Schick das deinem <Zeichen>.“, Karussell am 27.12.
+- **Schluss ab 23.12. (Deniz, 23.12.: Shares vor Kommentaren):** Die Kommentar-Frage wird nicht mehr gesprochen und nicht mehr gezeigt,
+  sie steht nur noch in der Caption. Letzter Satz ist allein „Schick das deinem <Zeichen>.“ Die freie Zeit bekommt eine zweite
+  Pointe: Hook (2 Teile), Typisch, Aber, zweite Pointe auf der Zeichen-Karte, „So klappt's“, Schick das. Gilt bis 28.12.
+- **Unverändert:** Look, Stimme, „Schick das deinem <Zeichen>.“, Karussell am 27.12.
 - **Messgröße:** mindestens 7 Shares über alle 7 Reels auf TikTok (je 48 h nach dem Post) und im Schnitt 8 s Wiedergabe.
-  Das Kommentar-Experiment bis 28.12. ist dadurch nicht mehr sauber vergleichbar.
+  Das Kommentar-Experiment vom 21.12. endet damit vorzeitig am 22.12. Der Löwe vom 22.12. lief noch mit Frage im Video.
 
 ## Ergänzung 14.12.2026 (Leitung Flocke, von Deniz übernommen, gilt bis zum Check 17.12.)
 
