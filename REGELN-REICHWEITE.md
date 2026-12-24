@@ -70,6 +70,15 @@ Sieben Du-Szenen vom 29.12.2026 bis 04.01.2027 mit Chat-Karte unter dem Hook-Sat
 - **Neutral bleiben:** keine echte Chat-App nachbauen (Farben, Logos, Häkchen).
 - **Vergleich:** gegen die sieben Du-Szenen ohne Chat vom 22. bis 28.12., zuerst Shares, dann Wiedergabezeit.
 
+## Rand und Pointe seit 25.12.2026 (Deniz, 25.12.: „Beides sofort“)
+
+Gilt ab dem Skorpion-Reel vom 25.12. für alle folgenden Reels.
+
+- **Rand links 120 px (11 %) statt 90:** TikTok schneidet auf hohen Handys links und rechts je rund 55 px ab (gemessen am iPhone von Deniz).
+- **Pointe in „So klappt's“:** der erste Satz klein, der Rest groß, kursiv und in Akzentfarbe. Steht dort nur ein Satz, ist er die Pointe.
+- **Auswertung:** Löwe, Fische und Stier (22. bis 24.12.) liefen noch im alten Look. Den Chat ab 29.12. deshalb zuerst mit den vier
+  Reels vom 25. bis 28.12. vergleichen, die denselben Look ohne Chat haben.
+
 ## Ergänzung 14.12.2026 (Leitung Flocke, von Deniz übernommen, gilt bis zum Check 17.12.)
 
 - Länge 15 bis 25 s, Sprechtext rund 290 bis 340 Zeichen (gemessen: 16 Zeichen pro Sekunde).
