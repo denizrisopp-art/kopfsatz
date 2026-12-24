@@ -15,8 +15,9 @@ export const C = {
   widerlegt: '#FF6B6B',
 };
 // Sicherer Bereich 1080 × 1920: oben 220, unten 420, rechts 140 frei
-const LINKS = 90;
-const BREITE = 1080 - LINKS - 140; // 850
+// Seit 25.12.: 120 statt 90. TikTok schneidet auf hohen Handys links und rechts je rund 55 px ab (gemessen 25.12.).
+const LINKS = 120;
+const BREITE = 1080 - LINKS - 140; // 820
 
 export type Urteil = 'bestaetigt' | 'teilweise' | 'widerlegt';
 export interface KopfsatzProps {
@@ -599,7 +600,7 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
   const { fps } = useVideoConfig();
   const rein = satz.replace(/\*/g, '');
   const lang = Math.max(...rein.split(/\s+/).map((w) => w.length)) > 11;
-  const g = rein.length > 70 ? 92 : rein.length > 48 ? 106 : 124;
+  const g = rein.length > 70 ? 92 : rein.length > 60 ? 100 : rein.length > 48 ? 106 : 124;
   const groesse = Math.min(lang ? Math.min(g, 100) : g, chat ? 100 : 999);
   const woerter = zerlege(satz);
   const t = f / fps;
@@ -742,7 +743,7 @@ const Kulisse: React.FC<{ text: string; top?: number }> = ({ text, top = 1180 })
   );
 };
 
-const GrossText: React.FC<{ text: string; start?: number; groesse?: number; serif?: boolean; mitte?: boolean; hlFarbe?: string }> = ({ text, start = 0, groesse, serif, mitte, hlFarbe = C.akzent }) => {
+const GrossText: React.FC<{ text: string; start?: number; groesse?: number; serif?: boolean; mitte?: boolean; hlFarbe?: string; farbe?: string }> = ({ text, start = 0, groesse, serif, mitte, hlFarbe = C.akzent, farbe = C.text }) => {
   const n = text.replace(/\*/g, '').length;
   const g = groesse ?? (n > 40 ? 84 : n > 26 ? 96 : 112);
   return (
@@ -757,7 +758,7 @@ const GrossText: React.FC<{ text: string; start?: number; groesse?: number; seri
         fontSize: serif ? g * 1.08 : g,
         lineHeight: serif ? 1.04 : 1.05,
         letterSpacing: serif ? '-0.01em' : '-0.035em',
-        color: C.text,
+        color: farbe,
         justifyContent: mitte ? 'center' : undefined,
         textAlign: mitte ? 'center' : undefined,
       }}
@@ -868,17 +869,31 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
       </>
     );
   }
-  if (b.art === 'tipp')
+  if (b.art === 'tipp') {
+    // Seit 25.12.: Der erste Satz steht klein, der Rest ist die Pointe: groß, kursiv, in Akzentfarbe, erscheint mit der Stimme.
+    // Nur ein Satz: er ist selbst die Pointe.
+    const [, vor, pointe] = b.text.match(/^(.+?[.!?])\s+(.+)$/) ?? [undefined, '', b.text];
+    const n = pointe.replace(/\*/g, '').length;
+    const pointeAb = vor ? Math.round((dauer * vor.length) / b.text.length) : 1;
     return (
       <>
         <Block top={600}>
           <Etikett text={b.etikett || "So klappt's"} farbe={C.bestaetigt} />
         </Block>
         <Block top={730}>
-          <GrossText text={b.text} start={1} hlFarbe={C.bestaetigt} />
+          {vor ? (
+            <>
+              <GrossText text={vor} start={1} groesse={76} />
+              <div style={{ height: 34 }} />
+            </>
+          ) : null}
+          <div style={{ fontStyle: 'italic' }}>
+            <GrossText text={pointe} start={pointeAb} serif groesse={n > 44 ? 112 : n > 26 ? 124 : 152} farbe={C.akzent} />
+          </div>
         </Block>
       </>
     );
+  }
   if (b.art === 'frage' && b.kommentar) return <KommentarFrage b={b} />;
   if (b.art === 'frage') {
     // Seit 15.12. (Flocke/Deniz 14.12.): Auswahl-Frage im Bild, zwei Antwortwörter als Knöpfe
@@ -967,7 +982,7 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
 const SatzStandbild: React.FC<{ satz: string; chat?: ChatDaten }> = ({ satz, chat }) => {
   const rein = satz.replace(/\*/g, '');
   const lang = Math.max(...rein.split(/\s+/).map((w) => w.length)) > 11;
-  const g = rein.length > 70 ? 92 : rein.length > 48 ? 106 : 124;
+  const g = rein.length > 70 ? 92 : rein.length > 60 ? 100 : rein.length > 48 ? 106 : 124;
   const groesse = Math.min(lang ? Math.min(g, 100) : g, chat ? 100 : 999);
   return (
     <>
