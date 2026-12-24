@@ -76,6 +76,7 @@ Gilt ab dem Skorpion-Reel vom 25.12. für alle folgenden Reels.
 
 - **Rand links 120 px (11 %) statt 90:** TikTok schneidet auf hohen Handys links und rechts je rund 55 px ab (gemessen am iPhone von Deniz).
 - **Pointe in „So klappt's“:** der erste Satz klein, der Rest groß, kursiv und in Akzentfarbe. Steht dort nur ein Satz, ist er die Pointe.
+  Der Hintergrund wird nur in dieser Szene dunkler, die Pointe kommt Wort für Wort im Sprechtakt (Deniz, 25.12.: „noch dramatischer“).
 - **Auswertung:** Löwe, Fische und Stier (22. bis 24.12.) liefen noch im alten Look. Den Chat ab 29.12. deshalb zuerst mit den vier
   Reels vom 25. bis 28.12. vergleichen, die denselben Look ohne Chat haben.
 
