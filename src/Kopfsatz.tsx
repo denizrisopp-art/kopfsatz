@@ -743,7 +743,7 @@ const Kulisse: React.FC<{ text: string; top?: number }> = ({ text, top = 1180 })
   );
 };
 
-const GrossText: React.FC<{ text: string; start?: number; groesse?: number; serif?: boolean; mitte?: boolean; hlFarbe?: string; farbe?: string }> = ({ text, start = 0, groesse, serif, mitte, hlFarbe = C.akzent, farbe = C.text }) => {
+const GrossText: React.FC<{ text: string; start?: number; groesse?: number; serif?: boolean; mitte?: boolean; hlFarbe?: string }> = ({ text, start = 0, groesse, serif, mitte, hlFarbe = C.akzent }) => {
   const n = text.replace(/\*/g, '').length;
   const g = groesse ?? (n > 40 ? 84 : n > 26 ? 96 : 112);
   return (
@@ -758,7 +758,7 @@ const GrossText: React.FC<{ text: string; start?: number; groesse?: number; seri
         fontSize: serif ? g * 1.08 : g,
         lineHeight: serif ? 1.04 : 1.05,
         letterSpacing: serif ? '-0.01em' : '-0.035em',
-        color: farbe,
+        color: C.text,
         justifyContent: mitte ? 'center' : undefined,
         textAlign: mitte ? 'center' : undefined,
       }}
@@ -804,6 +804,31 @@ const KommentarFrage: React.FC<{ b: SzenenBild }> = ({ b }) => {
           {b.etikett ? <Etikett text={b.etikett} farbe={C.akzent} statisch /> : null}
         </div>
       ) : null}
+    </div>
+  );
+};
+
+// Seit 25.12. (Deniz: „noch dramatischer“): Pointe Wort für Wort im Sprechtakt, jedes Wort kommt groß nach vorn und setzt sich,
+// dazu zieht der ganze Satz langsam heran.
+const PointeText: React.FC<{ text: string; ab: number; dauer: number; groesse: number }> = ({ text, ab, dauer, groesse }) => {
+  const f = useCurrentFrame();
+  const woerter = zerlege(text);
+  const zeichen = woerter.reduce((a, w) => a + w.w.length + 1, 0);
+  const zoom = interpolate(f, [ab, dauer], [1, 1.05], clamp);
+  let davor = 0;
+  return (
+    <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.24em', fontFamily: SERIF, fontStyle: 'italic', fontWeight: 400, fontSize: groesse * 1.08, lineHeight: 1.04, letterSpacing: '-0.01em', color: C.akzent, transform: `scale(${zoom})`, transformOrigin: '0% 30%' }}>
+      {woerter.map((w, i) => {
+        const start = ab + (davor / zeichen) * (dauer - ab) * 0.85;
+        davor += w.w.length + 1;
+        const k = interpolate(f - start, [0, 8], [0, 1], { ...clamp, easing: ease });
+        const glut = interpolate(f - start, [0, 5, 24], [0, 1, 0.35], clamp);
+        return (
+          <span key={i} style={{ display: 'inline-block', opacity: Math.min(1, k * 1.6), transform: `scale(${1.35 - 0.35 * k})`, transformOrigin: '20% 60%', filter: k < 0.98 ? `blur(${(1 - k) * 10}px)` : undefined, textShadow: `0 0 ${50 * glut}px rgba(164,147,255,${0.6 * glut})` }}>
+            {w.w}
+          </span>
+        );
+      })}
     </div>
   );
 };
@@ -875,8 +900,11 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
     const [, vor, pointe] = b.text.match(/^(.+?[.!?])\s+(.+)$/) ?? [undefined, '', b.text];
     const n = pointe.replace(/\*/g, '').length;
     const pointeAb = vor ? Math.round((dauer * vor.length) / b.text.length) : 1;
+    // Hintergrund dunkelt nur in dieser Szene ab, spätestens wenn die Pointe kommt
+    const dunkel = interpolate(f, [0, Math.max(8, pointeAb)], [0.35, 1], clamp);
     return (
       <>
+        <AbsoluteFill style={{ inset: -80, width: 'auto', height: 'auto', opacity: dunkel, background: 'radial-gradient(ellipse 75% 42% at 42% 46%, rgba(6,5,14,0.42) 0%, rgba(4,3,10,0.93) 100%)' }} />
         <Block top={600}>
           <Etikett text={b.etikett || "So klappt's"} farbe={C.bestaetigt} />
         </Block>
@@ -887,9 +915,7 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
               <div style={{ height: 34 }} />
             </>
           ) : null}
-          <div style={{ fontStyle: 'italic' }}>
-            <GrossText text={pointe} start={pointeAb} serif groesse={n > 44 ? 112 : n > 26 ? 124 : 152} farbe={C.akzent} />
-          </div>
+          <PointeText text={pointe} ab={pointeAb} dauer={dauer} groesse={n > 44 ? 112 : n > 26 ? 124 : 152} />
         </Block>
       </>
     );
