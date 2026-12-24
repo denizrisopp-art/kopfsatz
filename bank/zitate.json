@@ -3407,7 +3407,7 @@
    "Sag ihr, worum es geht. Schnell.",
    "Schick das deiner Waage."
   ],
-  "caption": "Waage Sternzeichen: Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich SOFORT.\n\nSie weiß noch gar nicht, wofür. Aber sie meint es wirklich ernst.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deiner Waage.\n\nMorgen: Was der Widder denkt, aber nie sagt.",
+  "caption": "Waage Sternzeichen: Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich SOFORT.\n\nSie weiß noch gar nicht, wofür. Aber sie meint es wirklich ernst.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deiner Waage.\n\nMorgen: Dein Stier, wenn du ihn ertappst.",
   "hashtags": "#sternzeichen #waagesternzeichen #astrologie #horoskop",
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
@@ -3449,7 +3449,61 @@
   "caption_tiktok": "Waage Sternzeichen: Du schreibst deiner Waage: Wir müssen reden. Sie entschuldigt sich SOFORT.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deiner Waage.\n#sternzeichen #waagesternzeichen #astrologie #horoskop"
  },
  {
-  "id": "2027-01-05-widder-kopfsatz-2",
+  "id": "2027-01-05-stier-du-szene-2",
+  "modus": "sterne",
+  "serie": "Ertappt",
+  "hook": "Du ertappst deinen Stier beim Warten. Er gibt es *NIE* zu.",
+  "hook_alt": "Du ertappst deinen Stier beim Warten. Er gibt es NIE zu.",
+  "zitat": "Was jeder *Stier* denkt, aber nie sagt.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Angeblich war er nur zufällig wach. Um drei.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Aber sein Handy war auf laut. Nur für dich.",
+  "urteil": "teilweise",
+  "tipp": "Nicht verraten. Iss den Kuchen.",
+  "ende": "Schick das deinem *Stier*.",
+  "etiketten": [
+   "",
+   "Typisch Stier",
+   "Aber",
+   "So klappt's"
+  ],
+  "karte": {
+   "art": "zeichen",
+   "titel": "Stier",
+   "unter": "Erdzeichen · 21.04. bis 20.05."
+  },
+  "sprechtext": [
+   "Du ertappst deinen Stier beim Warten.",
+   "Er gibt es NIE zu.",
+   "Angeblich war er nur zufällig wach. Um drei.",
+   "Aber sein Handy war auf laut. Nur für dich.",
+   "Das zweite Stück Kuchen? Auch kein Zufall.",
+   "Nicht verraten. Iss den Kuchen.",
+   "Schick das deinem Stier."
+  ],
+  "caption": "Stier Sternzeichen: Du ertappst deinen Stier beim Warten. Er gibt es NIE zu.\n\nAngeblich war er nur zufällig wach. Um drei. Aber sein Handy war auf laut. Nur für dich.\n\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\n\nSchick das deinem Stier.\n\nMorgen: Was der Widder denkt, aber nie sagt.",
+  "hashtags": "#sternzeichen #stier #astrologie #horoskop",
+  "themenfeld": "Sternzeichen",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-25",
+  "notiz": "Du-Szene, Fortsetzung zum Stier-Reel vom 24.12. (Deniz, 25.12.: daran anknüpfen). Greift den TikTok-Kommentar „nicht verraten“ auf. Gleiche Bauform wie Teil 1, ohne Chat. Kommentar-Frage nur in der Caption. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "variante": "szenen_du_ohne_frage",
+  "format": "szenen",
+  "satz": "Du ertappst deinen Stier beim Warten. Er gibt es *NIE* zu.",
+  "caption_tiktok": "Stier Sternzeichen: Du ertappst deinen Stier beim Warten. Er gibt es NIE zu.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Stier.\n#sternzeichen #stier #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-06-widder-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Widder sind die *Ungeduldigsten* von allen. Zwei Minuten Warten sind Folter.",
@@ -3496,7 +3550,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Widder. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-22 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-29 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Widder. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-22 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-29 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-05 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Widder sind die *Ungeduldigsten* von allen. Zwei Minuten Warten sind Folter.",
@@ -3504,7 +3558,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-06-loewe-kopfsatz-2",
+  "id": "2027-01-07-loewe-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Löwen sind die größten *Selbstdarsteller*. Von allen.",
@@ -3551,7 +3605,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Löwe. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-23 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-30 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Löwe. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-23 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-30 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-06 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Löwen sind die größten *Selbstdarsteller*. Von allen.",
@@ -3559,7 +3613,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-07-fische-kopfsatz-2",
+  "id": "2027-01-08-fische-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Fische verlieben sich in *jeden*, der nett zu ihnen ist.",
@@ -3606,7 +3660,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Fische. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-24 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-31 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Fische. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-24 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2026-12-31 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-07 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Fische verlieben sich in *jeden*, der nett zu ihnen ist.",
@@ -3614,7 +3668,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-08-stier-kopfsatz-2",
+  "id": "2027-01-09-stier-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Stiere teilen *ALLES*. Außer ihr Essen.",
@@ -3661,7 +3715,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Stier. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-25 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-01 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Stier. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-25 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-01 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-08 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Stiere teilen *ALLES*. Außer ihr Essen.",
@@ -3669,7 +3723,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-09-drei-drama",
+  "id": "2027-01-10-drei-drama",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese 3 Sternzeichen machen aus *ALLEM* ein Drama.",
@@ -3720,7 +3774,7 @@
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Ranking. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.). Typen-Spiel, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-26 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-02 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Ranking. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.). Typen-Spiel, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-26 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-02 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-09 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "format": "szenen",
   "satz": "Diese 3 Sternzeichen machen aus *ALLEM* ein Drama.",
   "variante": "szenen_frage",
@@ -3728,7 +3782,7 @@
   "eingeplant_am": "2026-12-16"
  },
  {
-  "id": "2027-01-10-wassermann-kopfsatz-2",
+  "id": "2027-01-11-wassermann-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Wassermänner verschwinden. Und melden sich nach drei Wochen mit einem *Meme*.",
@@ -3775,7 +3829,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Wassermann. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-27 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-03 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Wassermann. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-27 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-03 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-10 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Wassermänner verschwinden. Und melden sich nach drei Wochen mit einem *Meme*.",
@@ -3783,7 +3837,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-11-waage-kopfsatz-2",
+  "id": "2027-01-12-waage-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Waagen sagen IMMER, es ist egal. Es ist *NIE* egal.",
@@ -3830,7 +3884,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Waage. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-28 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-04 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Waage. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-28 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-04 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-11 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Waagen sagen IMMER, es ist egal. Es ist *NIE* egal.",
@@ -3838,7 +3892,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-12-zwillinge-kopfsatz-3",
+  "id": "2027-01-13-zwillinge-kopfsatz-3",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",
@@ -3885,7 +3939,7 @@
   "themenfeld": "Sternzeichen",
   "status": "geprueft",
   "geprueft_am": "2026-12-22",
-  "notiz": "Zwillinge. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-29 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-05 verschoben, Du-Szenen mit Chat laufen vor (Deniz).",
+  "notiz": "Zwillinge. Format szenen, 15 bis 25 s, Experiment-Frage „Welches Sternzeichen macht das bei dir?“ (ANWEISUNGEN.md 21.12.). Hook nach der Hook-Regel NEU (Deniz 17.12.): plakatives Urteil. Typen-Spiel nach gängiger Astrologie, keine Tatsachen-Behauptung. Redaktion 2026-12-22. | 22.12.: von 2026-12-29 verschoben, Du-Szenen laufen vor (Deniz). | 23.12.: von 2027-01-05 verschoben, Du-Szenen mit Chat laufen vor (Deniz). | 25.12.: von 2027-01-12 verschoben, zweite Stier-Folge läuft vor (Deniz: ans Stier-Reel anknüpfen).",
   "variante": "szenen_kommentar",
   "format": "szenen",
   "satz": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",

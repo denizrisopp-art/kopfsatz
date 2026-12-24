@@ -62,7 +62,9 @@ Sieben Du-Szenen vom 29.12.2026 bis 04.01.2027 mit Chat-Karte unter dem Hook-Sat
 (Länge, Schluss ohne Kommentar-Frage im Video, „Morgen: …“ nur in der Caption). Neu ist nur der Hook:
 
 - **Reihenfolge:** 29. Widder, 30. Krebs, 31. Jungfrau, 01. Schütze („Du sagst … ab“), 02. Steinbock, 03. Löwe, 04. Waage
-  („Wir müssen reden“). Die acht älteren Folgen rücken auf 05. bis 12.01.
+  („Wir müssen reden“). Die acht älteren Folgen rücken auf 06. bis 13.01.
+- **05.01. Stier, Teil 2** (Deniz, 25.12.: ans Stier-Reel vom 24.12. anknüpfen): „Du ertappst deinen Stier beim Warten. Er gibt es
+  NIE zu.“ Gleiche Bauform wie Teil 1, ohne Chat, zählt nicht zum Chat-Vergleich.
 - **Bank-Feld `chat`:** Name, Status und Nachrichten (`von` du/er, `ab` = Anteil der Hook-Dauer). Erste Nachricht mit `ab: 0`,
   damit Bild 0 und der Loop nicht leer sind. Höchstens 4 kurze Nachrichten. Ohne das Feld bleibt der Hook reiner Text.
 - **Neutral bleiben:** keine echte Chat-App nachbauen (Farben, Logos, Häkchen).
