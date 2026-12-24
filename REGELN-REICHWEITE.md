@@ -44,8 +44,8 @@ Test über 7 Reels vom 22. bis 28.12.2026. Für diese Reels ersetzt dieser Absch
 gesprochene Ankündigung aus `ANWEISUNGEN.md` (Stand 21.12.). Danach gilt wieder die Leitung aus `ANWEISUNGEN.md`,
 falls Deniz nichts anderes entscheidet.
 
-- **Reihenfolge (nicht tauschen):** 22. Löwe, 23. Fische, 24. Stier, 25. Skorpion („Du antwortest … nicht“), 26. Wassermann,
-  27. Waage, 28. Zwillinge („Du streitest mit …“). Die acht vorher geplanten Folgen folgen unverändert ab 29.12.
+- **Reihenfolge (nicht tauschen):** 22. Löwe, 23. Fische, 24. Stier, 25. Skorpion („Du antwortest … nicht“), 26. Stier, Teil 2
+  (vorher Wassermann, jetzt 05.01.), 27. Waage, 28. Zwillinge („Du streitest mit …“). Die acht vorher geplanten Folgen folgen unverändert ab 29.12.
 - **Hook:** eine Szene zwischen dir und dem Zeichen, zwei kurze Sätze, mit hartem Wort (NIE, IMMER, GENAUSO).
 - **Länge:** 15 bis 17 s, Sprechtext rund 217 bis 240 Zeichen (gemessen: 13,5 bis 14,8 Zeichen pro Sekunde).
 - **„Morgen: …“** steht nur in der Caption, wird nicht gesprochen.
@@ -63,8 +63,8 @@ Sieben Du-Szenen vom 29.12.2026 bis 04.01.2027 mit Chat-Karte unter dem Hook-Sat
 
 - **Reihenfolge:** 29. Widder, 30. Krebs, 31. Jungfrau, 01. Schütze („Du sagst … ab“), 02. Steinbock, 03. Löwe, 04. Waage
   („Wir müssen reden“). Die acht älteren Folgen rücken auf 06. bis 13.01.
-- **05.01. Stier, Teil 2** (Deniz, 25.12.: ans Stier-Reel vom 24.12. anknüpfen): „Du ertappst deinen Stier beim Warten. Er gibt es
-  NIE zu.“ Gleiche Bauform wie Teil 1, ohne Chat, zählt nicht zum Chat-Vergleich.
+- **26.12. Stier, Teil 2** (Deniz, 25.12.: Momentum mitnehmen): „Du ertappst deinen Stier beim Warten. Er gibt es NIE zu.“
+  Getauscht mit dem Wassermann, der am 05.01. ohne Chat läuft und nicht zum Chat-Vergleich zählt.
 - **Bank-Feld `chat`:** Name, Status und Nachrichten (`von` du/er, `ab` = Anteil der Hook-Dauer). Erste Nachricht mit `ab: 0`,
   damit Bild 0 und der Loop nicht leer sind. Höchstens 4 kurze Nachrichten. Ohne das Feld bleibt der Hook reiner Text.
 - **Neutral bleiben:** keine echte Chat-App nachbauen (Farben, Logos, Häkchen).
@@ -79,6 +79,7 @@ Gilt ab dem Skorpion-Reel vom 25.12. für alle folgenden Reels.
   Der Hintergrund wird nur in dieser Szene dunkler, die Pointe kommt Wort für Wort im Sprechtakt (Deniz, 25.12.: „noch dramatischer“).
 - **Auswertung:** Löwe, Fische und Stier (22. bis 24.12.) liefen noch im alten Look. Den Chat ab 29.12. deshalb zuerst mit den vier
   Reels vom 25. bis 28.12. vergleichen, die denselben Look ohne Chat haben.
+  Am 26.12. lief statt des Wassermanns der zweite Stier. Er knüpft an ein starkes Reel an, darum den Vergleich auch ohne ihn rechnen.
 
 ## Ergänzung 14.12.2026 (Leitung Flocke, von Deniz übernommen, gilt bis zum Check 17.12.)
 
