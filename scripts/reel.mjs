@@ -158,6 +158,15 @@ function szenenPlan(e, teile) {
       plan.push(b); continue;
     }
     if (i === letzte) { plan.push({ art: 'ende', teile: 1, ...endeText(t, e) }); continue; }
+    // Seit 27.12.: Platz 1 bleibt geheim („Und Platz eins? …“), der nächste Teil löst auf („Der Stier.“ bzw. „Krebs und Skorpion.“)
+    const geheim = zeilen.length && t.match(/^Und Platz eins\?\s*(.+)$/u);
+    if (geheim) {
+      const [titel, partner] = (teile[i + 1] || '').replace(/^(Der|Die|Das)\s+/, '').replace(/\.$/, '').split(' und ');
+      if (!ZEICHEN.includes(titel) || (partner && !ZEICHEN.includes(partner))) throw new Error('Auflösung für Platz 1 fehlt: ' + e.id);
+      plan.push({ art: 'platz', teile: 1, titel: '', geheim: true, nr: platz, text: geheim[1] }, { art: 'aufloesung', teile: 1, titel, partner, nr: platz, text: '' });
+      i++;
+      continue;
+    }
     // Seit 27.12.: Platz mit einem Paar („Löwe und Skorpion. …“), beide Namen stehen auf der Karte
     const paar = t.match(/^(?:Und\s+)?(\p{L}+) und (\p{L}+)\.\s*(.+)$/u);
     if (zeilen.length && paar && ZEICHEN.includes(paar[1]) && ZEICHEN.includes(paar[2])) {
@@ -182,6 +191,20 @@ function szenenPlan(e, teile) {
       else b.art = 'tipp';
     }
     plan.push(b);
+  }
+  // Seit 27.12.: Bank-Feld `rangliste` { pegel, werte, motive } schaltet den Ranglisten-Ablauf ein (src/Rangliste.tsx)
+  if (e.rangliste) {
+    const { pegel, werte, motive = [], hook } = e.rangliste;
+    if (hook) plan[0].motiv = hook;
+    const plaetze = plan.filter((b) => b.art === 'platz');
+    plaetze.forEach((b, k) => {
+      const ganz = teile[plan.slice(0, plan.indexOf(b)).reduce((a, x) => a + x.teile, 0)];
+      b.rang = true;
+      b.motiv = motive[k] || [];
+      b.vorlauf = Math.max(0.1, (ganz.length - b.text.length) / ganz.length);
+      b.pegel = { name: pegel, von: k ? werte[k - 1] : 0, bis: werte[k] };
+    });
+    plan.filter((b) => b.art === 'aufloesung').forEach((b) => { b.rang = true; b.pegel = { name: pegel, von: werte.at(-1), bis: 100 }; });
   }
   // Seit 27.12.: Ranking ohne „So klappt's“: Platz 1 ist die Pointe und bekommt die dunkle Szene
   if (!plan.some((b) => b.art === 'tipp')) plan.filter((b) => b.art === 'platz' && b.nr === 1).forEach((b) => { b.dunkel = true; });
@@ -214,7 +237,12 @@ if (einSatz) {
 }
 // Seit 14.12.: Szenenplan für das Format „szenen“. Jede Szene zeigt den gerade gesprochenen Teil.
 // Hook = die ersten Sprechteile, die zusammen den Satz (satz bzw. hook) ergeben; er steht ab Bild 0 voll da.
-if (eintrag.format === 'szenen') props.szenenPlan = szenenPlan(eintrag, teile);
+if (eintrag.format === 'szenen') {
+  props.szenenPlan = szenenPlan(eintrag, teile);
+  // Die Auflösung von Platz 1 ist nur ein Wort: mindestens 34 Bilder, damit man sie sieht
+  let k = 0;
+  for (const b of props.szenenPlan) { if (b.art === 'aufloesung') szenen[k] = Math.max(34, szenen[k]); k += b.teile; }
+}
 // Musikbett und Stempel-Ton (seit 28.11.): einmal mit Eleven Music bzw. ElevenLabs Sound Effects aus Deniz' Plan erzeugt,
 // liegen im Repo unter public/musik/ und public/ton/ (Herkunft in QUELLE.md). Das Bett wechselt nach der Position des
 // Eintrags in der Bank. Die Lautstärke gleicht die Betten an: 0,11 bezogen auf ein Bett mit -18 LUFS (gemessen 28.11.).
