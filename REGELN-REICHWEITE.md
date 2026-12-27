@@ -55,7 +55,7 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 - **Aufbau:** Hook, dann 5 Zeichen oder 4 Paare von unten nach oben, Platz 1 als große dunkle Pointe, Schluss „Schick das dem, …“.
   Kein „So klappt's“, keine Frage im Video. Look, Szenen und Stimme bleiben wie in der Referenz-Basis.
 - **Ton:** Humor über Typen, nie bitter und keine Tatsachen-Behauptung. Das gilt besonders für „emotional zerstören“.
-- **Länge:** höchstens rund 355 Zeichen (Test-Stimme unter 25 s).
+- **Länge:** höchstens rund 340 Zeichen. Gemessen am 27.12.: 349 Zeichen ergaben mit echter Stimme 25,9 s, das ist zu lang.
 - **Paare:** Sprechteil „Name und Name. Text“ (ohne „Und“ davor), Text danach höchstens zwei kurze Sätze.
 - **Sechs Plätze:** `sprechtext` bleibt bei 7 Teilen, `bildteile` schneidet denselben Text feiner.
 - **Auswertung** nach Runde 1: zuerst Shares, dann Saves, dann Wiedergabezeit, je Serie. Die stärksten Serien laufen weiter, die schwächsten fallen weg.
