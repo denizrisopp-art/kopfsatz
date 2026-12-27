@@ -718,7 +718,7 @@ const ChatKarte: React.FC<{ chat: ChatDaten; dauer: number; still?: boolean }> =
 };
 
 export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'tipp' | 'frage' | 'ende';
-export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string; chat?: ChatDaten }
+export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; partner?: string; dunkel?: boolean; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string; chat?: ChatDaten }
 
 const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.ReactNode }> = ({ dauer, sofort, children }) => {
   const f = useCurrentFrame();
@@ -833,6 +833,12 @@ const PointeText: React.FC<{ text: string; ab: number; dauer: number; groesse: n
   );
 };
 
+// Hintergrund dunkelt nur in der Pointe-Szene ab, spätestens wenn die Pointe kommt (Bild `ab`)
+const Dunkel: React.FC<{ ab: number }> = ({ ab }) => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{ inset: -80, width: 'auto', height: 'auto', opacity: interpolate(f, [0, ab], [0.35, 1], clamp), background: 'radial-gradient(ellipse 75% 42% at 42% 46%, rgba(6,5,14,0.42) 0%, rgba(4,3,10,0.93) 100%)' }} />;
+};
+
 const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = ({ b, dauer, zeichen }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -866,6 +872,7 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
     const textStart = b.textAb ?? 4;
     return (
       <>
+        {b.dunkel ? <Dunkel ab={10} /> : null}
         <div
           style={{
             position: 'absolute', left: LINKS, top: 520, width: BREITE, boxSizing: 'border-box', padding: '52px 56px 58px', borderRadius: 44,
@@ -877,7 +884,15 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
           {b.art === 'platz' ? (
             <div style={{ display: 'flex', alignItems: 'baseline', gap: 30 }}>
               <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 150, lineHeight: 1, color: gold, letterSpacing: '-0.05em' }}>{b.nr}</span>
-              <span style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: (b.titel || '').length > 9 ? 112 : 136, lineHeight: 1, color: C.text }}>{b.titel}</span>
+              {b.partner ? (
+                <span style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 104, lineHeight: 1.02, color: C.text }}>
+                  {b.titel}
+                  <br />
+                  <span style={{ color: gold }}>&amp;</span> {b.partner}
+                </span>
+              ) : (
+                <span style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: (b.titel || '').length > 9 ? 112 : 136, lineHeight: 1, color: C.text }}>{b.titel}</span>
+              )}
             </div>
           ) : (
             <>
@@ -887,8 +902,8 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
           )}
         </div>
         {b.text ? (
-          <Block top={b.art === 'platz' ? 860 : 930}>
-            <GrossText text={b.text} start={textStart} groesse={88} />
+          <Block top={b.partner ? 950 : b.art === 'platz' ? 860 : 930}>
+            {b.dunkel ? <PointeText text={b.text} ab={Math.min(18, dauer / 3)} dauer={dauer} groesse={b.text.length > 26 ? 124 : 152} /> : <GrossText text={b.text} start={textStart} groesse={88} />}
           </Block>
         ) : null}
       </>
@@ -900,11 +915,9 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
     const [, vor, pointe] = b.text.match(/^(.+?[.!?])\s+(.+)$/) ?? [undefined, '', b.text];
     const n = pointe.replace(/\*/g, '').length;
     const pointeAb = vor ? Math.round((dauer * vor.length) / b.text.length) : 1;
-    // Hintergrund dunkelt nur in dieser Szene ab, spätestens wenn die Pointe kommt
-    const dunkel = interpolate(f, [0, Math.max(8, pointeAb)], [0.35, 1], clamp);
     return (
       <>
-        <AbsoluteFill style={{ inset: -80, width: 'auto', height: 'auto', opacity: dunkel, background: 'radial-gradient(ellipse 75% 42% at 42% 46%, rgba(6,5,14,0.42) 0%, rgba(4,3,10,0.93) 100%)' }} />
+        <Dunkel ab={Math.max(8, pointeAb)} />
         <Block top={600}>
           <Etikett text={b.etikett || "So klappt's"} farbe={C.bestaetigt} />
         </Block>
