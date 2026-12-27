@@ -2884,7 +2884,7 @@
   "fakt_text": "",
   "fakt_quelle": "",
   "fakt_link": "",
-  "aber": "*Zwillinge.* Schreibt: Falscher Chat. War er nicht.",
+  "aber": "*Schütze.* Schreibt: Falscher Chat. War er nicht.",
   "urteil": "teilweise",
   "tipp": "Schreibt: Falscher Chat. War er nicht.",
   "ende": "Schick das dem, der gerade nicht schreibt.",
@@ -2902,7 +2902,7 @@
     "Löwe",
     "Waage",
     "Fische",
-    "Zwillinge"
+    "Schütze"
    ]
   },
   "sprechtext": [
@@ -2911,7 +2911,7 @@
    "Löwe. Postet lieber eine Story. Nur für dich.",
    "Waage. Likt aus Versehen ein uraltes Bild.",
    "Fische. Fragt nach dem Pulli. Es geht nicht um den Pulli.",
-   "Und Platz eins? Schreibt: Falscher Chat. War er nicht. Die Zwillinge.",
+   "Und Platz eins? Schreibt: Falscher Chat. War er nicht. Der Schütze.",
    "Schick das dem, der gerade nicht schreibt."
   ],
   "caption": "Wer schreibt nach dem Kontaktabbruch zuerst? Sternzeichen-Ranking.\n\n5. Steinbock\n4. Löwe\n3. Waage\n2. Fische\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der gerade nicht schreibt.\n\nMorgen: Welche Sternzeichen nach einer Trennung zurückkommen.",
@@ -2919,7 +2919,7 @@
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
+  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim. Platz 1 Schütze statt Zwilling, weil das Karussell vom 27.12. den Zwilling unter „NIE zuerst schreiben“ führt.",
   "format": "szenen",
   "satz": "Kontaktabbruch! Welches Sternzeichen schreibt *ZUERST?*",
   "variante": "serie_kontakt",
@@ -2931,7 +2931,7 @@
    "Waage. Likt aus Versehen ein uraltes Bild.",
    "Fische. Fragt nach dem Pulli. Es geht nicht um den Pulli.",
    "Und Platz eins? Schreibt: Falscher Chat. War er nicht.",
-   "Die Zwillinge.",
+   "Der Schütze.",
    "Schick das dem, der gerade nicht schreibt."
   ],
   "rangliste": {
