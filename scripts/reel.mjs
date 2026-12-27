@@ -44,8 +44,12 @@ if (!Array.isArray(eintrag.sprechtext) || eintrag.sprechtext.length !== 7) throw
 console.log('Eintrag:', eintrag.id);
 
 // 1) Stimme mit Zeitstempeln (n8n ruft ElevenLabs auf, der Schlüssel bleibt in n8n)
-const teile = eintrag.sprechtext.map((t) => String(t).replace(/\s+/g, ' ').trim());
-const volltext = teile.join(' ');
+const glatt = (l) => l.map((t) => String(t).replace(/\s+/g, ' ').trim());
+const volltext = glatt(eintrag.sprechtext).join(' ');
+// Seit 27.12. (Ranking mit 6 Plätzen): n8n verlangt 7 Sprechteile, das Bild darf feiner schneiden.
+// Bank-Feld `bildteile` = derselbe Text in mehr Teilen, je Teil eine Szene. Fehlt es, gelten die 7 Sprechteile.
+const teile = eintrag.bildteile ? glatt(eintrag.bildteile) : glatt(eintrag.sprechtext);
+if (teile.join(' ') !== volltext) throw new Error('bildteile und sprechtext haben nicht denselben Text: ' + eintrag.id);
 const antwort = await fetch(process.env.N8N_STIMME_URL, {
   method: 'POST',
   headers: { 'content-type': 'application/json' },
@@ -93,7 +97,7 @@ const ton = teile.map((t, i) => {
 // Seit 14.12. (Deniz 13.12.): Format „szenen“ = wechselnde Szenen je Sprechteil, gleiche Längenregeln wie ein-satz.
 const einSatz = eintrag.format === 'ein-satz' || eintrag.format === 'szenen';
 const mins = einSatz ? MIN_SATZ : eintrag.modus === 'sterne' ? MIN_STERNE : MIN;
-const szenen = ton.map((t, i) => Math.max(mins[i], Math.ceil((t.ende - t.start) * FPS) + (einSatz ? 0 : 2)));
+const szenen = ton.map((t, i) => Math.max(mins[i] ?? 1, Math.ceil((t.ende - t.start) * FPS) + (einSatz ? 0 : 2)));
 // Ab wann das „Aber/Nur“ in Szene 4 gesprochen wird
 const s4 = teile[3];
 const m = s4.search(/\b(Aber|Doch)\b|\bNur\b/); // seit 27.11.: gesprochen ohne Doppelpunkt („Aber nur …“)
@@ -154,6 +158,12 @@ function szenenPlan(e, teile) {
       plan.push(b); continue;
     }
     if (i === letzte) { plan.push({ art: 'ende', teile: 1, ...endeText(t, e) }); continue; }
+    // Seit 27.12.: Platz mit einem Paar („Löwe und Skorpion. …“), beide Namen stehen auf der Karte
+    const paar = t.match(/^(?:Und\s+)?(\p{L}+) und (\p{L}+)\.\s*(.+)$/u);
+    if (zeilen.length && paar && ZEICHEN.includes(paar[1]) && ZEICHEN.includes(paar[2])) {
+      plan.push({ art: 'platz', teile: 1, titel: paar[1], partner: paar[2], nr: platz--, text: paar[3] });
+      continue;
+    }
     const name = (t.match(/^(?:Und\s+)?([\p{L}]+)\./u) || [])[1];
     if (zeilen.length && name && ZEICHEN.includes(name)) {
       const rest = t.replace(/^(?:Und\s+)?[\p{L}]+\.\s*/u, '');
@@ -173,6 +183,8 @@ function szenenPlan(e, teile) {
     }
     plan.push(b);
   }
+  // Seit 27.12.: Ranking ohne „So klappt's“: Platz 1 ist die Pointe und bekommt die dunkle Szene
+  if (!plan.some((b) => b.art === 'tipp')) plan.filter((b) => b.art === 'platz' && b.nr === 1).forEach((b) => { b.dunkel = true; });
   return plan;
 }
 const props = {
