@@ -195,12 +195,14 @@ function szenenPlan(e, teile) {
   // Seit 27.12.: Bank-Feld `rangliste` { pegel, werte, motive } schaltet den Ranglisten-Ablauf ein (src/Rangliste.tsx)
   if (e.rangliste) {
     const { pegel, werte, motive = [], hook } = e.rangliste;
-    if (hook) plan[0].motiv = hook;
+    // Fehlt eine Motiv-Datei, läuft das Reel ohne dieses Motiv weiter
+    const da = (l) => (l || []).filter((m) => fs.existsSync(`public/motive/${m}.svg`) || console.log('Hinweis: Motiv fehlt:', m));
+    if (hook) plan[0].motiv = da(hook);
     const plaetze = plan.filter((b) => b.art === 'platz');
     plaetze.forEach((b, k) => {
       const ganz = teile[plan.slice(0, plan.indexOf(b)).reduce((a, x) => a + x.teile, 0)];
       b.rang = true;
-      b.motiv = motive[k] || [];
+      b.motiv = da(motive[k]);
       b.vorlauf = Math.max(0.1, (ganz.length - b.text.length) / ganz.length);
       b.pegel = { name: pegel, von: k ? werte[k - 1] : 0, bis: werte[k] };
     });
