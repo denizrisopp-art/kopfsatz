@@ -38,6 +38,29 @@ Instagram Dg8F58GgdEs, Technik-Stand PR #7 / 922533b). Dieses Format ist gesetzt
 (z. B. Hook-Satz, Länge eines Teils, Frage-Wortlaut, Farbe einer Szene), benennen, was gemessen wird, und mit dem Referenz-Reel
 vergleichen. Format, Szenenfolge oder Look als Ganzes umbauen nur mit ausdrücklichem OK von Deniz.
 
+## Fünf Serien seit 27.12.2026 (Deniz, 27.12.; ersetzt Du-Szenen und Chat-Test)
+
+Deniz hat am 27.12. entschieden: Die Du-Szenen wurden nicht geteilt (4 Reels ausgewertet, 0 Shares) und laufen nicht weiter. Dieser Abschnitt
+geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste in `ANWEISUNGEN.md` vor. Reihenfolge nicht umstellen.
+
+| Serie | Runde 1 | Runde 2 |
+|---|---|---|
+| Die 6 faulsten Sternzeichen (einzeln) | So 27.12. | |
+| Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 28.12. | Sa 02.01. |
+| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | So 03.01. |
+| Sternzeichen, die sich lieben, aber nicht miteinander können | Mi 30.12. | Mo 04.01. |
+| Die gefährlichsten Kombinationen beim Dating | Do 31.12. | Di 05.01. |
+| Sternzeichen, die sich gegenseitig emotional zerstören | Fr 01.01. | Mi 06.01. |
+
+- **Aufbau:** Hook, dann 5 Zeichen oder 4 Paare von unten nach oben, Platz 1 als große dunkle Pointe, Schluss „Schick das dem, …“.
+  Kein „So klappt's“, keine Frage im Video. Look, Szenen und Stimme bleiben wie in der Referenz-Basis.
+- **Ton:** Humor über Typen, nie bitter und keine Tatsachen-Behauptung. Das gilt besonders für „emotional zerstören“.
+- **Länge:** höchstens rund 355 Zeichen (Test-Stimme unter 25 s).
+- **Paare:** Sprechteil „Name und Name. Text“ (ohne „Und“ davor), Text danach höchstens zwei kurze Sätze.
+- **Sechs Plätze:** `sprechtext` bleibt bei 7 Teilen, `bildteile` schneidet denselben Text feiner.
+- **Auswertung** nach Runde 1: zuerst Shares, dann Saves, dann Wiedergabezeit, je Serie. Die stärksten Serien laufen weiter, die schwächsten fallen weg.
+- Die älteren Folgen laufen ab 07.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
+
 ## Du-Szenen seit 22.12.2026 (Deniz, 22.12.: „sofort ab heute“)
 
 Test über 7 Reels vom 22. bis 28.12.2026. Für diese Reels ersetzt dieser Abschnitt Themen, Reihenfolge, Hook-Sätze und die
