@@ -2807,7 +2807,7 @@
   "caption": "Die 6 faulsten Sternzeichen. Sternzeichen-Ranking.\n\n6. Steinbock\n5. Löwe\n4. Fische\n3. Wassermann\n2. Krebs\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der auf dem Sofa liegt.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst?",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-27",
   "notiz": "Ranking mit 6 Plätzen (Deniz, 27.12.: statt der schwachen Sternzeichen-Reels). Feld bildteile: 8 Szenen aus 7 Sprechteilen. Typen-Spiel, keine Tatsachen-Behauptung. Ablauf nach Deniz' TikTok-Vorbild (27.12.): Rangliste oben, Platz 1 geheim; Zeichen und Reihenfolge bewusst anders als im Vorbild.",
   "format": "szenen",
@@ -2863,7 +2863,8 @@
     "couch-and-lamp",
     "zzz"
    ]
-  }
+  },
+  "eingeplant_am": "2026-12-27"
  },
  {
   "id": "2026-12-28-kontakt",
