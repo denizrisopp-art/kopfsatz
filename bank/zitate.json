@@ -2760,14 +2760,14 @@
   "serie": "Sterne-Ranking",
   "hook": "Die 6 *FAULSTEN* Sternzeichen. Platz eins liest das im Liegen.",
   "hook_alt": "Die 6 FAULSTEN Sternzeichen. Platz eins liest das im Liegen.",
-  "zitat": "*Schütze.* Fängt alles an. Macht nichts fertig.",
+  "zitat": "*Wassermann.* Sucht eine App, die aufräumt.",
   "autor": "",
   "jahr": "",
   "werk": "",
   "fundstelle_link": "",
   "rechtschreibung_modernisiert": "nein",
   "uebersetzung": "original",
-  "gemeint": "*Fische.* Hat alles erledigt. Im Kopf.",
+  "gemeint": "*Krebs.* Heute nicht. Morgen auch nicht.",
   "fakt_zahl": 0,
   "fakt_einheit": "",
   "fakt_text": "",
@@ -2776,7 +2776,7 @@
   "aber": "*Stier.* Steht nur auf, wenn's Essen gibt.",
   "urteil": "teilweise",
   "tipp": "Lass sie liegen. Sie stehen auf, wenn es Essen gibt.",
-  "ende": "Schick das dem, der noch auf dem Sofa liegt.",
+  "ende": "Schick das dem, der auf dem Sofa liegt.",
   "etiketten": [
    "Platz 3",
    "Platz 2",
@@ -2787,43 +2787,83 @@
    "art": "drei",
    "titel": "Erwischt?",
    "zeilen": [
+    "Steinbock",
     "Löwe",
-    "Waage",
-    "Krebs",
-    "Schütze",
     "Fische",
+    "Wassermann",
+    "Krebs",
     "Stier"
    ]
   },
   "sprechtext": [
    "Die 6 FAULSTEN Sternzeichen. Platz eins liest das im Liegen.",
-   "Löwe. Nennt es delegieren. Waage. Überlegt noch, womit sie nicht anfängt.",
-   "Krebs. Heute nicht. Morgen auch nicht.",
-   "Schütze. Fängt alles an. Macht nichts fertig.",
+   "Steinbock. Macht Pause. Steht so im Kalender. Löwe. Nennt es delegieren.",
    "Fische. Hat alles erledigt. Im Kopf.",
-   "Und Stier. Steht nur auf, wenn's Essen gibt.",
-   "Schick das dem, der noch auf dem Sofa liegt."
+   "Wassermann. Sucht eine App, die aufräumt.",
+   "Krebs. Heute nicht. Morgen auch nicht.",
+   "Und Platz eins? Steht nur auf, wenn's Essen gibt. Der Stier.",
+   "Schick das dem, der auf dem Sofa liegt."
   ],
-  "caption": "Die 6 faulsten Sternzeichen. Sternzeichen-Ranking.\n\n6. Löwe\n5. Waage\n4. Krebs\n3. Schütze\n2. Fische\n1. Stier\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der noch auf dem Sofa liegt.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst?",
+  "caption": "Die 6 faulsten Sternzeichen. Sternzeichen-Ranking.\n\n6. Steinbock\n5. Löwe\n4. Fische\n3. Wassermann\n2. Krebs\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der auf dem Sofa liegt.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst?",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Ranking mit 6 Plätzen (Deniz, 27.12.: statt der schwachen Sternzeichen-Reels). Feld bildteile: 8 Szenen aus 7 Sprechteilen. Typen-Spiel, keine Tatsachen-Behauptung.",
+  "notiz": "Ranking mit 6 Plätzen (Deniz, 27.12.: statt der schwachen Sternzeichen-Reels). Feld bildteile: 8 Szenen aus 7 Sprechteilen. Typen-Spiel, keine Tatsachen-Behauptung. Ablauf nach Deniz' TikTok-Vorbild (27.12.): Rangliste oben, Platz 1 geheim; Zeichen und Reihenfolge bewusst anders als im Vorbild.",
   "format": "szenen",
   "satz": "Die 6 *FAULSTEN* Sternzeichen. Platz eins liest das im Liegen.",
   "variante": "ranking_sechs",
-  "caption_tiktok": "Sternzeichen Ranking: Die 6 faulsten Sternzeichen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der noch auf dem Sofa liegt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "caption_tiktok": "Sternzeichen Ranking: Die 6 faulsten Sternzeichen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der auf dem Sofa liegt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "bildteile": [
    "Die 6 FAULSTEN Sternzeichen. Platz eins liest das im Liegen.",
+   "Steinbock. Macht Pause. Steht so im Kalender.",
    "Löwe. Nennt es delegieren.",
-   "Waage. Überlegt noch, womit sie nicht anfängt.",
-   "Krebs. Heute nicht. Morgen auch nicht.",
-   "Schütze. Fängt alles an. Macht nichts fertig.",
    "Fische. Hat alles erledigt. Im Kopf.",
-   "Und Stier. Steht nur auf, wenn's Essen gibt.",
-   "Schick das dem, der noch auf dem Sofa liegt."
-  ]
+   "Wassermann. Sucht eine App, die aufräumt.",
+   "Krebs. Heute nicht. Morgen auch nicht.",
+   "Und Platz eins? Steht nur auf, wenn's Essen gibt.",
+   "Der Stier.",
+   "Schick das dem, der auf dem Sofa liegt."
+  ],
+  "rangliste": {
+   "pegel": "Faulheit",
+   "werte": [
+    52,
+    61,
+    70,
+    79,
+    88,
+    96
+   ],
+   "motive": [
+    [
+     "tear-off-calendar"
+    ],
+    [
+     "crown"
+    ],
+    [
+     "thought-balloon",
+     "check-mark-button"
+    ],
+    [
+     "mobile-phone",
+     "broom"
+    ],
+    [
+     "bed",
+     "zzz"
+    ],
+    [
+     "couch-and-lamp",
+     "pizza"
+    ]
+   ],
+   "hook": [
+    "couch-and-lamp",
+    "zzz"
+   ]
+  }
  },
  {
   "id": "2026-12-28-kontakt",

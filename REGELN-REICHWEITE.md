@@ -61,6 +61,16 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 - **Auswertung** nach Runde 1: zuerst Shares, dann Saves, dann Wiedergabezeit, je Serie. Die stärksten Serien laufen weiter, die schwächsten fallen weg.
 - Die älteren Folgen laufen ab 07.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
 
+### Ranglisten-Ablauf seit 27.12.2026 (Deniz, 27.12.: „Es muss ungefähr so ablaufen“, mit TikTok-Vorbild)
+
+- **Ablauf:** Rangliste oben ab Bild 0 mit „?“, je Platz große Zahl, eigene Farbe, Figur plus Motiv, Text im Sprechtakt, steigende Anzeige.
+  Platz 1 bleibt geheim und wird am Schluss aufgelöst. Look (dunkel, Schriften, Stimme) und 15 bis 25 s bleiben.
+- **Bank-Feld `rangliste`:** `pegel` (Name der Anzeige), `werte` (Prozent je Platz), `motive` (je Platz höchstens zwei Dateien aus
+  `public/motive`), `hook` (Motiv unter dem Hook). Ohne das Feld läuft der alte Aufbau.
+- **Sprechteile Platz 1:** „Und Platz eins? <Text>“, danach als eigener Teil in `bildteile` „Der Stier.“ bzw. „Krebs und Skorpion.“.
+- **Caption:** Platz 1 nicht verraten („1. siehst du im Video“).
+- **Nichts übernehmen:** Texte, Bilder, Ton und Reihenfolge fremder Videos sind tabu, nur der Ablauf ist Vorbild.
+
 ## Du-Szenen seit 22.12.2026 (Deniz, 22.12.: „sofort ab heute“)
 
 Test über 7 Reels vom 22. bis 28.12.2026. Für diese Reels ersetzt dieser Abschnitt Themen, Reihenfolge, Hook-Sätze und die

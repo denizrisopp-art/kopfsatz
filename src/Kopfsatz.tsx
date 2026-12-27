@@ -1,6 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Easing, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { SANS, SERIF } from './fonts';
+import { HookMotiv, Leiste, PlatzSzene } from './Rangliste';
 
 // ---------- Design-Token „Kopfsatz“ ----------
 export const C = {
@@ -717,8 +718,8 @@ const ChatKarte: React.FC<{ chat: ChatDaten; dauer: number; still?: boolean }> =
   );
 };
 
-export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'tipp' | 'frage' | 'ende';
-export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; partner?: string; dunkel?: boolean; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string; chat?: ChatDaten }
+export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'aufloesung' | 'tipp' | 'frage' | 'ende';
+export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; partner?: string; dunkel?: boolean; rang?: boolean; geheim?: boolean; motiv?: string[]; pegel?: { name: string; von: number; bis: number }; vorlauf?: number; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string; chat?: ChatDaten }
 
 const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.ReactNode }> = ({ dauer, sofort, children }) => {
   const f = useCurrentFrame();
@@ -867,6 +868,7 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
       </>
     );
   }
+  if (b.rang) return <PlatzSzene b={{ ...b, nr: b.nr ?? 1, titel: b.titel ?? '' }} dauer={dauer} aufloesung={b.art === 'aufloesung'} />;
   if (b.art === 'karte' || b.art === 'platz') {
     const gold = C.teilweise;
     const textStart = b.textAb ?? 4;
@@ -989,6 +991,13 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
     return { b, von, from, dauer };
   });
   const hook = gruppen[0];
+  // Seit 27.12.: Rangliste oben (Bank-Feld `rangliste`), Platz 1 wird erst mit der Auflösung aufgedeckt
+  const felder = gruppen
+    .filter((g) => g.b.rang && g.b.art === 'platz')
+    .map((g) => {
+      const auf = g.b.geheim ? gruppen.find((x) => x.b.art === 'aufloesung') ?? g : g;
+      return { nr: g.b.nr ?? 1, namen: [auf.b.titel, auf.b.partner].filter(Boolean) as string[], an: g.from, ab: auf.from };
+    });
   const LOOP = 6; // letzte Bilder: zurück auf den Hook (nahtloser Neustart)
   const loop = interpolate(useCurrentFrame(), [gesamt - LOOP, gesamt - 2], [0, 1], clamp);
   return (
@@ -998,6 +1007,7 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
           <Sequence key={i} from={g.from} durationInFrames={g.dauer}>
             <SchnellSzene dauer={g.dauer} sofort>
               <SatzSzene satz={g.b.text} grenzen={starts.slice(g.von, g.von + g.b.teile).map((x) => x - g.from)} gesamt={g.dauer} zeiten={p.wortZeiten} chat={g.b.chat} />
+              {g.b.motiv ? <HookMotiv namen={g.b.motiv} /> : null}
             </SchnellSzene>
           </Sequence>
         ) : (
@@ -1008,9 +1018,11 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
           </Sequence>
         )
       )}
+      {felder.length ? <Leiste felder={felder} /> : null}
       {hook && hook.b.art === 'hook' && loop > 0 ? (
         <AbsoluteFill style={{ opacity: loop }}>
           <SatzStandbild satz={hook.b.text} chat={hook.b.chat} />
+          {hook.b.motiv ? <HookMotiv namen={hook.b.motiv} /> : null}
         </AbsoluteFill>
       ) : null}
     </>
