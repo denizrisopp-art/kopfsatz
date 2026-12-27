@@ -46,12 +46,13 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 | Serie | Runde 1 | Runde 2 |
 |---|---|---|
 | Die 6 faulsten Sternzeichen (einzeln) | So 27.12. | |
-| Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 28.12. | So 03.01. |
-| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | Mo 04.01. |
-| Sternzeichen, die sich lieben, aber nicht miteinander können | Mi 30.12. | Di 05.01. |
-| Die gefährlichsten Kombinationen beim Dating | Do 31.12. | Mi 06.01. |
-| Sternzeichen, die sich gegenseitig emotional zerstören | Fr 01.01. | Do 07.01. |
+| Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 28.12. | Mo 04.01. |
+| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | Di 05.01. |
+| Sternzeichen, die sich lieben, aber nicht miteinander können | Mi 30.12. | Mi 06.01. |
+| Die gefährlichsten Kombinationen beim Dating | Do 31.12. | Do 07.01. |
+| Sternzeichen, die sich gegenseitig emotional zerstören | Fr 01.01. | Fr 08.01. |
 | Wer lügt am besten? (einzeln, zweites Vorbild) | Sa 02.01. | |
+| Das eifersüchtigste Sternzeichen, alle 12 (einzeln, drittes Vorbild) | So 03.01. | |
 
 - **Aufbau:** Hook, dann 5 Zeichen oder 4 Paare von unten nach oben, Platz 1 als große dunkle Pointe, Schluss „Schick das dem, …“.
   Kein „So klappt's“, keine Frage im Video. Look, Szenen und Stimme bleiben wie in der Referenz-Basis.
@@ -60,7 +61,7 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 - **Paare:** Sprechteil „Name und Name. Text“ (ohne „Und“ davor), Text danach höchstens zwei kurze Sätze.
 - **Sechs Plätze:** `sprechtext` bleibt bei 7 Teilen, `bildteile` schneidet denselben Text feiner.
 - **Auswertung** nach Runde 1: zuerst Shares, dann Saves, dann Wiedergabezeit, je Serie. Die stärksten Serien laufen weiter, die schwächsten fallen weg.
-- Die älteren Folgen laufen ab 08.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
+- Die älteren Folgen laufen ab 09.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
 
 ### Ranglisten-Ablauf seit 27.12.2026 (Deniz, 27.12.: „Es muss ungefähr so ablaufen“, mit TikTok-Vorbild)
 

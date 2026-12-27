@@ -3415,7 +3415,7 @@
    "Und Platz eins? Sagt seit elf Jahren: Schmeckt super. Die Waage.",
    "Schick das dem, der nie lügt. Angeblich."
   ],
-  "caption": "Welche Sternzeichen am besten lügen können. Sternzeichen-Ranking.\n\n5. Widder\n4. Stier\n3. Jungfrau\n2. Krebs\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der nie lügt. Angeblich.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.",
+  "caption": "Welche Sternzeichen am besten lügen können. Sternzeichen-Ranking.\n\n5. Widder\n4. Stier\n3. Jungfrau\n2. Krebs\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der nie lügt. Angeblich.\n\nMorgen: Welches Sternzeichen am eifersüchtigsten ist.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
   "status": "geprueft",
@@ -3469,7 +3469,109 @@
   }
  },
  {
-  "id": "2027-01-03-kontakt",
+  "id": "2027-01-03-eifersucht",
+  "modus": "sterne",
+  "serie": "Sterne-Ranking",
+  "hook": "Eifersucht! Dieses Sternzeichen kennt *JEDEN* deiner Likes.",
+  "hook_alt": "Eifersucht! Dieses Sternzeichen kennt JEDEN deiner Likes.",
+  "zitat": "*Steinbock.* Nicht eifersüchtig. Will nur Namen.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "*Löwe.* Fragt: Ist die hübscher?",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "*Jungfrau.* Folgt deinem Ex. Und seiner Mutter.",
+  "urteil": "teilweise",
+  "tipp": "Folgt deinem Ex. Und seiner Mutter.",
+  "ende": "Schick das dem, der deine Likes zählt.",
+  "etiketten": [
+   "Platz 3",
+   "Platz 2",
+   "Platz 1",
+   "Merke"
+  ],
+  "karte": {
+   "art": "drei",
+   "titel": "Erwischt?",
+   "zeilen": [
+    "Zwillinge",
+    "Fische",
+    "Steinbock",
+    "Löwe",
+    "Jungfrau"
+   ]
+  },
+  "sprechtext": [
+   "Eifersucht! Dieses Sternzeichen kennt JEDEN deiner Likes.",
+   "Zwillinge. Eifersüchtig. Auf zwei gleichzeitig.",
+   "Fische. Träumt, dass du fremdgehst. Ist sauer.",
+   "Steinbock. Nicht eifersüchtig. Will nur Namen.",
+   "Löwe. Fragt: Ist die hübscher?",
+   "Und Platz eins? Folgt deinem Ex. Und seiner Mutter. Die Jungfrau.",
+   "Schick das dem, der deine Likes zählt."
+  ],
+  "caption": "Welches Sternzeichen ist am eifersüchtigsten? Alle 12 im Ranking.\n\n12. Waage\n11. Schütze\n10. Wassermann\n9. Stier\n8. Widder\n7. Krebs\n6. Skorpion (ja, wirklich)\n5 bis 1 siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der deine Likes zählt.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.",
+  "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "themenfeld": "Ranking",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-27",
+  "notiz": "Thema nach Deniz’ drittem TikTok-Vorbild (27.12.), Reihenfolge und Texte eigen. Alle 12 Zeichen: Platz 5 bis 1 im Video, 12 bis 6 in der Caption. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Platz 1 geheim.",
+  "format": "szenen",
+  "satz": "Eifersucht! Dieses Sternzeichen kennt *JEDEN* deiner Likes.",
+  "variante": "serie_eifersucht",
+  "caption_tiktok": "Sternzeichen Ranking: Welches Sternzeichen ist am eifersüchtigsten?\nPlatz 12 bis 6: Waage, Schütze, Wassermann, Stier, Widder, Krebs, Skorpion (ja, wirklich).\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der deine Likes zählt.\n#sternzeichen #astrologie #horoskop #eifersucht",
+  "bildteile": [
+   "Eifersucht! Dieses Sternzeichen kennt JEDEN deiner Likes.",
+   "Zwillinge. Eifersüchtig. Auf zwei gleichzeitig.",
+   "Fische. Träumt, dass du fremdgehst. Ist sauer.",
+   "Steinbock. Nicht eifersüchtig. Will nur Namen.",
+   "Löwe. Fragt: Ist die hübscher?",
+   "Und Platz eins? Folgt deinem Ex. Und seiner Mutter.",
+   "Die Jungfrau.",
+   "Schick das dem, der deine Likes zählt."
+  ],
+  "rangliste": {
+   "pegel": "Eifersucht",
+   "werte": [
+    48,
+    61,
+    74,
+    87,
+    97
+   ],
+   "titel": "*EIFERSUCHT* extrem",
+   "hook": [
+    "mobile-phone",
+    "eyes"
+   ],
+   "motive": [
+    [
+     "eyes"
+    ],
+    [
+     "crescent-moon"
+    ],
+    [
+     "detective"
+    ],
+    [
+     "mirror"
+    ],
+    [
+     "magnifying-glass-tilted-left"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "2027-01-04-kontakt",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Kontaktabbruch? Dieses Sternzeichen hält *KEINE* zwei Minuten durch.",
@@ -3572,7 +3674,7 @@
   }
  },
  {
-  "id": "2027-01-04-zurueck",
+  "id": "2027-01-05-zurueck",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Weg ist weg. Diese Sternzeichen kommen *NIE* zurück. Außer Platz eins.",
@@ -3676,7 +3778,7 @@
   }
  },
  {
-  "id": "2027-01-05-lieben",
+  "id": "2027-01-06-lieben",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen lieben sich *WIRKLICH.* Nur nie sehr lange.",
@@ -3773,7 +3875,7 @@
   }
  },
  {
-  "id": "2027-01-06-dating",
+  "id": "2027-01-07-dating",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Erstes Date, *HÖCHSTE* Gefahr. Diese Sternzeichen sollten es lassen.",
@@ -3870,7 +3972,7 @@
   }
  },
  {
-  "id": "2027-01-07-zerstoeren",
+  "id": "2027-01-08-zerstoeren",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen machen sich *FERTIG.* Und nennen es Liebe.",
@@ -4717,7 +4819,7 @@
   "caption_tiktok": "Wassermann Sternzeichen: Du streitest mit deinem Wassermann. Er findet das SPANNEND.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Wassermann.\n#sternzeichen #wassermann #astrologie #horoskop"
  },
  {
-  "id": "2027-01-08-widder-kopfsatz-2",
+  "id": "2027-01-09-widder-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Widder sind die *Ungeduldigsten* von allen. Zwei Minuten Warten sind Folter.",
@@ -4772,7 +4874,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-09-loewe-kopfsatz-2",
+  "id": "2027-01-10-loewe-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Löwen sind die größten *Selbstdarsteller*. Von allen.",
@@ -4827,7 +4929,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-10-fische-kopfsatz-2",
+  "id": "2027-01-11-fische-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Fische verlieben sich in *jeden*, der nett zu ihnen ist.",
@@ -4882,7 +4984,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-11-stier-kopfsatz-2",
+  "id": "2027-01-12-stier-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Stiere teilen *ALLES*. Außer ihr Essen.",
@@ -4937,7 +5039,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-12-drei-drama",
+  "id": "2027-01-13-drei-drama",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese 3 Sternzeichen machen aus *ALLEM* ein Drama.",
@@ -4996,7 +5098,7 @@
   "eingeplant_am": "2026-12-16"
  },
  {
-  "id": "2027-01-13-wassermann-kopfsatz-2",
+  "id": "2027-01-14-wassermann-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Wassermänner verschwinden. Und melden sich nach drei Wochen mit einem *Meme*.",
@@ -5051,7 +5153,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-14-waage-kopfsatz-2",
+  "id": "2027-01-15-waage-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Waagen sagen IMMER, es ist egal. Es ist *NIE* egal.",
@@ -5106,7 +5208,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-15-zwillinge-kopfsatz-3",
+  "id": "2027-01-16-zwillinge-kopfsatz-3",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",
