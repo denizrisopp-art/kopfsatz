@@ -594,9 +594,8 @@ const Karte: React.FC<{ p: KopfsatzProps }> = ({ p }) => {
 // Genau ein Satz, groß, ab Bild 0 voll sichtbar (kein Einflug, kein Intro), steht bis zum letzten Bild.
 // Kein Etikett, kein Logo, kein weiterer Text. Hintergrund wie bisher (Aurora, Sterne, Orb).
 const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zeiten?: ({ start: number; ende: number } | null)[]; chat?: ChatDaten }> = ({ satz, grenzen, gesamt, zeiten, chat }) => {
-  // Seit 13.12.: belebt wie die alten Szenen, ohne zweiten Text. Der Satz steht ab Bild 0 voll da (Hook, Titelbild),
-  // dann: Akzentlinie zieht ein, das gerade gesprochene Wort hebt sich (Karaoke), langsamer Push-in mit Drift,
-  // an jedem Sprechteil ein kleiner Impuls (Satz federt, Linie läuft neu), der Orb wandert wie bisher mit.
+  // Der Satz steht ab Bild 0 voll da (Hook, Titelbild). Seit 27.12. (Deniz: „Die Schrift zittert zu sehr“) steht die Schrift
+  // völlig still: kein Drift, Zoom, Kippen, Federn. Leben kommt nur aus Farbe (gesprochenes Wort leuchtet), Linie, Licht und Motiv.
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const rein = satz.replace(/\*/g, '');
@@ -609,10 +608,6 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
     const d = f - gr;
     return d < 0 || d > 24 ? m : Math.max(m, Math.sin((d / 24) * Math.PI) * (1 - d / 24));
   }, 0);
-  const zoom = interpolate(f, [0, gesamt], [1, 1.06]) + stoss * 0.025;
-  const driftX = Math.sin(f / 55) * 10;
-  const driftY = interpolate(f, [0, gesamt], [0, chat ? -8 : -36]) + Math.cos(f / 47) * 6;
-  const kipp = Math.sin(f / 70) * 1.6;
   const strich = interpolate(f, [4, 30], [0, 1], { ...clamp, easing: ease });
   const letzte = [0, ...grenzen.slice(1)].filter((gr) => f >= gr).pop() ?? 0;
   const lauf = interpolate(f - letzte, [0, 22], [0, 1], { ...clamp, easing: ease });
@@ -620,28 +615,19 @@ const SatzSzene: React.FC<{ satz: string; grenzen: number[]; gesamt: number; zei
   return (
     <>
     <AbsoluteFill style={{ background: `radial-gradient(circle at 40% 42%, rgba(164,147,255,${0.22 * stoss}) 0%, transparent 55%)` }} />
-    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: chat ? 880 : 200, perspective: 1600 }}>
-      <div style={{ transform: `translate(${driftX}px, ${driftY}px) scale(${zoom}) rotateY(${kipp}deg)`, transformOrigin: '30% 50%' }}>
+    <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingBottom: chat ? 880 : 200 }}>
+      <div>
         <div style={{ display: 'flex', flexWrap: 'wrap', columnGap: '0.26em', fontFamily: SANS, fontWeight: 800, fontSize: groesse, lineHeight: 1.04, letterSpacing: '-0.035em', color: C.text }}>
           {woerter.map((w, i) => {
             const z = zeiten?.[i];
             const an = z ? interpolate(t, [z.start - 0.05, z.start + 0.08, Math.max(z.start + 0.09, z.ende + 0.05), Math.max(z.start + 0.09, z.ende + 0.05) + 0.25], [0, 1, 1, 0], clamp) : 0;
-            const hlPuls = w.hl ? 0.5 + 0.5 * Math.sin(f / 9) : 0;
-            // Welle durch den Satz an jedem Sprechteil ab Teil 3 (dann ist der Satz gesprochen)
-            const welle = grenzen.slice(2).reduce((m, gr) => {
-              const d = f - gr - i * 2;
-              return d < 0 || d > 16 ? m : Math.max(m, Math.sin((d / 16) * Math.PI));
-            }, 0);
             return (
               <span
                 key={i}
                 style={{
                   display: 'inline-block',
-                  transform: `translateY(${-an * 12 - welle * 22}px) scale(${1 + an * 0.08 + welle * 0.04})`,
-                  opacity: 1 - welle * 0.3,
-                  filter: welle > 0.05 ? `blur(${welle * 3}px)` : undefined,
                   ...(an > 0.05 && !w.hl ? { color: `rgba(${Math.round(245 - an * 81)},${Math.round(241 - an * 94)},${Math.round(234 + an * 21)},1)` } : {}),
-                  textShadow: an > 0 ? `0 0 ${28 * an}px rgba(164,147,255,${0.55 * an})` : w.hl ? `0 0 ${18 + hlPuls * 18}px rgba(164,147,255,${0.25 + hlPuls * 0.2})` : undefined,
+                  textShadow: an > 0 ? `0 0 ${28 * an}px rgba(164,147,255,${0.55 * an})` : w.hl ? '0 0 26px rgba(164,147,255,0.35)' : undefined,
                   ...(w.hl ? { color: C.akzent, fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', letterSpacing: '-0.01em', fontSize: Math.round(groesse * 1.12) } : {}),
                 }}
               >
@@ -726,9 +712,8 @@ const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.
   const rein = sofort ? 1 : interpolate(f, [0, 5], [0, 1], { ...clamp, easing: ease });
   const raus = interpolate(f, [dauer - 3, dauer], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
   const punch = sofort ? 1 : interpolate(f, [0, 9], [1.09, 1], { ...clamp, easing: ease });
-  const drift = interpolate(f, [0, dauer], [1, 1.03]);
   return (
-    <AbsoluteFill style={{ opacity: Math.min(rein, 1 - raus), transform: `scale(${punch * drift + raus * 0.03})`, filter: raus > 0.05 ? `blur(${raus * 8}px)` : undefined }}>
+    <AbsoluteFill style={{ opacity: Math.min(rein, 1 - raus), transform: `scale(${punch + raus * 0.03})`, filter: raus > 0.05 ? `blur(${raus * 8}px)` : undefined }}>
       {children}
     </AbsoluteFill>
   );
