@@ -68,6 +68,8 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 - **Bank-Feld `rangliste`:** `pegel` (Name der Anzeige), `werte` (Prozent je Platz), `motive` (je Platz höchstens zwei Dateien aus
   `public/motive`), `hook` (Motiv unter dem Hook). Ohne das Feld läuft der alte Aufbau.
 - **Sprechteile Platz 1:** „Und Platz eins? <Text>“, danach als eigener Teil in `bildteile` „Der Stier.“ bzw. „Krebs und Skorpion.“.
+- **Schrift steht still** (Deniz, 27.12.: „Die Schrift zittert zu sehr“): kein Schweben, Zoomen oder Kippen von Text, auch nicht im Hook.
+  Bewegung nur bei Motiven, Farbe und beim kurzen Einblenden.
 - **Caption:** Platz 1 nicht verraten („1. siehst du im Video“).
 - **Nichts übernehmen:** Texte, Bilder, Ton und Reihenfolge fremder Videos sind tabu, nur der Ablauf ist Vorbild.
 
