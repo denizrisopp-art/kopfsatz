@@ -2967,7 +2967,8 @@
    "hook": [
     "mobile-phone",
     "broken-heart"
-   ]
+   ],
+   "titel": "Wer schreibt *ZUERST?*"
   }
  },
  {
@@ -3070,7 +3071,8 @@
    "hook": [
     "door",
     "broken-heart"
-   ]
+   ],
+   "titel": "Wer kommt *IMMER* zurück?"
   }
  },
  {
@@ -3166,7 +3168,8 @@
    "hook": [
     "red-heart",
     "broken-heart"
-   ]
+   ],
+   "titel": "Große Liebe. Klappt *NIE.*"
   }
  },
  {
@@ -3262,7 +3265,8 @@
    "hook": [
     "wine-glass",
     "fire"
-   ]
+   ],
+   "titel": "*GEFÄHRLICHE* Dates"
   }
  },
  {
@@ -3313,7 +3317,7 @@
    "Und Platz eins? Einer sagt es. Einer hört es jahrelang. Widder und Krebs.",
    "Schick das dem, der dich fertigmacht."
   ],
-  "caption": "Sternzeichen, die sich gegenseitig emotional zerstören. Sternzeichen-Ranking.\n\n4. Steinbock und Fische\n3. Löwe und Jungfrau\n2. Waage und Skorpion\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der dich fertigmacht.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.",
+  "caption": "Sternzeichen, die sich gegenseitig emotional zerstören. Sternzeichen-Ranking.\n\n4. Steinbock und Fische\n3. Löwe und Jungfrau\n2. Waage und Skorpion\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der dich fertigmacht.\n\nMorgen: Welche Sternzeichen am besten lügen.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenpaare",
   "themenfeld": "Ranking",
   "status": "geprueft",
@@ -3358,11 +3362,114 @@
    "hook": [
     "red-heart",
     "bomb"
+   ],
+   "titel": "Zerstören sich *EMOTIONAL*"
+  }
+ },
+ {
+  "id": "2027-01-02-luegen",
+  "modus": "sterne",
+  "serie": "Sterne-Ranking",
+  "hook": "Diese Sternzeichen lügen am *BESTEN.* Ist deins dabei?",
+  "hook_alt": "Diese Sternzeichen lügen am BESTEN. Ist deins dabei?",
+  "zitat": "*Jungfrau.* Lügt nur mit Quellenangabe.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "*Krebs.* Sagt: Es ist nichts. Es ist alles.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "*Waage.* Sagt seit elf Jahren: Schmeckt super.",
+  "urteil": "teilweise",
+  "tipp": "Sagt seit elf Jahren: Schmeckt super.",
+  "ende": "Schick das dem, der nie lügt. Angeblich.",
+  "etiketten": [
+   "Platz 3",
+   "Platz 2",
+   "Platz 1",
+   "Merke"
+  ],
+  "karte": {
+   "art": "drei",
+   "titel": "Erwischt?",
+   "zeilen": [
+    "Widder",
+    "Stier",
+    "Jungfrau",
+    "Krebs",
+    "Waage"
+   ]
+  },
+  "sprechtext": [
+   "Diese Sternzeichen lügen am BESTEN. Ist deins dabei?",
+   "Widder. Lügt. Wird rot. Gibt auf.",
+   "Stier. Sagt: Bin gleich da. Liegt noch im Bett.",
+   "Jungfrau. Lügt nur mit Quellenangabe.",
+   "Krebs. Sagt: Es ist nichts. Es ist alles.",
+   "Und Platz eins? Sagt seit elf Jahren: Schmeckt super. Die Waage.",
+   "Schick das dem, der nie lügt. Angeblich."
+  ],
+  "caption": "Welche Sternzeichen am besten lügen können. Sternzeichen-Ranking.\n\n5. Widder\n4. Stier\n3. Jungfrau\n2. Krebs\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der nie lügt. Angeblich.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.",
+  "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "themenfeld": "Ranking",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-27",
+  "notiz": "Thema und Ablauf nach Deniz’ zweitem TikTok-Vorbild (27.12.), Zeichen und Texte eigen. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf mit Namensliste, Platz 1 geheim.",
+  "format": "szenen",
+  "satz": "Diese Sternzeichen lügen am *BESTEN.* Ist deins dabei?",
+  "variante": "serie_luegen",
+  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen können am besten lügen?\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der nie lügt. Angeblich.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "bildteile": [
+   "Diese Sternzeichen lügen am BESTEN. Ist deins dabei?",
+   "Widder. Lügt. Wird rot. Gibt auf.",
+   "Stier. Sagt: Bin gleich da. Liegt noch im Bett.",
+   "Jungfrau. Lügt nur mit Quellenangabe.",
+   "Krebs. Sagt: Es ist nichts. Es ist alles.",
+   "Und Platz eins? Sagt seit elf Jahren: Schmeckt super.",
+   "Die Waage.",
+   "Schick das dem, der nie lügt. Angeblich."
+  ],
+  "rangliste": {
+   "pegel": "Lügen-Talent",
+   "werte": [
+    22,
+    44,
+    63,
+    81,
+    96
+   ],
+   "titel": "Wer lügt am *BESTEN?*",
+   "hook": [
+    "lying-face",
+    "zipper-mouth-face"
+   ],
+   "motive": [
+    [
+     "tomato"
+    ],
+    [
+     "bed"
+    ],
+    [
+     "clipboard"
+    ],
+    [
+     "thought-balloon"
+    ],
+    [
+     "pot-of-food"
+    ]
    ]
   }
  },
  {
-  "id": "2027-01-02-kontakt",
+  "id": "2027-01-03-kontakt",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Kontaktabbruch? Dieses Sternzeichen hält *KEINE* zwei Minuten durch.",
@@ -3460,11 +3567,12 @@
    "hook": [
     "mobile-phone",
     "fire"
-   ]
+   ],
+   "titel": "Wer hält *NICHT* durch?"
   }
  },
  {
-  "id": "2027-01-03-zurueck",
+  "id": "2027-01-04-zurueck",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Weg ist weg. Diese Sternzeichen kommen *NIE* zurück. Außer Platz eins.",
@@ -3563,11 +3671,12 @@
    "hook": [
     "door",
     "luggage"
-   ]
+   ],
+   "titel": "Wer kommt *NIE* zurück?"
   }
  },
  {
-  "id": "2027-01-04-lieben",
+  "id": "2027-01-05-lieben",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen lieben sich *WIRKLICH.* Nur nie sehr lange.",
@@ -3659,11 +3768,12 @@
    "hook": [
     "door",
     "red-heart"
-   ]
+   ],
+   "titel": "Große Liebe. Nie *LANGE.*"
   }
  },
  {
-  "id": "2027-01-05-dating",
+  "id": "2027-01-06-dating",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Erstes Date, *HÖCHSTE* Gefahr. Diese Sternzeichen sollten es lassen.",
@@ -3755,11 +3865,12 @@
    "hook": [
     "hot-beverage",
     "bomb"
-   ]
+   ],
+   "titel": "Erstes Date, *HÖCHSTE* Gefahr"
   }
  },
  {
-  "id": "2027-01-06-zerstoeren",
+  "id": "2027-01-07-zerstoeren",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen machen sich *FERTIG.* Und nennen es Liebe.",
@@ -3851,7 +3962,8 @@
    "hook": [
     "red-heart",
     "fire"
-   ]
+   ],
+   "titel": "Machen sich *FERTIG*"
   }
  },
  {
@@ -4605,7 +4717,7 @@
   "caption_tiktok": "Wassermann Sternzeichen: Du streitest mit deinem Wassermann. Er findet das SPANNEND.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Wassermann.\n#sternzeichen #wassermann #astrologie #horoskop"
  },
  {
-  "id": "2027-01-07-widder-kopfsatz-2",
+  "id": "2027-01-08-widder-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Widder sind die *Ungeduldigsten* von allen. Zwei Minuten Warten sind Folter.",
@@ -4660,7 +4772,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-08-loewe-kopfsatz-2",
+  "id": "2027-01-09-loewe-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Löwen sind die größten *Selbstdarsteller*. Von allen.",
@@ -4715,7 +4827,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-09-fische-kopfsatz-2",
+  "id": "2027-01-10-fische-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Fische verlieben sich in *jeden*, der nett zu ihnen ist.",
@@ -4770,7 +4882,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-10-stier-kopfsatz-2",
+  "id": "2027-01-11-stier-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Stiere teilen *ALLES*. Außer ihr Essen.",
@@ -4825,7 +4937,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-11-drei-drama",
+  "id": "2027-01-12-drei-drama",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese 3 Sternzeichen machen aus *ALLEM* ein Drama.",
@@ -4884,7 +4996,7 @@
   "eingeplant_am": "2026-12-16"
  },
  {
-  "id": "2027-01-12-wassermann-kopfsatz-2",
+  "id": "2027-01-13-wassermann-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Wassermänner verschwinden. Und melden sich nach drei Wochen mit einem *Meme*.",
@@ -4939,7 +5051,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-13-waage-kopfsatz-2",
+  "id": "2027-01-14-waage-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Waagen sagen IMMER, es ist egal. Es ist *NIE* egal.",
@@ -4994,7 +5106,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-14-zwillinge-kopfsatz-3",
+  "id": "2027-01-15-zwillinge-kopfsatz-3",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",

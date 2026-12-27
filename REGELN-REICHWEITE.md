@@ -46,11 +46,12 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 | Serie | Runde 1 | Runde 2 |
 |---|---|---|
 | Die 6 faulsten Sternzeichen (einzeln) | So 27.12. | |
-| Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 28.12. | Sa 02.01. |
-| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | So 03.01. |
-| Sternzeichen, die sich lieben, aber nicht miteinander können | Mi 30.12. | Mo 04.01. |
-| Die gefährlichsten Kombinationen beim Dating | Do 31.12. | Di 05.01. |
-| Sternzeichen, die sich gegenseitig emotional zerstören | Fr 01.01. | Mi 06.01. |
+| Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 28.12. | So 03.01. |
+| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | Mo 04.01. |
+| Sternzeichen, die sich lieben, aber nicht miteinander können | Mi 30.12. | Di 05.01. |
+| Die gefährlichsten Kombinationen beim Dating | Do 31.12. | Mi 06.01. |
+| Sternzeichen, die sich gegenseitig emotional zerstören | Fr 01.01. | Do 07.01. |
+| Wer lügt am besten? (einzeln, zweites Vorbild) | Sa 02.01. | |
 
 - **Aufbau:** Hook, dann 5 Zeichen oder 4 Paare von unten nach oben, Platz 1 als große dunkle Pointe, Schluss „Schick das dem, …“.
   Kein „So klappt's“, keine Frage im Video. Look, Szenen und Stimme bleiben wie in der Referenz-Basis.
@@ -59,7 +60,7 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 - **Paare:** Sprechteil „Name und Name. Text“ (ohne „Und“ davor), Text danach höchstens zwei kurze Sätze.
 - **Sechs Plätze:** `sprechtext` bleibt bei 7 Teilen, `bildteile` schneidet denselben Text feiner.
 - **Auswertung** nach Runde 1: zuerst Shares, dann Saves, dann Wiedergabezeit, je Serie. Die stärksten Serien laufen weiter, die schwächsten fallen weg.
-- Die älteren Folgen laufen ab 07.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
+- Die älteren Folgen laufen ab 08.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
 
 ### Ranglisten-Ablauf seit 27.12.2026 (Deniz, 27.12.: „Es muss ungefähr so ablaufen“, mit TikTok-Vorbild)
 
@@ -70,6 +71,9 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 - **Sprechteile Platz 1:** „Und Platz eins? <Text>“, danach als eigener Teil in `bildteile` „Der Stier.“ bzw. „Krebs und Skorpion.“.
 - **Schrift steht still** (Deniz, 27.12.: „Die Schrift zittert zu sehr“): kein Schweben, Zoomen oder Kippen von Text, auch nicht im Hook.
   Bewegung nur bei Motiven, Farbe und beim kurzen Einblenden.
+- **Namensliste seit 28.12.** (Deniz, 27.12., zweites TikTok-Vorbild: „das in die zukünftigen Folgen rein“): Nach dem Hook steht oben fest
+  das Thema (`rangliste.titel`, höchstens 24 Zeichen, ein Wort in *Sternchen*) und darunter die Liste mit Namen. Sie füllt sich von unten nach
+  oben, Platz 1 bleibt „???“ und die volle Liste bleibt bis zum Schluss stehen. Jede neue Ranglisten-Folge braucht `titel`.
 - **Caption:** Platz 1 nicht verraten („1. siehst du im Video“).
 - **Nichts übernehmen:** Texte, Bilder, Ton und Reihenfolge fremder Videos sind tabu, nur der Ablauf ist Vorbild.
 

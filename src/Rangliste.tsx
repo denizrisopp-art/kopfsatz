@@ -29,6 +29,7 @@ export interface PlatzDaten {
   geheim?: boolean; // Name noch verdeckt
   motiv?: string[]; // Dateinamen aus public/motive ohne .svg
   pegel?: { name: string; von: number; bis: number };
+  tafel?: number; // Unterkante der Namensliste (nur mit Überschrift), Bild und Text rücken darunter
   vorlauf?: number; // Anteil der Szene, bis der Text gesprochen wird (davor kommt der Name)
 }
 
@@ -58,6 +59,46 @@ export const Leiste: React.FC<{ felder: { nr: number; namen: string[]; an: numbe
             ) : (
               <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 42, width: 40, textAlign: 'center', color: 'rgba(245,241,234,0.45)' }}>?</span>
             )}
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+// Tafel (seit 28.12.2026, zweites TikTok-Vorbild von Deniz): Thema als feste Überschrift, darunter die Liste mit Namen.
+// Sie steht von Platz 5 bis zum Schluss an derselben Stelle und füllt sich von unten nach oben.
+const ZEILE = 82;
+const ABSTAND = 12;
+const TAFEL_AB = 346;
+export const tafelEnde = (n: number) => TAFEL_AB + n * (ZEILE + ABSTAND);
+export const Tafel: React.FC<{ thema: string; felder: { nr: number; namen: string[]; an: number; ab: number }[]; ab: number }> = ({ thema, felder, ab }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < ab) return null;
+  const aktiv = felder.filter((x) => f >= x.an).pop();
+  const laenge = thema.replace(/\*/g, '').length;
+  return (
+    <div style={{ position: 'absolute', left: LINKS, top: 250, width: BREITE }}>
+      <div style={{ height: TAFEL_AB - 250, fontFamily: SANS, fontWeight: 800, fontSize: laenge > 21 ? 60 : 68, lineHeight: 1.1, letterSpacing: '-0.035em', color: TEXT, whiteSpace: 'nowrap' }}>
+        {thema.split('*').map((t, i) => <span key={i} style={i % 2 ? { color: '#FF7A5C' } : undefined}>{t}</span>)}
+      </div>
+      {[...felder].sort((a, b) => a.nr - b.nr).map((x) => {
+        const offen = f >= x.ab;
+        const jetzt = aktiv?.nr === x.nr;
+        const farbe = platzFarbe(x.nr);
+        const s = spring({ frame: f - x.ab, fps, config: { damping: 14, stiffness: 180 } });
+        return (
+          <div key={x.nr} style={{ height: ZEILE, marginBottom: ABSTAND, display: 'flex', alignItems: 'center', gap: 14 }}>
+            <span style={{ width: ZEILE, height: ZEILE, flexShrink: 0, borderRadius: 20, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 50, background: jetzt || offen ? farbe : 'rgba(255,255,255,0.14)', color: jetzt || offen ? '#09090D' : 'rgba(245,241,234,0.7)' }}>{x.nr}</span>
+            {offen ? (
+              <span style={{ height: ZEILE, boxSizing: 'border-box', borderRadius: 20, padding: '0 26px 0 24px', display: 'flex', alignItems: 'center', gap: 16, fontFamily: SANS, fontWeight: 800, fontSize: x.namen.length > 1 ? 46 : 54, letterSpacing: '-0.03em', whiteSpace: 'nowrap', color: jetzt ? farbe : TEXT, background: jetzt ? `${farbe}30` : 'rgba(255,255,255,0.08)', opacity: Math.min(1, s * 1.6) }}>
+                {x.namen.join(' & ')}
+                {x.namen.map((n) => <Motiv key={n} name={FIGUR[n]} groesse={54} style={{ transform: `scale(${s})`, filter: undefined }} />)}
+              </span>
+            ) : jetzt || x.nr === 1 ? (
+              <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 54, color: jetzt ? farbe : 'rgba(245,241,234,0.4)' }}>???</span>
+            ) : null}
           </div>
         );
       })}
@@ -130,41 +171,42 @@ export const PlatzSzene: React.FC<{ b: PlatzDaten; dauer: number; aufloesung?: b
   const zahl = interpolate(f, [0, 8], [2.1, 1], { ...clamp, easing: ease });
   const zahlWeg = interpolate(f, [8, 14], [1, 0], clamp);
   const motive = b.motiv ?? [];
+  const t = b.tafel; // gesetzt = Namensliste steht oben, darunter bleibt Platz bis zur Anzeige bei 1396
   const figur = (n: string, g: number) => <Motiv key={n} name={FIGUR[n]} groesse={g} style={{ transform: `scale(${s}) translateY(${wippen}px) rotate(${schwung}deg)` }} />;
   return (
     <>
       <AbsoluteFill style={{ inset: -80, width: 'auto', height: 'auto', background: `radial-gradient(ellipse 90% 60% at 50% 44%, ${farbe}${b.nr === 1 ? '30' : '52'} 0%, ${farbe}12 60%, transparent 100%)` }} />
       {aufloesung ? (
         <>
-          <div style={{ position: 'absolute', left: LINKS, top: 480, width: BREITE, height: 500, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10 }}>
-            {namen.map((n) => figur(n, namen.length > 1 ? 390 : 480))}
+          <div style={{ position: 'absolute', left: LINKS, top: t ? t + 10 : 480, width: BREITE, height: t ? 300 : 500, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10 }}>
+            {namen.map((n) => figur(n, t ? 290 : namen.length > 1 ? 390 : 480))}
           </div>
-          <div style={{ position: 'absolute', left: LINKS, top: 1030, width: BREITE, textAlign: 'center', fontFamily: SERIF, fontStyle: 'italic', fontSize: namen.length > 1 ? 136 : 200, lineHeight: 1.02, color: farbe, textShadow: `0 0 60px ${farbe}66`, transform: `scale(${1.25 - 0.25 * s})` }}>
+          <div style={{ position: 'absolute', left: LINKS, top: t ? t + 325 : 1030, width: BREITE, textAlign: 'center', fontFamily: SERIF, fontStyle: 'italic', fontSize: namen.length > 1 ? (t ? 110 : 136) : t ? 170 : 200, lineHeight: 1.02, color: farbe, textShadow: `0 0 60px ${farbe}66`, transform: `scale(${1.25 - 0.25 * s})` }}>
             {namen.length > 1 ? <>{namen[0]}<br />&amp; {namen[1]}</> : namen[0]}
           </div>
         </>
       ) : (
         <>
-          <div style={{ position: 'absolute', left: LINKS, top: 400, width: BREITE, display: 'flex', alignItems: 'center', gap: 30, opacity: Math.min(1, s * 1.4), transform: `translateX(${(1 - s) * -60}px)` }}>
+          {t ? null : <div style={{ position: 'absolute', left: LINKS, top: 400, width: BREITE, display: 'flex', alignItems: 'center', gap: 30, opacity: Math.min(1, s * 1.4), transform: `translateX(${(1 - s) * -60}px)` }}>
             <span style={{ width: 132, height: 132, borderRadius: '50%', background: farbe, color: '#09090D', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 92, flexShrink: 0 }}>{b.nr}</span>
             <span style={{ fontFamily: SERIF, fontStyle: 'italic', color: TEXT, lineHeight: 1, fontSize: b.geheim ? 150 : namen.length > 1 ? 96 : 140 }}>
               {b.geheim ? '???' : namen.length > 1 ? <>{namen[0]}<br /><span style={{ color: farbe }}>&amp;</span> {namen[1]}</> : namen[0]}
             </span>
-          </div>
-          <div style={{ position: 'absolute', left: LINKS, top: 620, width: BREITE, height: 400, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 26 }}>
+          </div>}
+          <div style={{ position: 'absolute', left: LINKS, top: t ? t + 14 : 620, width: BREITE, height: t ? 1066 - t : 400, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 26 }}>
             {b.geheim ? (
-              <div style={{ width: 330, height: 330, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SANS, fontWeight: 800, fontSize: 330, lineHeight: 1, color: farbe, transform: `scale(${s}) rotate(${schwung * 1.5}deg)`, textShadow: `0 0 70px ${farbe}88` }}>?</div>
+              <div style={{ width: t ? 230 : 330, height: t ? 230 : 330, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SANS, fontWeight: 800, fontSize: t ? 230 : 330, lineHeight: 1, color: farbe, transform: `scale(${s}) rotate(${schwung * 1.5}deg)`, textShadow: `0 0 70px ${farbe}88` }}>?</div>
             ) : (
-              namen.map((n) => figur(n, namen.length > 1 ? (motive.length ? 270 : 370) : 370))
+              namen.map((n) => figur(n, namen.length > 1 ? (motive.length ? (t ? 215 : 270) : 370) : t ? 235 : 370))
             )}
             {motive.map((m, i) => (
-              <Motiv key={m} name={m} groesse={(namen.length > 1 ? 210 : motive.length > 1 ? 210 : 290)} style={{ transform: `scale(${requisit}) translateY(${-wippen * (i ? 0.6 : 1)}px) rotate(${-schwung * 1.4}deg)` }} />
+              <Motiv key={m} name={m} groesse={t ? 175 : namen.length > 1 || motive.length > 1 ? 210 : 290} style={{ transform: `scale(${requisit}) translateY(${-wippen * (i ? 0.6 : 1)}px) rotate(${-schwung * 1.4}deg)` }} />
             ))}
           </div>
           <div style={{ position: 'absolute', left: LINKS, top: 1080, width: BREITE }}>
-            <TaktText text={b.text} ab={textAb} bis={dauer - 5} farbe={farbe} groesse={b.text.length > 48 ? 78 : 88} />
+            <TaktText text={b.text} ab={textAb} bis={dauer - 5} farbe={farbe} groesse={b.text.length > 48 ? 78 : t ? 84 : 88} />
           </div>
-          <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', opacity: zahlWeg }}>
+          <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', opacity: t ? 0 : zahlWeg }}>
             <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 900, lineHeight: 1, letterSpacing: '-0.06em', color: farbe, transform: `translateY(-80px) scale(${zahl})` }}>{b.nr}</span>
           </AbsoluteFill>
         </>

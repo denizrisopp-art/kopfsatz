@@ -1,7 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Easing, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { SANS, SERIF } from './fonts';
-import { HookMotiv, Leiste, PlatzSzene } from './Rangliste';
+import { HookMotiv, Leiste, PlatzSzene, Tafel, tafelEnde } from './Rangliste';
 
 // ---------- Design-Token „Kopfsatz“ ----------
 export const C = {
@@ -705,7 +705,7 @@ const ChatKarte: React.FC<{ chat: ChatDaten; dauer: number; still?: boolean }> =
 };
 
 export type SzenenArt = 'hook' | 'typisch' | 'aber' | 'karte' | 'platz' | 'aufloesung' | 'tipp' | 'frage' | 'ende';
-export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; partner?: string; dunkel?: boolean; rang?: boolean; geheim?: boolean; motiv?: string[]; pegel?: { name: string; von: number; bis: number }; vorlauf?: number; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string; chat?: ChatDaten }
+export interface SzenenBild { art: SzenenArt; teile: number; text: string; etikett?: string; titel?: string; unter?: string; nr?: number; partner?: string; dunkel?: boolean; rang?: boolean; thema?: string; tafel?: number; geheim?: boolean; motiv?: string[]; pegel?: { name: string; von: number; bis: number }; vorlauf?: number; textAb?: number; antworten?: string[]; rest?: string; kommentar?: boolean; aufruf?: string; chat?: ChatDaten }
 
 const SchnellSzene: React.FC<{ dauer: number; sofort?: boolean; children: React.ReactNode }> = ({ dauer, sofort, children }) => {
   const f = useCurrentFrame();
@@ -952,8 +952,8 @@ const BildSzene: React.FC<{ b: SzenenBild; dauer: number; zeichen: string }> = (
   const logo = interpolate(f, [8, 20], [0, 1], { ...clamp, easing: ease });
   return (
     <>
-      <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: 0, bottom: 260, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 70 }}>
-        <GrossText text={b.text} start={0} serif mitte groesse={100} />
+      <div style={{ position: 'absolute', left: LINKS, width: BREITE, top: b.tafel ? b.tafel + 60 : 0, bottom: b.tafel ? undefined : 260, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: b.tafel ? 40 : 70 }}>
+        <GrossText text={b.text} start={0} serif mitte groesse={b.tafel ? 92 : 100} />
         <div style={{ opacity: logo, transform: `translateY(${(1 - logo) * 16}px)`, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
           {b.etikett ? <Etikett text={b.etikett} farbe={C.akzent} statisch /> : null}
           <Marke />
@@ -983,6 +983,10 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
       const auf = g.b.geheim ? gruppen.find((x) => x.b.art === 'aufloesung') ?? g : g;
       return { nr: g.b.nr ?? 1, namen: [auf.b.titel, auf.b.partner].filter(Boolean) as string[], an: g.from, ab: auf.from };
     });
+  // Seit 28.12.: mit Überschrift (`rangliste.titel`) steht nach dem Hook statt der Leiste die Liste mit Namen, bis zum Schluss
+  const thema = hook?.b.thema;
+  const tafel = thema && felder.length ? tafelEnde(felder.length) : undefined;
+  const tafelAb = gruppen[1]?.from ?? 0;
   const LOOP = 6; // letzte Bilder: zurück auf den Hook (nahtloser Neustart)
   const loop = interpolate(useCurrentFrame(), [gesamt - LOOP, gesamt - 2], [0, 1], clamp);
   return (
@@ -998,12 +1002,17 @@ const SzenenFolge: React.FC<{ p: KopfsatzProps; starts: number[]; d: number[]; g
         ) : (
           <Sequence key={i} from={g.from} durationInFrames={g.dauer}>
             <SchnellSzene dauer={i === gruppen.length - 1 ? g.dauer - LOOP : g.dauer}>
-              <BildSzene b={g.b.art === 'platz' && g.b.teile > 1 ? { ...g.b, textAb: (starts[g.von + 1] ?? g.from) - g.from + 2 } : g.b} dauer={g.dauer} zeichen={zeichen} />
+              <BildSzene b={g.b.art === 'platz' && g.b.teile > 1 ? { ...g.b, textAb: (starts[g.von + 1] ?? g.from) - g.from + 2 } : { ...g.b, tafel }} dauer={g.dauer} zeichen={zeichen} />
             </SchnellSzene>
           </Sequence>
         )
       )}
-      {felder.length ? <Leiste felder={felder} /> : null}
+      {thema && tafel ? (
+        <>
+          <Sequence durationInFrames={tafelAb}><Leiste felder={felder} /></Sequence>
+          <Sequence durationInFrames={gesamt - LOOP}><Tafel thema={thema} felder={felder} ab={tafelAb} /></Sequence>
+        </>
+      ) : felder.length ? <Leiste felder={felder} /> : null}
       {hook && hook.b.art === 'hook' && loop > 0 ? (
         <AbsoluteFill style={{ opacity: loop }}>
           <SatzStandbild satz={hook.b.text} chat={hook.b.chat} />

@@ -194,7 +194,8 @@ function szenenPlan(e, teile) {
   }
   // Seit 27.12.: Bank-Feld `rangliste` { pegel, werte, motive } schaltet den Ranglisten-Ablauf ein (src/Rangliste.tsx)
   if (e.rangliste) {
-    const { pegel, werte, motive = [], hook } = e.rangliste;
+    const { pegel, werte, motive = [], hook, titel } = e.rangliste;
+    if (titel) plan[0].thema = titel; // Überschrift über der Namensliste (seit 28.12.)
     // Fehlt eine Motiv-Datei, läuft das Reel ohne dieses Motiv weiter
     const da = (l) => (l || []).filter((m) => fs.existsSync(`public/motive/${m}.svg`) || console.log('Hinweis: Motiv fehlt:', m));
     if (hook) plan[0].motiv = da(hook);
