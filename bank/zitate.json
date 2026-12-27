@@ -2871,7 +2871,7 @@
   "serie": "Sterne-Ranking",
   "hook": "Kontaktabbruch! Welches Sternzeichen schreibt *ZUERST?*",
   "hook_alt": "Kontaktabbruch! Welches Sternzeichen schreibt ZUERST?",
-  "zitat": "*Waage.* Likt aus Versehen ein Bild. Von 2022.",
+  "zitat": "*Waage.* Likt aus Versehen ein uraltes Bild.",
   "autor": "",
   "jahr": "",
   "werk": "",
@@ -2907,23 +2907,67 @@
   },
   "sprechtext": [
    "Kontaktabbruch! Welches Sternzeichen schreibt ZUERST?",
-   "Steinbock. Wartet. Auf eine schriftliche Entschuldigung.",
+   "Steinbock. Wartet. Auf eine Entschuldigung.",
    "Löwe. Postet lieber eine Story. Nur für dich.",
-   "Waage. Likt aus Versehen ein Bild. Von 2022.",
+   "Waage. Likt aus Versehen ein uraltes Bild.",
    "Fische. Fragt nach dem Pulli. Es geht nicht um den Pulli.",
-   "Und Zwillinge. Schreibt: Falscher Chat. War er nicht.",
+   "Und Platz eins? Schreibt: Falscher Chat. War er nicht. Die Zwillinge.",
    "Schick das dem, der gerade nicht schreibt."
   ],
-  "caption": "Wer schreibt nach dem Kontaktabbruch zuerst? Sternzeichen-Ranking.\n\n5. Steinbock\n4. Löwe\n3. Waage\n2. Fische\n1. Zwillinge\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der gerade nicht schreibt.\n\nMorgen: Welche Sternzeichen nach einer Trennung zurückkommen.",
+  "caption": "Wer schreibt nach dem Kontaktabbruch zuerst? Sternzeichen-Ranking.\n\n5. Steinbock\n4. Löwe\n3. Waage\n2. Fische\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der gerade nicht schreibt.\n\nMorgen: Welche Sternzeichen nach einer Trennung zurückkommen.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
   "satz": "Kontaktabbruch! Welches Sternzeichen schreibt *ZUERST?*",
   "variante": "serie_kontakt",
-  "caption_tiktok": "Sternzeichen Ranking: Wer schreibt nach dem Kontaktabbruch zuerst?\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der gerade nicht schreibt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking"
+  "caption_tiktok": "Sternzeichen Ranking: Wer schreibt nach dem Kontaktabbruch zuerst?\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der gerade nicht schreibt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "bildteile": [
+   "Kontaktabbruch! Welches Sternzeichen schreibt ZUERST?",
+   "Steinbock. Wartet. Auf eine Entschuldigung.",
+   "Löwe. Postet lieber eine Story. Nur für dich.",
+   "Waage. Likt aus Versehen ein uraltes Bild.",
+   "Fische. Fragt nach dem Pulli. Es geht nicht um den Pulli.",
+   "Und Platz eins? Schreibt: Falscher Chat. War er nicht.",
+   "Die Zwillinge.",
+   "Schick das dem, der gerade nicht schreibt."
+  ],
+  "rangliste": {
+   "pegel": "Rückfall-Risiko",
+   "werte": [
+    52,
+    64,
+    76,
+    86,
+    96
+   ],
+   "motive": [
+    [
+     "envelope",
+     "hourglass-done"
+    ],
+    [
+     "selfie"
+    ],
+    [
+     "framed-picture",
+     "red-heart"
+    ],
+    [
+     "t-shirt"
+    ],
+    [
+     "speech-balloon",
+     "see-no-evil-monkey"
+    ]
+   ],
+   "hook": [
+    "mobile-phone",
+    "broken-heart"
+   ]
+  }
  },
  {
   "id": "2026-12-29-zurueck",
@@ -2938,7 +2982,7 @@
   "fundstelle_link": "",
   "rechtschreibung_modernisiert": "nein",
   "uebersetzung": "original",
-  "gemeint": "*Skorpion.* War nie weg. Du hast es nur nicht gemerkt.",
+  "gemeint": "*Skorpion.* War nie weg. Nur leise.",
   "fakt_zahl": 0,
   "fakt_einheit": "",
   "fakt_text": "",
@@ -2970,20 +3014,63 @@
    "Wassermann. Kommt zurück. Hat die Trennung vergessen.",
    "Widder. Macht Schluss. Steht abends vor der Tür.",
    "Schütze. Kommt zurück. Und ist wieder weg.",
-   "Skorpion. War nie weg. Du hast es nur nicht gemerkt.",
-   "Und Krebs. Hat noch deinen Schlüssel. Und schon gekocht.",
+   "Skorpion. War nie weg. Nur leise.",
+   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht. Der Krebs.",
    "Schick das dem, der immer wiederkommt."
   ],
-  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Sternzeichen-Ranking.\n\n5. Wassermann\n4. Widder\n3. Schütze\n2. Skorpion\n1. Krebs\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der immer wiederkommt.\n\nMorgen: Sternzeichen, die sich lieben, aber nicht miteinander können.",
+  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Sternzeichen-Ranking.\n\n5. Wassermann\n4. Widder\n3. Schütze\n2. Skorpion\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der immer wiederkommt.\n\nMorgen: Sternzeichen, die sich lieben, aber nicht miteinander können.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
   "satz": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
   "variante": "serie_zurueck",
-  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der immer wiederkommt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking"
+  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der immer wiederkommt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "bildteile": [
+   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
+   "Wassermann. Kommt zurück. Hat die Trennung vergessen.",
+   "Widder. Macht Schluss. Steht abends vor der Tür.",
+   "Schütze. Kommt zurück. Und ist wieder weg.",
+   "Skorpion. War nie weg. Nur leise.",
+   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht.",
+   "Der Krebs.",
+   "Schick das dem, der immer wiederkommt."
+  ],
+  "rangliste": {
+   "pegel": "Comeback-Quote",
+   "werte": [
+    52,
+    64,
+    76,
+    86,
+    96
+   ],
+   "motive": [
+    [
+     "exclamation-question-mark"
+    ],
+    [
+     "door"
+    ],
+    [
+     "backpack",
+     "repeat-button"
+    ],
+    [
+     "eyes"
+    ],
+    [
+     "key",
+     "pot-of-food"
+    ]
+   ],
+   "hook": [
+    "door",
+    "broken-heart"
+   ]
+  }
  },
  {
   "id": "2026-12-30-lieben",
@@ -3004,9 +3091,9 @@
   "fakt_text": "",
   "fakt_quelle": "",
   "fakt_link": "",
-  "aber": "*Skorpion und Wassermann.* Können nicht ohne einander. Und keine Stunde mit.",
+  "aber": "*Skorpion und Wassermann.* Können nicht ohne. Können nicht mit.",
   "urteil": "teilweise",
-  "tipp": "Können nicht ohne einander. Und keine Stunde mit.",
+  "tipp": "Können nicht ohne. Können nicht mit.",
   "ende": "Schick das dem, mit dem es nie klappt.",
   "etiketten": [
    "Platz 3",
@@ -3030,19 +3117,56 @@
    "Löwe und Stier. Beide haben recht. Seit Jahren.",
    "Zwillinge und Krebs. Einer macht Witze. Einer merkt sie sich.",
    "Waage und Steinbock. Einer will reden. Einer hat Dienstag Zeit.",
-   "Skorpion und Wassermann. Können nicht ohne einander. Und keine Stunde mit.",
+   "Und Platz eins? Können nicht ohne. Können nicht mit. Skorpion und Wassermann.",
    "Schick das dem, mit dem es nie klappt."
   ],
-  "caption": "Sternzeichen, die sich lieben, aber nicht miteinander können. Sternzeichen-Ranking.\n\n4. Löwe und Stier\n3. Zwillinge und Krebs\n2. Waage und Steinbock\n1. Skorpion und Wassermann\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, mit dem es nie klappt.\n\nMorgen: Die gefährlichsten Kombinationen beim Dating.",
+  "caption": "Sternzeichen, die sich lieben, aber nicht miteinander können. Sternzeichen-Ranking.\n\n4. Löwe und Stier\n3. Zwillinge und Krebs\n2. Waage und Steinbock\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, mit dem es nie klappt.\n\nMorgen: Die gefährlichsten Kombinationen beim Dating.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenpaare",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Sternzeichen, die sich lieben, aber nicht miteinander können“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Sternzeichen, die sich lieben, aber nicht miteinander können“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
   "satz": "Diese Sternzeichen lieben sich. Und schaffen es *NIE* miteinander.",
   "variante": "serie_lieben",
-  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich lieben, aber nicht miteinander können.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, mit dem es nie klappt.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare"
+  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich lieben, aber nicht miteinander können.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, mit dem es nie klappt.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare",
+  "bildteile": [
+   "Diese Sternzeichen lieben sich.",
+   "Und schaffen es NIE miteinander.",
+   "Löwe und Stier. Beide haben recht. Seit Jahren.",
+   "Zwillinge und Krebs. Einer macht Witze. Einer merkt sie sich.",
+   "Waage und Steinbock. Einer will reden. Einer hat Dienstag Zeit.",
+   "Und Platz eins? Können nicht ohne. Können nicht mit.",
+   "Skorpion und Wassermann.",
+   "Schick das dem, mit dem es nie klappt."
+  ],
+  "rangliste": {
+   "pegel": "Chaos",
+   "werte": [
+    58,
+    71,
+    84,
+    96
+   ],
+   "motive": [
+    [
+     "trophy"
+    ],
+    [
+     "face-with-tears-of-joy"
+    ],
+    [
+     "calendar"
+    ],
+    [
+     "magnet"
+    ]
+   ],
+   "hook": [
+    "red-heart",
+    "broken-heart"
+   ]
+  }
  },
  {
   "id": "2026-12-31-dating",
@@ -3089,26 +3213,63 @@
    "Widder und Löwe. Zwei Egos. Ein Tisch für zwei.",
    "Fische und Schütze. Einer plant Kinder. Einer plant Bali.",
    "Jungfrau und Wassermann. Einer hat eine Liste. Einer hat's vergessen.",
-   "Krebs und Skorpion. Nach drei Tagen zusammen. Nach vier verlobt.",
+   "Und Platz eins? Nach drei Tagen zusammen. Nach vier verlobt. Krebs und Skorpion.",
    "Schick das deinem Date für heute Nacht."
   ],
-  "caption": "Die gefährlichsten Kombinationen beim Dating. Sternzeichen-Ranking.\n\n4. Widder und Löwe\n3. Fische und Schütze\n2. Jungfrau und Wassermann\n1. Krebs und Skorpion\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das deinem Date für heute Nacht.\n\nMorgen: Sternzeichen, die sich gegenseitig emotional zerstören.",
+  "caption": "Die gefährlichsten Kombinationen beim Dating. Sternzeichen-Ranking.\n\n4. Widder und Löwe\n3. Fische und Schütze\n2. Jungfrau und Wassermann\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das deinem Date für heute Nacht.\n\nMorgen: Sternzeichen, die sich gegenseitig emotional zerstören.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenpaare",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Die gefährlichsten Kombinationen beim Dating“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Die gefährlichsten Kombinationen beim Dating“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
   "satz": "Sternzeichen beim Dating: die *GEFÄHRLICHSTEN* Kombinationen.",
   "variante": "serie_dating",
-  "caption_tiktok": "Sternzeichen Ranking: Die gefährlichsten Kombinationen beim Dating.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das deinem Date für heute Nacht.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare"
+  "caption_tiktok": "Sternzeichen Ranking: Die gefährlichsten Kombinationen beim Dating.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das deinem Date für heute Nacht.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare",
+  "bildteile": [
+   "Sternzeichen beim Dating:",
+   "die GEFÄHRLICHSTEN Kombinationen.",
+   "Widder und Löwe. Zwei Egos. Ein Tisch für zwei.",
+   "Fische und Schütze. Einer plant Kinder. Einer plant Bali.",
+   "Jungfrau und Wassermann. Einer hat eine Liste. Einer hat's vergessen.",
+   "Und Platz eins? Nach drei Tagen zusammen. Nach vier verlobt.",
+   "Krebs und Skorpion.",
+   "Schick das deinem Date für heute Nacht."
+  ],
+  "rangliste": {
+   "pegel": "Gefahr",
+   "werte": [
+    58,
+    71,
+    84,
+    96
+   ],
+   "motive": [
+    [
+     "crown"
+    ],
+    [
+     "palm-tree"
+    ],
+    [
+     "clipboard"
+    ],
+    [
+     "ring"
+    ]
+   ],
+   "hook": [
+    "wine-glass",
+    "fire"
+   ]
+  }
  },
  {
   "id": "2027-01-01-zerstoeren",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
-  "hook": "Diese Sternzeichen zerstören sich gegenseitig *EMOTIONAL.* Aus Liebe.",
-  "hook_alt": "Diese Sternzeichen zerstören sich gegenseitig EMOTIONAL. Aus Liebe.",
+  "hook": "Diese Sternzeichen zerstören sich *EMOTIONAL.* Aus Liebe.",
+  "hook_alt": "Diese Sternzeichen zerstören sich EMOTIONAL. Aus Liebe.",
   "zitat": "*Löwe und Jungfrau.* Einer will Applaus. Einer hat Notizen.",
   "autor": "",
   "jahr": "",
@@ -3143,24 +3304,61 @@
    ]
   },
   "sprechtext": [
-   "Diese Sternzeichen zerstören sich gegenseitig EMOTIONAL.",
+   "Diese Sternzeichen zerstören sich EMOTIONAL.",
    "Aus Liebe.",
    "Steinbock und Fische. Einer weint. Einer schaut auf die Uhr.",
    "Löwe und Jungfrau. Einer will Applaus. Einer hat Notizen.",
    "Waage und Skorpion. Einer sagt: Egal. Einer merkt sich das Datum.",
-   "Widder und Krebs. Einer sagt es direkt. Einer hört es jahrelang.",
+   "Und Platz eins? Einer sagt es direkt. Einer hört es jahrelang. Widder und Krebs.",
    "Schick das dem, der dich fertigmacht."
   ],
-  "caption": "Sternzeichen, die sich gegenseitig emotional zerstören. Sternzeichen-Ranking.\n\n4. Steinbock und Fische\n3. Löwe und Jungfrau\n2. Waage und Skorpion\n1. Widder und Krebs\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der dich fertigmacht.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.",
+  "caption": "Sternzeichen, die sich gegenseitig emotional zerstören. Sternzeichen-Ranking.\n\n4. Steinbock und Fische\n3. Löwe und Jungfrau\n2. Waage und Skorpion\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der dich fertigmacht.\n\nMorgen: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenpaare",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Sternzeichen, die sich gegenseitig emotional zerstören“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Sternzeichen, die sich gegenseitig emotional zerstören“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
-  "satz": "Diese Sternzeichen zerstören sich gegenseitig *EMOTIONAL.* Aus Liebe.",
+  "satz": "Diese Sternzeichen zerstören sich *EMOTIONAL.* Aus Liebe.",
   "variante": "serie_zerstoeren",
-  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich gegenseitig emotional zerstören.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, der dich fertigmacht.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare"
+  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich gegenseitig emotional zerstören.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, der dich fertigmacht.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare",
+  "bildteile": [
+   "Diese Sternzeichen zerstören sich EMOTIONAL.",
+   "Aus Liebe.",
+   "Steinbock und Fische. Einer weint. Einer schaut auf die Uhr.",
+   "Löwe und Jungfrau. Einer will Applaus. Einer hat Notizen.",
+   "Waage und Skorpion. Einer sagt: Egal. Einer merkt sich das Datum.",
+   "Und Platz eins? Einer sagt es direkt. Einer hört es jahrelang.",
+   "Widder und Krebs.",
+   "Schick das dem, der dich fertigmacht."
+  ],
+  "rangliste": {
+   "pegel": "Schaden",
+   "werte": [
+    58,
+    71,
+    84,
+    96
+   ],
+   "motive": [
+    [
+     "stopwatch"
+    ],
+    [
+     "clapping-hands"
+    ],
+    [
+     "spiral-calendar"
+    ],
+    [
+     "ear"
+    ]
+   ],
+   "hook": [
+    "red-heart",
+    "bomb"
+   ]
+  }
  },
  {
   "id": "2027-01-02-kontakt",
@@ -3168,7 +3366,7 @@
   "serie": "Sterne-Ranking",
   "hook": "Kontaktabbruch? Dieses Sternzeichen hält *KEINE* zwei Minuten durch.",
   "hook_alt": "Kontaktabbruch? Dieses Sternzeichen hält KEINE zwei Minuten durch.",
-  "zitat": "*Jungfrau.* Hat die Nachricht fertig. Seit neun Tagen.",
+  "zitat": "*Jungfrau.* Hat die Nachricht fertig. Seit Tagen.",
   "autor": "",
   "jahr": "",
   "werk": "",
@@ -3205,22 +3403,64 @@
   "sprechtext": [
    "Kontaktabbruch? Dieses Sternzeichen hält KEINE zwei Minuten durch.",
    "Stier. Wartet, bis du schreibst. Notfalls ewig.",
-   "Wassermann. Hat die Funkstille gar nicht bemerkt.",
-   "Jungfrau. Hat die Nachricht fertig. Seit neun Tagen.",
+   "Wassermann. Hat es nicht bemerkt.",
+   "Jungfrau. Hat die Nachricht fertig. Seit Tagen.",
    "Krebs. Schickt ein altes Foto. Ohne ein Wort.",
-   "Und Widder. Blockiert dich. Entblockt dich. Ruft an.",
+   "Und Platz eins? Blockiert dich. Entblockt dich. Ruft an. Der Widder.",
    "Schick das dem, der eh gleich schreibt."
   ],
-  "caption": "Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2. Sternzeichen-Ranking.\n\n5. Stier\n4. Wassermann\n3. Jungfrau\n2. Krebs\n1. Widder\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der eh gleich schreibt.\n\nMorgen: Welche Sternzeichen nach einer Trennung zurückkommen, Teil 2.",
+  "caption": "Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2. Sternzeichen-Ranking.\n\n5. Stier\n4. Wassermann\n3. Jungfrau\n2. Krebs\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der eh gleich schreibt.\n\nMorgen: Welche Sternzeichen nach einer Trennung zurückkommen, Teil 2.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
   "satz": "Kontaktabbruch? Dieses Sternzeichen hält *KEINE* zwei Minuten durch.",
   "variante": "serie_kontakt",
-  "caption_tiktok": "Sternzeichen Ranking: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der eh gleich schreibt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking"
+  "caption_tiktok": "Sternzeichen Ranking: Wer schreibt nach dem Kontaktabbruch zuerst? Teil 2.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der eh gleich schreibt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "bildteile": [
+   "Kontaktabbruch? Dieses Sternzeichen hält KEINE zwei Minuten durch.",
+   "Stier. Wartet, bis du schreibst. Notfalls ewig.",
+   "Wassermann. Hat es nicht bemerkt.",
+   "Jungfrau. Hat die Nachricht fertig. Seit Tagen.",
+   "Krebs. Schickt ein altes Foto. Ohne ein Wort.",
+   "Und Platz eins? Blockiert dich. Entblockt dich. Ruft an.",
+   "Der Widder.",
+   "Schick das dem, der eh gleich schreibt."
+  ],
+  "rangliste": {
+   "pegel": "Rückfall-Risiko",
+   "werte": [
+    52,
+    64,
+    76,
+    86,
+    96
+   ],
+   "motive": [
+    [
+     "couch-and-lamp"
+    ],
+    [
+     "ghost"
+    ],
+    [
+     "memo"
+    ],
+    [
+     "framed-picture"
+    ],
+    [
+     "prohibited",
+     "telephone-receiver"
+    ]
+   ],
+   "hook": [
+    "mobile-phone",
+    "fire"
+   ]
+  }
  },
  {
   "id": "2027-01-03-zurueck",
@@ -3264,31 +3504,74 @@
   },
   "sprechtext": [
    "Weg ist weg. Diese Sternzeichen kommen NIE zurück. Außer Platz eins.",
-   "Steinbock. Hat dich abgeheftet. Unter erledigt.",
+   "Steinbock. Hat dich abgeheftet.",
    "Jungfrau. Hat Gründe. Nummeriert.",
    "Löwe. Kommt nicht zurück. Du darfst ihn aber vermissen.",
    "Stier. Geht nur einmal. Und nimmt den Fernseher mit.",
-   "Und Zwillinge. Nie wieder. Bis Donnerstag.",
+   "Und Platz eins? Nie wieder. Bis Donnerstag. Die Zwillinge.",
    "Schick das dem, der nie wieder gesagt hat."
   ],
-  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Teil 2. Sternzeichen-Ranking.\n\n5. Steinbock\n4. Jungfrau\n3. Löwe\n2. Stier\n1. Zwillinge\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der nie wieder gesagt hat.\n\nMorgen: Sternzeichen, die sich lieben, aber nicht miteinander können, Teil 2.",
+  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Teil 2. Sternzeichen-Ranking.\n\n5. Steinbock\n4. Jungfrau\n3. Löwe\n2. Stier\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der nie wieder gesagt hat.\n\nMorgen: Sternzeichen, die sich lieben, aber nicht miteinander können, Teil 2.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
   "satz": "Weg ist weg. Diese Sternzeichen kommen *NIE* zurück. Außer Platz eins.",
   "variante": "serie_zurueck",
-  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen. Teil 2.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der nie wieder gesagt hat.\n#sternzeichen #astrologie #horoskop #sternzeichenranking"
+  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen. Teil 2.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der nie wieder gesagt hat.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "bildteile": [
+   "Weg ist weg. Diese Sternzeichen kommen NIE zurück. Außer Platz eins.",
+   "Steinbock. Hat dich abgeheftet.",
+   "Jungfrau. Hat Gründe. Nummeriert.",
+   "Löwe. Kommt nicht zurück. Du darfst ihn aber vermissen.",
+   "Stier. Geht nur einmal. Und nimmt den Fernseher mit.",
+   "Und Platz eins? Nie wieder. Bis Donnerstag.",
+   "Die Zwillinge.",
+   "Schick das dem, der nie wieder gesagt hat."
+  ],
+  "rangliste": {
+   "pegel": "Rückkehr-Chance",
+   "werte": [
+    2,
+    4,
+    7,
+    11,
+    99
+   ],
+   "motive": [
+    [
+     "file-folder"
+    ],
+    [
+     "clipboard"
+    ],
+    [
+     "mirror",
+     "crown"
+    ],
+    [
+     "television"
+    ],
+    [
+     "calendar",
+     "door"
+    ]
+   ],
+   "hook": [
+    "door",
+    "luggage"
+   ]
+  }
  },
  {
   "id": "2027-01-04-lieben",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
-  "hook": "Diese Sternzeichen lieben sich *WIRKLICH.* Zusammen wohnen? Niemals.",
-  "hook_alt": "Diese Sternzeichen lieben sich WIRKLICH. Zusammen wohnen? Niemals.",
-  "zitat": "*Waage und Krebs.* Keiner sagt, was los ist. Beide sind beleidigt.",
+  "hook": "Diese Sternzeichen lieben sich *WIRKLICH.* Nur nie sehr lange.",
+  "hook_alt": "Diese Sternzeichen lieben sich WIRKLICH. Nur nie sehr lange.",
+  "zitat": "*Waage und Krebs.* Keiner sagt was. Beide sind beleidigt.",
   "autor": "",
   "jahr": "",
   "werk": "",
@@ -3301,9 +3584,9 @@
   "fakt_text": "",
   "fakt_quelle": "",
   "fakt_link": "",
-  "aber": "*Widder und Skorpion.* Trennen sich montags. Vermissen sich dienstags.",
+  "aber": "*Widder und Skorpion.* Montags Schluss. Dienstags Sehnsucht.",
   "urteil": "teilweise",
-  "tipp": "Trennen sich montags. Vermissen sich dienstags.",
+  "tipp": "Montags Schluss. Dienstags Sehnsucht.",
   "ende": "Schick das dem, den du trotzdem liebst.",
   "etiketten": [
    "Platz 3",
@@ -3323,23 +3606,60 @@
   },
   "sprechtext": [
    "Diese Sternzeichen lieben sich WIRKLICH.",
-   "Zusammen wohnen? Niemals.",
+   "Nur nie sehr lange.",
    "Jungfrau und Schütze. Einer putzt. Einer packt.",
-   "Waage und Krebs. Keiner sagt, was los ist. Beide sind beleidigt.",
+   "Waage und Krebs. Keiner sagt was. Beide sind beleidigt.",
    "Zwillinge und Stier. Einer will raus. Einer trägt Jogginghose.",
-   "Widder und Skorpion. Trennen sich montags. Vermissen sich dienstags.",
+   "Und Platz eins? Montags Schluss. Dienstags Sehnsucht. Widder und Skorpion.",
    "Schick das dem, den du trotzdem liebst."
   ],
-  "caption": "Sternzeichen, die sich lieben, aber nicht miteinander können. Teil 2. Sternzeichen-Ranking.\n\n4. Jungfrau und Schütze\n3. Waage und Krebs\n2. Zwillinge und Stier\n1. Widder und Skorpion\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, den du trotzdem liebst.\n\nMorgen: Die gefährlichsten Kombinationen beim Dating, Teil 2.",
+  "caption": "Sternzeichen, die sich lieben, aber nicht miteinander können. Teil 2. Sternzeichen-Ranking.\n\n4. Jungfrau und Schütze\n3. Waage und Krebs\n2. Zwillinge und Stier\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, den du trotzdem liebst.\n\nMorgen: Die gefährlichsten Kombinationen beim Dating, Teil 2.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenpaare",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Sternzeichen, die sich lieben, aber nicht miteinander können“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Sternzeichen, die sich lieben, aber nicht miteinander können“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
-  "satz": "Diese Sternzeichen lieben sich *WIRKLICH.* Zusammen wohnen? Niemals.",
+  "satz": "Diese Sternzeichen lieben sich *WIRKLICH.* Nur nie sehr lange.",
   "variante": "serie_lieben",
-  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich lieben, aber nicht miteinander können. Teil 2.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, den du trotzdem liebst.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare"
+  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich lieben, aber nicht miteinander können. Teil 2.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, den du trotzdem liebst.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare",
+  "bildteile": [
+   "Diese Sternzeichen lieben sich WIRKLICH.",
+   "Nur nie sehr lange.",
+   "Jungfrau und Schütze. Einer putzt. Einer packt.",
+   "Waage und Krebs. Keiner sagt was. Beide sind beleidigt.",
+   "Zwillinge und Stier. Einer will raus. Einer trägt Jogginghose.",
+   "Und Platz eins? Montags Schluss. Dienstags Sehnsucht.",
+   "Widder und Skorpion.",
+   "Schick das dem, den du trotzdem liebst."
+  ],
+  "rangliste": {
+   "pegel": "Chaos",
+   "werte": [
+    58,
+    71,
+    84,
+    96
+   ],
+   "motive": [
+    [
+     "broom"
+    ],
+    [
+     "zipper-mouth-face"
+    ],
+    [
+     "jeans"
+    ],
+    [
+     "repeat-button"
+    ]
+   ],
+   "hook": [
+    "door",
+    "red-heart"
+   ]
+  }
  },
  {
   "id": "2027-01-05-dating",
@@ -3386,26 +3706,63 @@
    "Zwillinge und Löwe. Beide reden. Keiner fragt.",
    "Steinbock und Schütze. Einer kommt zu früh. Einer kommt morgen.",
    "Waage und Jungfrau. Eine Stunde Karte lesen. Dann nur Wasser.",
-   "Fische und Skorpion. Erst Kaffee. Dann gemeinsames Konto.",
+   "Und Platz eins? Erst Kaffee. Dann gemeinsames Konto. Fische und Skorpion.",
    "Schick das dem, der gerade wieder datet."
   ],
-  "caption": "Die gefährlichsten Kombinationen beim Dating. Teil 2. Sternzeichen-Ranking.\n\n4. Zwillinge und Löwe\n3. Steinbock und Schütze\n2. Waage und Jungfrau\n1. Fische und Skorpion\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der gerade wieder datet.\n\nMorgen: Sternzeichen, die sich gegenseitig emotional zerstören, Teil 2.",
+  "caption": "Die gefährlichsten Kombinationen beim Dating. Teil 2. Sternzeichen-Ranking.\n\n4. Zwillinge und Löwe\n3. Steinbock und Schütze\n2. Waage und Jungfrau\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der gerade wieder datet.\n\nMorgen: Sternzeichen, die sich gegenseitig emotional zerstören, Teil 2.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenpaare",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Die gefährlichsten Kombinationen beim Dating“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Die gefährlichsten Kombinationen beim Dating“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
   "satz": "Erstes Date, *HÖCHSTE* Gefahr. Diese Sternzeichen sollten es lassen.",
   "variante": "serie_dating",
-  "caption_tiktok": "Sternzeichen Ranking: Die gefährlichsten Kombinationen beim Dating. Teil 2.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, der gerade wieder datet.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare"
+  "caption_tiktok": "Sternzeichen Ranking: Die gefährlichsten Kombinationen beim Dating. Teil 2.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, der gerade wieder datet.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare",
+  "bildteile": [
+   "Erstes Date, HÖCHSTE Gefahr.",
+   "Diese Sternzeichen sollten es lassen.",
+   "Zwillinge und Löwe. Beide reden. Keiner fragt.",
+   "Steinbock und Schütze. Einer kommt zu früh. Einer kommt morgen.",
+   "Waage und Jungfrau. Eine Stunde Karte lesen. Dann nur Wasser.",
+   "Und Platz eins? Erst Kaffee. Dann gemeinsames Konto.",
+   "Fische und Skorpion.",
+   "Schick das dem, der gerade wieder datet."
+  ],
+  "rangliste": {
+   "pegel": "Gefahr",
+   "werte": [
+    58,
+    71,
+    84,
+    96
+   ],
+   "motive": [
+    [
+     "speech-balloon"
+    ],
+    [
+     "alarm-clock"
+    ],
+    [
+     "glass-of-milk"
+    ],
+    [
+     "credit-card"
+    ]
+   ],
+   "hook": [
+    "hot-beverage",
+    "bomb"
+   ]
+  }
  },
  {
   "id": "2027-01-06-zerstoeren",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
-  "hook": "Diese Sternzeichen machen sich gegenseitig *FERTIG.* Und nennen es Liebe.",
-  "hook_alt": "Diese Sternzeichen machen sich gegenseitig FERTIG. Und nennen es Liebe.",
+  "hook": "Diese Sternzeichen machen sich *FERTIG.* Und nennen es Liebe.",
+  "hook_alt": "Diese Sternzeichen machen sich FERTIG. Und nennen es Liebe.",
   "zitat": "*Wassermann und Krebs.* Einer braucht Luft. Einer braucht Antwort.",
   "autor": "",
   "jahr": "",
@@ -3440,24 +3797,61 @@
    ]
   },
   "sprechtext": [
-   "Diese Sternzeichen machen sich gegenseitig FERTIG.",
+   "Diese Sternzeichen machen sich FERTIG.",
    "Und nennen es Liebe.",
-   "Löwe und Fische. Einer vergisst den Jahrestag. Einer dichtet darüber.",
+   "Löwe und Fische. Einer vergisst den Jahrestag. Einer dichtet.",
    "Wassermann und Krebs. Einer braucht Luft. Einer braucht Antwort.",
    "Widder und Jungfrau. Einer schreit. Einer korrigiert.",
-   "Steinbock und Skorpion. Keiner sagt etwas. Seit Sonntag.",
+   "Und Platz eins? Keiner sagt etwas. Seit Sonntag. Steinbock und Skorpion.",
    "Schick das dem, der genau weiß, warum."
   ],
-  "caption": "Sternzeichen, die sich gegenseitig emotional zerstören. Teil 2. Sternzeichen-Ranking.\n\n4. Löwe und Fische\n3. Wassermann und Krebs\n2. Widder und Jungfrau\n1. Steinbock und Skorpion\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der genau weiß, warum.\n\nMorgen: Was der Widder denkt, aber nie sagt.",
+  "caption": "Sternzeichen, die sich gegenseitig emotional zerstören. Teil 2. Sternzeichen-Ranking.\n\n4. Löwe und Fische\n3. Wassermann und Krebs\n2. Widder und Jungfrau\n1. siehst du im Video\n\nWelche Kombination fehlt? Schreib sie in die Kommentare.\n\nSchick das dem, der genau weiß, warum.\n\nMorgen: Was der Widder denkt, aber nie sagt.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenpaare",
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Sternzeichen, die sich gegenseitig emotional zerstören“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Serie „Sternzeichen, die sich gegenseitig emotional zerstören“ (Deniz, 27.12.), Runde 2. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
   "format": "szenen",
-  "satz": "Diese Sternzeichen machen sich gegenseitig *FERTIG.* Und nennen es Liebe.",
+  "satz": "Diese Sternzeichen machen sich *FERTIG.* Und nennen es Liebe.",
   "variante": "serie_zerstoeren",
-  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich gegenseitig emotional zerstören. Teil 2.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, der genau weiß, warum.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare"
+  "caption_tiktok": "Sternzeichen Ranking: Sternzeichen, die sich gegenseitig emotional zerstören. Teil 2.\nWelche Kombination fehlt? Schreib sie in die Kommentare.\nSchick das dem, der genau weiß, warum.\n#sternzeichen #astrologie #horoskop #sternzeichenpaare",
+  "bildteile": [
+   "Diese Sternzeichen machen sich FERTIG.",
+   "Und nennen es Liebe.",
+   "Löwe und Fische. Einer vergisst den Jahrestag. Einer dichtet.",
+   "Wassermann und Krebs. Einer braucht Luft. Einer braucht Antwort.",
+   "Widder und Jungfrau. Einer schreit. Einer korrigiert.",
+   "Und Platz eins? Keiner sagt etwas. Seit Sonntag.",
+   "Steinbock und Skorpion.",
+   "Schick das dem, der genau weiß, warum."
+  ],
+  "rangliste": {
+   "pegel": "Schaden",
+   "werte": [
+    58,
+    71,
+    84,
+    96
+   ],
+   "motive": [
+    [
+     "scroll"
+    ],
+    [
+     "wind-face"
+    ],
+    [
+     "pencil"
+    ],
+    [
+     "zipper-mouth-face"
+    ]
+   ],
+   "hook": [
+    "red-heart",
+    "fire"
+   ]
+  }
  },
  {
   "id": "2026-12-27-waage-du-szene",
