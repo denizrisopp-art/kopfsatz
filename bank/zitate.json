@@ -2935,7 +2935,12 @@
   "satz": "So *eifersüchtig* sind diese Paare",
   "variante": "paare_kurz",
   "caption_tiktok": "Sternzeichen Paare: So eifersüchtig sind sie wirklich. Wer von euch zählt die Likes? 😂\n\nSchick das der Person, die nie eifersüchtig ist. Angeblich.\n\nEuer Paar fehlt? Schreib es drunter und folg uns.\n\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
-  "stimme_datei": "stimme/mark/2026-12-28-eifersucht-reel.mp3"
+  "stimme_datei": "stimme/mark/2026-12-28-eifersucht-reel.mp3",
+  "aktionen": [
+   "Stimmt das?",
+   "Kennst du so ein Paar?",
+   "Wer von euch war’s?"
+  ]
  },
  {
   "id": "2026-12-29-zurueck",
@@ -3039,7 +3044,8 @@
     "broken-heart"
    ],
    "titel": "Wer kommt *IMMER* zurück?"
-  }
+  },
+  "stimme_datei": "stimme/mark/2026-12-29-zurueck.mp3"
  },
  {
   "id": "2026-12-30-reden",
@@ -3093,7 +3099,13 @@
   "format": "paare",
   "satz": "Wenn diese Paare nicht mehr *reden*",
   "variante": "paare_kurz",
-  "caption_tiktok": "Wer hält es bei euch länger aus?\nSternzeichen Paare: Wenn diese Paare nicht mehr reden.\nSchick’s dem, der schweigt. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+  "caption_tiktok": "Wer hält es bei euch länger aus?\nSternzeichen Paare: Wenn diese Paare nicht mehr reden.\nSchick’s dem, der schweigt. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "aktionen": [
+   "Wer hält länger durch?",
+   "Kennt ihr das?",
+   "Wer schmollt lauter?"
+  ],
+  "stimme_datei": "stimme/mark/2026-12-30-reden.mp3"
  },
  {
   "id": "2026-12-31-silvester",
@@ -3147,7 +3159,13 @@
   "format": "paare",
   "satz": "Diese Paare heute an *Silvester*",
   "variante": "paare_kurz",
-  "caption_tiktok": "Wer schläft bei euch vor Mitternacht ein?\nSternzeichen Paare: Diese Paare heute an Silvester.\nSchick’s deinem Silvester-Date. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+  "caption_tiktok": "Wer schläft bei euch vor Mitternacht ein?\nSternzeichen Paare: Diese Paare heute an Silvester.\nSchick’s deinem Silvester-Date. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "aktionen": [
+   "Wer bist du?",
+   "Kennst du so zwei?",
+   "Wer rennt bei euch?"
+  ],
+  "stimme_datei": "stimme/mark/2026-12-31-silvester.mp3"
  },
  {
   "id": "2027-01-01-neujahr",
@@ -3201,7 +3219,13 @@
   "format": "paare",
   "satz": "Diese Paare heute an *Neujahr*",
   "variante": "paare_kurz",
-  "caption_tiktok": "Wer von euch hat Pläne und wer den Kater?\nSternzeichen Paare: Diese Paare heute an Neujahr.\nSchick’s dem mit dem Kater. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+  "caption_tiktok": "Wer von euch hat Pläne und wer den Kater?\nSternzeichen Paare: Diese Paare heute an Neujahr.\nSchick’s dem mit dem Kater. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "aktionen": [
+   "Plan oder Kater?",
+   "Kennst du so jemanden?",
+   "Wem hast du geschrieben?"
+  ],
+  "stimme_datei": "stimme/mark/2027-01-01-neujahr.mp3"
  },
  {
   "id": "2027-01-02-schluss",
@@ -3255,7 +3279,13 @@
   "format": "paare",
   "satz": "Wenn diese Paare *Schluss* machen",
   "variante": "paare_kurz",
-  "caption_tiktok": "Wer knallt bei euch die Tür?\nSternzeichen Paare: Wenn diese Paare Schluss machen.\nSchick’s dem mit dem Schlüssel. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+  "caption_tiktok": "Wer knallt bei euch die Tür?\nSternzeichen Paare: Wenn diese Paare Schluss machen.\nSchick’s dem mit dem Schlüssel. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "aktionen": [
+   "Stimmt das?",
+   "Kennst du so ein Ex-Paar?",
+   "Team Date oder Team Adele?"
+  ],
+  "stimme_datei": "stimme/mark/2027-01-02-schluss.mp3"
  },
  {
   "id": "2027-01-03-vermissen",
@@ -3309,7 +3339,13 @@
   "format": "paare",
   "satz": "Wenn diese Paare sich *vermissen*",
   "variante": "paare_kurz",
-  "caption_tiktok": "Wer gibt es bei euch zuerst zu?\nSternzeichen Paare: Wenn diese Paare sich vermissen.\nSchick’s dem, den du vermisst. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+  "caption_tiktok": "Wer gibt es bei euch zuerst zu?\nSternzeichen Paare: Wenn diese Paare sich vermissen.\nSchick’s dem, den du vermisst. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "aktionen": [
+   "Gib’s zu. Stimmt’s?",
+   "Wer fällt dir da ein?",
+   "Wer zählt bei euch?"
+  ],
+  "stimme_datei": "stimme/mark/2027-01-03-vermissen.mp3"
  },
  {
   "id": "2027-01-04-kontakt",

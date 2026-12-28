@@ -130,7 +130,8 @@ const ton = teile.map((t, i) => {
 const istPaare = eintrag.format === 'paare';
 const einSatz = eintrag.format === 'ein-satz' || eintrag.format === 'szenen' || istPaare;
 const mins = einSatz ? MIN_SATZ : eintrag.modus === 'sterne' ? MIN_STERNE : MIN;
-const szenen = ton.map((t, i) => Math.max(mins[i] ?? 1, Math.ceil((t.ende - t.start) * FPS) + (einSatz ? 0 : 2)));
+// „paare“: beim ersten und zweiten Paar 8 Bilder länger, damit die Aufforderung unter dem Spruch lesbar ist (28.12.)
+const szenen = ton.map((t, i) => Math.max(mins[i] ?? 1, Math.ceil((t.ende - t.start) * FPS) + (istPaare ? (i < ton.length - 1 ? 8 : 0) : einSatz ? 0 : 2)));
 // Ab wann das „Aber/Nur“ in Szene 4 gesprochen wird
 const s4 = teile[3] || '';
 const m = s4.search(/\b(Aber|Doch)\b|\bNur\b/); // seit 27.11.: gesprochen ohne Doppelpunkt („Aber nur …“)
@@ -280,14 +281,14 @@ if (eintrag.format === 'szenen') {
   for (const b of props.szenenPlan) { if (b.art === 'aufloesung') szenen[k] = Math.max(34, szenen[k]); k += b.teile; }
 }
 if (istPaare) {
-  ZIEL_MIN = 9; ZIEL_MAX = 12.5;
+  ZIEL_MIN = 9; ZIEL_MAX = 13;
   const paare = teile.map((t, i) => {
     const x = t.match(/^(\p{L}+) und (\p{L}+)\.\s*(.+)$/u);
     if (!x || !ZEICHEN.includes(x[1]) || !ZEICHEN.includes(x[2])) throw new Error('Paar nicht erkannt: ' + t);
     // Bild, ab dem jeder Satz des Spruchs gesprochen wird
     let ab = t.length - x[3].length;
     const satzAb = x[3].split(/(?<=\.)\s+/).map((z) => { const b = Math.round((zeit(pos[i] + ab) - ton[i].start) * FPS); ab += z.length + 1; return b; });
-    return { a: x[1], b: x[2], text: x[3], satzAb };
+    return { a: x[1], b: x[2], text: x[3], satzAb, aktion: eintrag.aktionen?.[i] };
   });
   props.paare = { titel: eintrag.hook, paare, teilen: eintrag.ende };
   szenen[szenen.length - 1] += 18; // kurz stehen lassen, damit man die ganze Liste sieht
