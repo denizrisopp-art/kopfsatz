@@ -47,7 +47,13 @@ export const PaareSzene: React.FC<{ d: PaareDaten; starts: number[] }> = ({ d, s
             </div>
           );
         })}
-        <div style={{ marginTop: 4, fontFamily: SANS, fontWeight: 800, fontSize: 48, letterSpacing: '-0.03em', color: GOLD, whiteSpace: 'nowrap', opacity: interpolate(f, [teilenAb + 8, teilenAb + 16], [0, 1], clamp) }}>{d.teilen}</div>
+        <div style={{ marginTop: 8, display: 'flex', alignItems: 'center', gap: 16, fontFamily: SANS, fontWeight: 800, fontSize: d.teilen.length > 28 ? 42 : 46, letterSpacing: '-0.03em', color: GOLD, whiteSpace: 'nowrap', opacity: interpolate(f, [teilenAb + 8, teilenAb + 16], [0, 1], clamp) }}>
+          {d.teilen.replace(/\.$/, '')}
+          {/* Teilen-Pfeil wie im Bildpost (Deniz, 27./28.12.) */}
+          <svg viewBox="0 2 48 43" width={50} height={45} style={{ flexShrink: 0 }}>
+            <path d="M20.5 15V5.2C20.5 3 22.7 2.3 24 3.6L45.2 22.4C46.3 23.4 46.3 24.6 45.2 25.6L24 43.9C22.7 45 20.5 44.3 20.5 42.3V32.6C13.2 32.9 8.2 35 4.7 38.3 3.3 39.6 1 39 1 36.8 1.4 24.5 9.5 15.6 20.5 15Z" fill={GOLD} />
+          </svg>
+        </div>
       </div>
     </AbsoluteFill>
   );
