@@ -3049,6 +3049,66 @@
   "stimme_datei": "stimme/mark/2026-12-29-zurueck.mp3"
  },
  {
+  "id": "2026-12-29-zurueck-paare",
+  "modus": "sterne",
+  "serie": "Sternzeichen-Paare",
+  "hook": "Paare, die nicht *loslassen* können",
+  "hook_alt": "Paare, die nicht loslassen können",
+  "zitat": "Widder und Krebs. Der Widder macht Schluss. Abends klingelt er.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Schütze und Waage. Der Schütze kommt zurück. Und geht wieder.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Stier und Skorpion. Keiner schreibt. Beide schauen jede Story.",
+  "urteil": "teilweise",
+  "tipp": "Stier und Skorpion. Keiner schreibt. Beide schauen jede Story.",
+  "ende": "Schick’s dem, der wiederkommt.",
+  "etiketten": [
+   "Paar 1",
+   "Paar 2",
+   "Paar 3",
+   "Merke"
+  ],
+  "sprechtext": [
+   "Widder und Krebs.",
+   "Der Widder macht Schluss.",
+   "Abends klingelt er.",
+   "Schütze und Waage.",
+   "Der Schütze kommt zurück. Und geht wieder.",
+   "Stier und Skorpion.",
+   "Keiner schreibt. Beide schauen jede Story."
+  ],
+  "bildteile": [
+   "Widder und Krebs. Der Widder macht Schluss. Abends klingelt er.",
+   "Schütze und Waage. Der Schütze kommt zurück. Und geht wieder.",
+   "Stier und Skorpion. Keiner schreibt. Beide schauen jede Story."
+  ],
+  "caption": "Diese Sternzeichenpaare kommen nach der Trennung nicht voneinander los. Wer schaut bei euch noch jede Story? 😂\n\nSchick das dem, der immer wiederkommt.\n\nEuer Paar fehlt? Schreib es in die Kommentare und folg @kopfsatz.\n\nMit KI erstellt.\n\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "hashtags": "",
+  "themenfeld": "Paare",
+  "status": "entwurf",
+  "geprueft_am": "2026-12-28",
+  "notiz": "Vorschau für Deniz (28.12. abends), soll nach seinem OK die Rangliste 2026-12-29-zurueck ersetzen. Bis dahin entwurf.",
+  "format": "paare",
+  "satz": "Paare, die nicht *loslassen* können",
+  "variante": "paare_kurz",
+  "caption_tiktok": "Sternzeichen Paare: Sie kommen nach der Trennung nicht voneinander los. Wer schaut bei euch noch jede Story? 😂\n\nSchick das dem, der immer wiederkommt.\n\nEuer Paar fehlt? Schreib es drunter und folg uns.\n\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "stimme_datei": "stimme/mark/2026-12-29-zurueck-paare.mp3",
+  "aktionen": [
+   "Kennst du so einen?",
+   "Zum wievielten Mal?",
+   "Ertappt?"
+  ]
+ },
+ {
   "id": "2026-12-30-reden",
   "modus": "sterne",
   "serie": "Sternzeichen-Paare",
