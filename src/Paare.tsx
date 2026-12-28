@@ -32,21 +32,21 @@ const Paar: React.FC<{ p: PaareDaten['paare'][number]; farbe: string; erstes: bo
   const fragt = erstes ? (p.satzAb?.[0] ?? 40) + 12 : letzter + 5; // beim ersten Paar früher, weil der Spruch schon steht
   const figur = (n: string, i: number) => {
     const s = erstes ? 1 : spring({ frame: f - i * 3, fps, config: { damping: 12, stiffness: 170 } });
-    return <Img key={n} src={staticFile(`motive/${FIGUR[n]}.svg`)} style={{ width: 250, height: 250, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,0.45))', transform: `scale(${s}) translateY(${Math.sin(f / 8 + i * 2.4) * 9}px) rotate(${Math.sin(f / 12 + i * 2) * 5}deg)` }} />;
+    return <Img key={n} src={staticFile(`motive/${FIGUR[n]}.svg`)} style={{ width: 200, height: 200, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,0.45))', transform: `scale(${s}) translateY(${Math.sin(f / 8 + i * 2.4) * 9}px) rotate(${Math.sin(f / 12 + i * 2) * 5}deg)` }} />;
   };
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 90% 45% at 50% 28%, ${farbe}4a 0%, ${farbe}10 60%, transparent 100%)` }} />
-      <div style={{ position: 'absolute', left: 120, top: 372, width: 770, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 44 }}>
+      <div style={{ position: 'absolute', left: 120, top: 358, width: 770, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 44 }}>
         {figur(p.a, 0)}
         {figur(p.b, 1)}
       </div>
-      <div style={{ position: 'absolute', left: 120, top: 652, width: 780, display: 'flex', alignItems: 'center', gap: 12, fontFamily: SANS, fontWeight: 700, fontSize: 54, letterSpacing: '-0.025em', color: '#CDC2FF', whiteSpace: 'nowrap' }}>
+      <div style={{ position: 'absolute', left: 120, top: 572, width: 780, display: 'flex', alignItems: 'center', gap: 12, fontFamily: SANS, fontWeight: 700, fontSize: 54, letterSpacing: '-0.025em', color: '#CDC2FF', whiteSpace: 'nowrap' }}>
         <Symbol name={p.a} />{p.a}
         <span style={{ color: '#A9A3B8', fontWeight: 500, margin: '0 6px' }}>+</span>
         <Symbol name={p.b} />{p.b}
       </div>
-      <div style={{ position: 'absolute', left: 120, top: 738, width: 775, fontFamily: SANS, fontWeight: 800, fontSize: 88, lineHeight: 1.04, letterSpacing: '-0.04em', color: TEXT }}>
+      <div style={{ position: 'absolute', left: 120, top: 656, width: 775, fontFamily: SANS, fontWeight: 800, fontSize: 88, lineHeight: 1.04, letterSpacing: '-0.04em', color: TEXT }}>
         {saetze.map((z, i) => {
           const ab = p.satzAb?.[i] ?? i * 30;
           const da = erstes ? 1 : interpolate(f, [ab - 3, ab + 3], [0, 1], clamp);
@@ -60,7 +60,7 @@ const Paar: React.FC<{ p: PaareDaten['paare'][number]; farbe: string; erstes: bo
         ) : null}
       </div>
       {teilen ? (
-        <div style={{ position: 'absolute', left: 120, top: 1160, display: 'flex', alignItems: 'center', gap: 18, fontFamily: SANS, fontWeight: 800, fontSize: teilen.length > 28 ? 45 : 54, letterSpacing: '-0.035em', color: GOLD, whiteSpace: 'nowrap', opacity: interpolate(f, [letzter + 14, letzter + 20], [0, 1], clamp) }}>
+        <div style={{ position: 'absolute', left: 120, top: 1084, display: 'flex', alignItems: 'center', gap: 18, fontFamily: SANS, fontWeight: 800, fontSize: teilen.length > 28 ? 45 : 54, letterSpacing: '-0.035em', color: GOLD, whiteSpace: 'nowrap', opacity: interpolate(f, [letzter + 14, letzter + 20], [0, 1], clamp) }}>
           {teilen.replace(/\.$/, '')}
           {/* Teilen-Pfeil wie im Bildpost (Deniz, 27./28.12.) */}
           <svg viewBox="0 2 48 43" width={58} height={52} style={{ flexShrink: 0 }}>
@@ -72,7 +72,7 @@ const Paar: React.FC<{ p: PaareDaten['paare'][number]; farbe: string; erstes: bo
   );
 };
 
-// Sichere Zone auf TikTok (gemessen auf Deniz' iPhone): x 120 bis 890, y 252 bis 1220
+// Sichere Zone auf TikTok (gemessen auf Deniz' iPhone): x 120 bis 890, y 252 bis 1154. Seit 28.12.: Kommentare liegen auf dem iPhone schon ab y 1181
 export const PaareSzene: React.FC<{ d: PaareDaten; starts: number[]; gesamt: number }> = ({ d, starts, gesamt }) => {
   const f = useCurrentFrame();
   return (

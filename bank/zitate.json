@@ -3001,8 +3001,7 @@
    "Kennst du so einen?",
    "Zum wievielten Mal?",
    "Ertappt?"
-  ],
-  "fertig_video": "videos/2026-12-29-zurueck-paare-190802.mp4"
+  ]
  },
  {
   "id": "2026-12-30-reden",
@@ -3010,7 +3009,7 @@
   "serie": "Sternzeichen-Paare",
   "hook": "Wenn diese Paare nicht mehr *reden*",
   "hook_alt": "Wenn diese Paare nicht mehr reden",
-  "zitat": "Zwillinge und Skorpion. Einer schafft zwei Minuten. Einer zwei Monate.",
+  "zitat": "Zwillinge und Skorpion. Einer schweigt zwei Minuten. Einer zwei Monate.",
   "autor": "",
   "jahr": "",
   "werk": "",
@@ -3023,9 +3022,9 @@
   "fakt_text": "",
   "fakt_quelle": "",
   "fakt_link": "",
-  "aber": "Löwe und Krebs. Beide schmollen. Laut.",
+  "aber": "Löwe und Krebs. Beide warten. Keiner entschuldigt sich.",
   "urteil": "teilweise",
-  "tipp": "Löwe und Krebs. Beide schmollen. Laut.",
+  "tipp": "Löwe und Krebs. Beide warten. Keiner entschuldigt sich.",
   "ende": "Schick’s dem, der schweigt.",
   "etiketten": [
    "Paar 1",
@@ -3035,19 +3034,19 @@
   ],
   "sprechtext": [
    "Zwillinge und Skorpion.",
-   "Einer schafft zwei Minuten.",
+   "Einer schweigt zwei Minuten.",
    "Einer zwei Monate.",
    "Stier und Jungfrau.",
    "Keiner redet. Beide putzen.",
    "Löwe und Krebs.",
-   "Beide schmollen. Laut."
+   "Beide warten. Keiner entschuldigt sich."
   ],
   "bildteile": [
-   "Zwillinge und Skorpion. Einer schafft zwei Minuten. Einer zwei Monate.",
+   "Zwillinge und Skorpion. Einer schweigt zwei Minuten. Einer zwei Monate.",
    "Stier und Jungfrau. Keiner redet. Beide putzen.",
-   "Löwe und Krebs. Beide schmollen. Laut."
+   "Löwe und Krebs. Beide warten. Keiner entschuldigt sich."
   ],
-  "caption": "Sternzeichen-Paare: Wenn diese Paare nicht mehr reden.\n\nZwillinge + Skorpion: Einer schafft zwei Minuten. Einer zwei Monate.\nStier + Jungfrau: Keiner redet. Beide putzen.\nLöwe + Krebs: Beide schmollen. Laut.\n\nWer hält es bei euch länger aus?\n\nSchick’s dem, der schweigt.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "caption": "Sternzeichen-Paare: Wenn diese Paare nicht mehr reden.\n\nZwillinge + Skorpion: Einer schweigt zwei Minuten. Einer zwei Monate.\nStier + Jungfrau: Keiner redet. Beide putzen.\nLöwe + Krebs: Beide warten. Keiner entschuldigt sich.\n\nWer hält es bei euch länger aus?\n\nSchick’s dem, der schweigt.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
   "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "themenfeld": "Paare",
   "status": "geprueft",
@@ -3060,7 +3059,7 @@
   "aktionen": [
    "Wer hält länger durch?",
    "Kennt ihr das?",
-   "Wer schmollt lauter?"
+   "Wer gibt zuerst nach?"
   ],
   "stimme_datei": "stimme/mark/2026-12-30-reden.mp3"
  },
@@ -3077,15 +3076,15 @@
   "fundstelle_link": "",
   "rechtschreibung_modernisiert": "nein",
   "uebersetzung": "original",
-  "gemeint": "Löwe und Waage. Beide stehen im Bad. Seit acht.",
+  "gemeint": "Löwe und Waage. Das Taxi wartet. Beide sind noch im Bad.",
   "fakt_zahl": 0,
   "fakt_einheit": "",
   "fakt_text": "",
   "fakt_quelle": "",
   "fakt_link": "",
-  "aber": "Widder und Schütze. Einer zündet. Einer rennt.",
+  "aber": "Widder und Schütze. Einer zündet Raketen. Einer rennt weg.",
   "urteil": "teilweise",
-  "tipp": "Widder und Schütze. Einer zündet. Einer rennt.",
+  "tipp": "Widder und Schütze. Einer zündet Raketen. Einer rennt weg.",
   "ende": "Schick’s deinem Silvester-Date.",
   "etiketten": [
    "Paar 1",
@@ -3098,16 +3097,16 @@
    "Einer schläft um zehn.",
    "Einer weint um zwölf.",
    "Löwe und Waage.",
-   "Beide stehen im Bad. Seit acht.",
+   "Das Taxi wartet. Beide sind noch im Bad.",
    "Widder und Schütze.",
-   "Einer zündet. Einer rennt."
+   "Einer zündet Raketen. Einer rennt weg."
   ],
   "bildteile": [
    "Stier und Fische. Einer schläft um zehn. Einer weint um zwölf.",
-   "Löwe und Waage. Beide stehen im Bad. Seit acht.",
-   "Widder und Schütze. Einer zündet. Einer rennt."
+   "Löwe und Waage. Das Taxi wartet. Beide sind noch im Bad.",
+   "Widder und Schütze. Einer zündet Raketen. Einer rennt weg."
   ],
-  "caption": "Sternzeichen-Paare: Diese Paare heute an Silvester.\n\nStier + Fische: Einer schläft um zehn. Einer weint um zwölf.\nLöwe + Waage: Beide stehen im Bad. Seit acht.\nWidder + Schütze: Einer zündet. Einer rennt.\n\nWer schläft bei euch vor Mitternacht ein?\n\nSchick’s deinem Silvester-Date.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "caption": "Sternzeichen-Paare: Diese Paare heute an Silvester.\n\nStier + Fische: Einer schläft um zehn. Einer weint um zwölf.\nLöwe + Waage: Das Taxi wartet. Beide sind noch im Bad.\nWidder + Schütze: Einer zündet Raketen. Einer rennt weg.\n\nWer schläft bei euch vor Mitternacht ein?\n\nSchick’s deinem Silvester-Date.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
   "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "themenfeld": "Paare",
   "status": "geprueft",
@@ -3190,23 +3189,23 @@
   "serie": "Sternzeichen-Paare",
   "hook": "Wenn diese Paare *Schluss* machen",
   "hook_alt": "Wenn diese Paare Schluss machen",
-  "zitat": "Widder und Skorpion. Einer knallt die Tür. Einer hat den Schlüssel.",
+  "zitat": "Widder und Skorpion. Einer knallt die Tür. Einer löscht alle Fotos.",
   "autor": "",
   "jahr": "",
   "werk": "",
   "fundstelle_link": "",
   "rechtschreibung_modernisiert": "nein",
   "uebersetzung": "original",
-  "gemeint": "Löwe und Stier. Getrennt. Keiner zieht aus.",
+  "gemeint": "Löwe und Stier. Beide sind getrennt. Keiner zieht aus.",
   "fakt_zahl": 0,
   "fakt_einheit": "",
   "fakt_text": "",
   "fakt_quelle": "",
   "fakt_link": "",
-  "aber": "Zwillinge und Fische. Einer datet. Einer hört Adele.",
+  "aber": "Zwillinge und Fische. Einer datet schon. Einer weint noch.",
   "urteil": "teilweise",
-  "tipp": "Zwillinge und Fische. Einer datet. Einer hört Adele.",
-  "ende": "Schick’s dem mit dem Schlüssel.",
+  "tipp": "Zwillinge und Fische. Einer datet schon. Einer weint noch.",
+  "ende": "Schick’s dem mit Liebeskummer.",
   "etiketten": [
    "Paar 1",
    "Paar 2",
@@ -3216,18 +3215,18 @@
   "sprechtext": [
    "Widder und Skorpion.",
    "Einer knallt die Tür.",
-   "Einer hat den Schlüssel.",
+   "Einer löscht alle Fotos.",
    "Löwe und Stier.",
-   "Getrennt. Keiner zieht aus.",
+   "Beide sind getrennt. Keiner zieht aus.",
    "Zwillinge und Fische.",
-   "Einer datet. Einer hört Adele."
+   "Einer datet schon. Einer weint noch."
   ],
   "bildteile": [
-   "Widder und Skorpion. Einer knallt die Tür. Einer hat den Schlüssel.",
-   "Löwe und Stier. Getrennt. Keiner zieht aus.",
-   "Zwillinge und Fische. Einer datet. Einer hört Adele."
+   "Widder und Skorpion. Einer knallt die Tür. Einer löscht alle Fotos.",
+   "Löwe und Stier. Beide sind getrennt. Keiner zieht aus.",
+   "Zwillinge und Fische. Einer datet schon. Einer weint noch."
   ],
-  "caption": "Sternzeichen-Paare: Wenn diese Paare Schluss machen.\n\nWidder + Skorpion: Einer knallt die Tür. Einer hat den Schlüssel.\nLöwe + Stier: Getrennt. Keiner zieht aus.\nZwillinge + Fische: Einer datet. Einer hört Adele.\n\nWer knallt bei euch die Tür?\n\nSchick’s dem mit dem Schlüssel.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "caption": "Sternzeichen-Paare: Wenn diese Paare Schluss machen.\n\nWidder + Skorpion: Einer knallt die Tür. Einer löscht alle Fotos.\nLöwe + Stier: Beide sind getrennt. Keiner zieht aus.\nZwillinge + Fische: Einer datet schon. Einer weint noch.\n\nWer knallt bei euch die Tür?\n\nSchick’s dem mit Liebeskummer.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
   "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "themenfeld": "Paare",
   "status": "geprueft",
@@ -3236,11 +3235,11 @@
   "format": "paare",
   "satz": "Wenn diese Paare *Schluss* machen",
   "variante": "paare_kurz",
-  "caption_tiktok": "Wer knallt bei euch die Tür?\nSternzeichen Paare: Wenn diese Paare Schluss machen.\nSchick’s dem mit dem Schlüssel. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "caption_tiktok": "Wer knallt bei euch die Tür?\nSternzeichen Paare: Wenn diese Paare Schluss machen.\nSchick’s dem mit Liebeskummer. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "aktionen": [
    "Stimmt das?",
    "Kennst du so ein Ex-Paar?",
-   "Team Date oder Team Adele?"
+   "Wer warst du?"
   ],
   "stimme_datei": "stimme/mark/2027-01-02-schluss.mp3"
  },
@@ -3257,15 +3256,15 @@
   "fundstelle_link": "",
   "rechtschreibung_modernisiert": "nein",
   "uebersetzung": "original",
-  "gemeint": "Löwe und Zwillinge. Beide posten. Extra.",
+  "gemeint": "Löwe und Zwillinge. Beide posten Selfies. Nur für den anderen.",
   "fakt_zahl": 0,
   "fakt_einheit": "",
   "fakt_text": "",
   "fakt_quelle": "",
   "fakt_link": "",
-  "aber": "Jungfrau und Schütze. Einer zählt Tage. Einer packt.",
+  "aber": "Jungfrau und Schütze. Einer zählt die Tage. Einer ruft nie an.",
   "urteil": "teilweise",
-  "tipp": "Jungfrau und Schütze. Einer zählt Tage. Einer packt.",
+  "tipp": "Jungfrau und Schütze. Einer zählt die Tage. Einer ruft nie an.",
   "ende": "Schick’s dem, den du vermisst.",
   "etiketten": [
    "Paar 1",
@@ -3278,16 +3277,16 @@
    "Keiner gibt es zu.",
    "Beide sind online.",
    "Löwe und Zwillinge.",
-   "Beide posten. Extra.",
+   "Beide posten Selfies. Nur für den anderen.",
    "Jungfrau und Schütze.",
-   "Einer zählt Tage. Einer packt."
+   "Einer zählt die Tage. Einer ruft nie an."
   ],
   "bildteile": [
    "Skorpion und Krebs. Keiner gibt es zu. Beide sind online.",
-   "Löwe und Zwillinge. Beide posten. Extra.",
-   "Jungfrau und Schütze. Einer zählt Tage. Einer packt."
+   "Löwe und Zwillinge. Beide posten Selfies. Nur für den anderen.",
+   "Jungfrau und Schütze. Einer zählt die Tage. Einer ruft nie an."
   ],
-  "caption": "Sternzeichen-Paare: Wenn diese Paare sich vermissen.\n\nSkorpion + Krebs: Keiner gibt es zu. Beide sind online.\nLöwe + Zwillinge: Beide posten. Extra.\nJungfrau + Schütze: Einer zählt Tage. Einer packt.\n\nWer gibt es bei euch zuerst zu?\n\nSchick’s dem, den du vermisst.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "caption": "Sternzeichen-Paare: Wenn diese Paare sich vermissen.\n\nSkorpion + Krebs: Keiner gibt es zu. Beide sind online.\nLöwe + Zwillinge: Beide posten Selfies. Nur für den anderen.\nJungfrau + Schütze: Einer zählt die Tage. Einer ruft nie an.\n\nWer gibt es bei euch zuerst zu?\n\nSchick’s dem, den du vermisst.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
   "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "themenfeld": "Paare",
   "status": "geprueft",
@@ -3300,7 +3299,7 @@
   "aktionen": [
    "Gib’s zu. Stimmt’s?",
    "Wer fällt dir da ein?",
-   "Wer zählt bei euch?"
+   "Wer ruft bei euch an?"
   ],
   "stimme_datei": "stimme/mark/2027-01-03-vermissen.mp3"
  },

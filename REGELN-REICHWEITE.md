@@ -55,6 +55,9 @@ Paare-Reels. Dieser Abschnitt geht der Länge 15 bis 25 s, der Themenliste und d
 - Je Paar ein eigenes großes Bild, der erste Spruch steht ab Bild 0 ganz da.
 - Unter jedem Paar steht eine kurze Frage (Bank-Feld `aktionen`, drei Texte, bei jedem Paar eine andere, höchstens rund 26 Zeichen). Sie wird nicht gesprochen.
 - Pausen der Stimme werden auf 0,2 s gekürzt. Ziel 12 bis 13 s.
+- Aller Text endet spätestens bei y 1154, weil TikTok-Kommentare auf dem iPhone ab y 1181 liegen (gemessen am 28.12.).
+- Jeder Spruch muss beim ersten Lesen sofort klar sein (Deniz, 28.12.: „Das muss noch viel klarer sein.“): Alltagswörter, ganze kurze Sätze,
+  einfacher Gegensatz, keine Anspielung zum Nachdenken.
 
 ## Fünf Serien seit 27.12.2026 (Deniz, 27.12.; ersetzt Du-Szenen und Chat-Test)
 
@@ -64,7 +67,7 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 | Serie | Runde 1 | Runde 2 |
 |---|---|---|
 | Die 6 faulsten Sternzeichen (einzeln) | So 27.12. | |
-| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | Mo 11.01. |
+| Welche Sternzeichen nach einer Trennung zurückkommen | Sa 23.01. (am 29.12. läuft das Paare-Reel „loslassen“, Deniz, 28.12.) | Mo 11.01. |
 | Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 04.01. | So 10.01. |
 | Sternzeichen, die sich lieben, aber nicht miteinander können | Di 05.01. | Di 12.01. |
 | Die gefährlichsten Kombinationen beim Dating | Mi 06.01. | Mi 13.01. |
