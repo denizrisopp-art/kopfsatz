@@ -13,7 +13,7 @@ const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const ease = Easing.bezier(0.16, 1, 0.3, 1);
 
 // Figur je Sternzeichen
-const FIGUR: Record<string, string> = {
+export const FIGUR: Record<string, string> = {
   Widder: 'ram', Stier: 'ox', Zwillinge: 'performing-arts', Krebs: 'crab', Löwe: 'lion', Jungfrau: 'princess', Waage: 'balance-scale',
   Skorpion: 'scorpion', Schütze: 'bow-and-arrow', Steinbock: 'goat', Wassermann: 'alien', Fische: 'tropical-fish',
 };
