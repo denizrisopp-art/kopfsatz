@@ -50,6 +50,12 @@ Paare-Reels. Dieser Abschnitt geht der Länge 15 bis 25 s, der Themenliste und d
 - **Vergleich 03.01. auf TikTok:** Aufrufe und Shares gegen die bisherigen Reels. Bleiben die kurzen Reels bei rund 300 Aufrufen, entscheidet Deniz über
   das Ende der 19-Uhr-Reels auf TikTok.
 
+**Ergänzt am 28.12. (Deniz):**
+- Stimme: Mark Albrecht (Männerstimme, ElevenLabs v4), nicht mehr Irene. Solange n8n noch Irene liefert, steht die fertige Aufnahme in `stimme/mark/<id>.mp3` und im Bank-Feld `stimme_datei`. Ohne Aufnahme spricht Irene, also vor jedem Reel prüfen.
+- Je Paar ein eigenes großes Bild, der erste Spruch steht ab Bild 0 ganz da.
+- Unter jedem Paar steht eine kurze Frage (Bank-Feld `aktionen`, drei Texte, bei jedem Paar eine andere, höchstens rund 26 Zeichen). Sie wird nicht gesprochen.
+- Pausen der Stimme werden auf 0,2 s gekürzt. Ziel 12 bis 13 s.
+
 ## Fünf Serien seit 27.12.2026 (Deniz, 27.12.; ersetzt Du-Szenen und Chat-Test)
 
 Deniz hat am 27.12. entschieden: Die Du-Szenen wurden nicht geteilt (4 Reels ausgewertet, 0 Shares) und laufen nicht weiter. Dieser Abschnitt

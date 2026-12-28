@@ -13,7 +13,7 @@ const FARBEN = ['#A493FF', '#FF7FB0', '#4FD1E0'];
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
 // satzAb: Bild (ab Szenenbeginn), ab dem der jeweilige Satz gesprochen wird
-export interface PaareDaten { titel: string; paare: { a: string; b: string; text: string; satzAb?: number[] }[]; teilen: string }
+export interface PaareDaten { titel: string; paare: { a: string; b: string; text: string; satzAb?: number[]; aktion?: string }[]; teilen: string }
 
 const Symbol: React.FC<{ name: string }> = ({ name }) => {
   const [box, d] = SYMBOL[name];
@@ -29,6 +29,7 @@ const Paar: React.FC<{ p: PaareDaten['paare'][number]; farbe: string; erstes: bo
   const { fps } = useVideoConfig();
   const saetze = p.text.split(/(?<=\.)\s+/);
   const letzter = p.satzAb?.[saetze.length - 1] ?? 30;
+  const fragt = erstes ? (p.satzAb?.[0] ?? 40) + 12 : letzter + 5; // beim ersten Paar früher, weil der Spruch schon steht
   const figur = (n: string, i: number) => {
     const s = erstes ? 1 : spring({ frame: f - i * 3, fps, config: { damping: 12, stiffness: 170 } });
     return <Img key={n} src={staticFile(`motive/${FIGUR[n]}.svg`)} style={{ width: 250, height: 250, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,0.45))', transform: `scale(${s}) translateY(${Math.sin(f / 8 + i * 2.4) * 9}px) rotate(${Math.sin(f / 12 + i * 2) * 5}deg)` }} />;
@@ -51,9 +52,15 @@ const Paar: React.FC<{ p: PaareDaten['paare'][number]; farbe: string; erstes: bo
           const da = erstes ? 1 : interpolate(f, [ab - 3, ab + 3], [0, 1], clamp);
           return <div key={i} style={{ opacity: da, marginBottom: 10, textWrap: 'balance' } as React.CSSProperties}>{z}</div>;
         })}
+        {/* Aufforderung je Paar (Deniz, 28.12.): nur Text, wird nicht gesprochen, bei jedem Paar eine andere */}
+        {p.aktion ? (
+          <div style={{ display: 'inline-block', marginTop: 14, padding: '13px 26px 15px', borderRadius: 40, border: '2px solid rgba(205,194,255,0.55)', background: 'rgba(164,147,255,0.16)', fontWeight: 600, fontSize: 42, lineHeight: 1, letterSpacing: '-0.02em', color: TEXT, whiteSpace: 'nowrap', opacity: interpolate(f, [fragt, fragt + 6], [0, 1], clamp) }}>
+            {p.aktion}
+          </div>
+        ) : null}
       </div>
       {teilen ? (
-        <div style={{ position: 'absolute', left: 120, top: 1144, display: 'flex', alignItems: 'center', gap: 18, fontFamily: SANS, fontWeight: 800, fontSize: teilen.length > 28 ? 45 : 54, letterSpacing: '-0.035em', color: GOLD, whiteSpace: 'nowrap', opacity: interpolate(f, [letzter + 14, letzter + 20], [0, 1], clamp) }}>
+        <div style={{ position: 'absolute', left: 120, top: 1160, display: 'flex', alignItems: 'center', gap: 18, fontFamily: SANS, fontWeight: 800, fontSize: teilen.length > 28 ? 45 : 54, letterSpacing: '-0.035em', color: GOLD, whiteSpace: 'nowrap', opacity: interpolate(f, [letzter + 14, letzter + 20], [0, 1], clamp) }}>
           {teilen.replace(/\.$/, '')}
           {/* Teilen-Pfeil wie im Bildpost (Deniz, 27./28.12.) */}
           <svg viewBox="0 2 48 43" width={58} height={52} style={{ flexShrink: 0 }}>
