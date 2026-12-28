@@ -38,6 +38,18 @@ Instagram Dg8F58GgdEs, Technik-Stand PR #7 / 922533b). Dieses Format ist gesetzt
 (z. B. Hook-Satz, Länge eines Teils, Frage-Wortlaut, Farbe einer Szene), benennen, was gemessen wird, und mit dem Referenz-Reel
 vergleichen. Format, Szenenfolge oder Look als Ganzes umbauen nur mit ausdrücklichem OK von Deniz.
 
+## Kurze Paare-Reels ab 30.12.2026 (Deniz, 28.12.: Ja), Vergleich am 03.01.2027
+
+Paare-Bildposts liefen auf TikTok mit bis zu 58.738 Aufrufen, Reels zuletzt mit 251 bis 291. Darum laufen um 19 Uhr vom 30.12. bis 03.01. kurze
+Paare-Reels. Dieser Abschnitt geht der Länge 15 bis 25 s, der Themenliste und der Schlussfrage in `ANWEISUNGEN.md` vor.
+
+- **28.12., 19 Uhr:** Paare-Bildpost „eifersüchtig“ statt des Reels (Deniz, 28.12.), Bank-Feld `fertig_video`.
+- **Themen:** 30.12. nicht mehr reden, 31.12. Silvester, 01.01. Neujahr, 02.01. Schluss machen, 03.01. vermissen. Reihenfolge nicht umstellen.
+- **Aufbau (`"format": "paare"`, `src/Paare.tsx`):** 9 bis 12 s, drei Paare, rund 150 bis 165 Zeichen. Überschrift, erster Spruch und alle Namen stehen ab
+  Bild 0, die Überschrift wird nicht gesprochen. Je Paar zwei kurze Sätze, jeder in eigener Zeile. Schluss gelb „Schick’s …“. Nichts wackelt.
+- **Vergleich 03.01. auf TikTok:** Aufrufe und Shares gegen die bisherigen Reels. Bleiben die kurzen Reels bei rund 300 Aufrufen, entscheidet Deniz über
+  das Ende der 19-Uhr-Reels auf TikTok.
+
 ## Fünf Serien seit 27.12.2026 (Deniz, 27.12.; ersetzt Du-Szenen und Chat-Test)
 
 Deniz hat am 27.12. entschieden: Die Du-Szenen wurden nicht geteilt (4 Reels ausgewertet, 0 Shares) und laufen nicht weiter. Dieser Abschnitt
@@ -46,13 +58,13 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 | Serie | Runde 1 | Runde 2 |
 |---|---|---|
 | Die 6 faulsten Sternzeichen (einzeln) | So 27.12. | |
-| Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 28.12. | Mo 04.01. |
-| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | Di 05.01. |
-| Sternzeichen, die sich lieben, aber nicht miteinander können | Mi 30.12. | Mi 06.01. |
-| Die gefährlichsten Kombinationen beim Dating | Do 31.12. | Do 07.01. |
-| Sternzeichen, die sich gegenseitig emotional zerstören | Fr 01.01. | Fr 08.01. |
-| Wer lügt am besten? (einzeln, zweites Vorbild) | Sa 02.01. | |
-| Das eifersüchtigste Sternzeichen, alle 12 (einzeln, drittes Vorbild) | So 03.01. | |
+| Welche Sternzeichen nach einer Trennung zurückkommen | Di 29.12. | Mo 11.01. |
+| Wer schreibt nach dem Kontaktabbruch zuerst? | Mo 04.01. | So 10.01. |
+| Sternzeichen, die sich lieben, aber nicht miteinander können | Di 05.01. | Di 12.01. |
+| Die gefährlichsten Kombinationen beim Dating | Mi 06.01. | Mi 13.01. |
+| Sternzeichen, die sich gegenseitig emotional zerstören | Do 07.01. | Do 14.01. |
+| Wer lügt am besten? (einzeln, zweites Vorbild) | Fr 08.01. | |
+| Das eifersüchtigste Sternzeichen, alle 12 (einzeln, drittes Vorbild) | Sa 09.01. | |
 
 - **Aufbau:** Hook, dann 5 Zeichen oder 4 Paare von unten nach oben, Platz 1 als große dunkle Pointe, Schluss „Schick das dem, …“.
   Kein „So klappt's“, keine Frage im Video. Look, Szenen und Stimme bleiben wie in der Referenz-Basis.
@@ -61,7 +73,7 @@ geht den Abschnitten „Du-Szenen“ und „Chat im Hook“ und der Themenliste 
 - **Paare:** Sprechteil „Name und Name. Text“ (ohne „Und“ davor), Text danach höchstens zwei kurze Sätze.
 - **Sechs Plätze:** `sprechtext` bleibt bei 7 Teilen, `bildteile` schneidet denselben Text feiner.
 - **Auswertung** nach Runde 1: zuerst Shares, dann Saves, dann Wiedergabezeit, je Serie. Die stärksten Serien laufen weiter, die schwächsten fallen weg.
-- Die älteren Folgen laufen ab 09.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
+- Die älteren Folgen laufen ab 15.01. weiter, bis neue Runden sie ersetzen. Du-Szenen haben den Status `ruht`.
 
 ### Ranglisten-Ablauf seit 27.12.2026 (Deniz, 27.12.: „Es muss ungefähr so ablaufen“, mit TikTok-Vorbild)
 

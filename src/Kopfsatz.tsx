@@ -1,6 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Easing, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { SANS, SERIF } from './fonts';
+import { PaareDaten, PaareSzene } from './Paare';
 import { HookMotiv, Leiste, PlatzSzene, Tafel, tafelEnde } from './Rangliste';
 
 // ---------- Design-Token „Kopfsatz“ ----------
@@ -47,7 +48,8 @@ export interface KopfsatzProps {
   these?: boolean; // Serie 2: These in eigenen Worten statt wörtlichem Zitat (keine Anführungszeichen)
   modus?: 'sterne'; // seit 29.11.: Sterne-Format (Sternzeichen, Ranking, Mond) statt Studien-Check
   etiketten?: string[]; // Sterne: Etiketten für Szene 2, 3, 4, 6; Szene 2 leer = großes Anführungszeichen
-  format?: 'ein-satz' | 'szenen'; // szenen: seit 14.12. wechselnde Szenen je Sprechteil, unter 15 s (szenenPlan aus reel.mjs)
+  paare?: PaareDaten; // Format „paare“ (seit 30.12.): kurzes Reel im Look des Bildposts
+  format?: 'ein-satz' | 'szenen' | 'paare'; // szenen: seit 14.12. wechselnde Szenen je Sprechteil, unter 15 s (szenenPlan aus reel.mjs)
   szenenPlan?: SzenenBild[]; // seit 11.12. (Deniz): genau ein Satz im Bild, ganze Länge, kein Etikett, kein Logo, Ziel unter 15 s
   wortZeiten?: ({ start: number; ende: number } | null)[]; // Ein-Satz: Sprechzeit je Wort des Satzes (Sekunden), aus reel.mjs
   satz?: string; // Ein-Satz-Format: der eine Satz im Bild (mit *Hervorhebung*); leer = hook
@@ -1055,7 +1057,8 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
   const starts = d.reduce<number[]>((acc, x, i) => [...acc, i === 0 ? 0 : acc[i - 1] + d[i - 1]], []);
   const gesamt = d.reduce((a, b) => a + b, 0);
   const szenenFormat = p.format === 'szenen' && !!p.szenenPlan?.length;
-  const einSatz = p.format === 'ein-satz' || szenenFormat; // gleiche Ton- und Längenregeln (kein Vorlauf, kein Stempel)
+  const paareFormat = p.format === 'paare' && !!p.paare;
+  const einSatz = p.format === 'ein-satz' || szenenFormat || paareFormat; // gleiche Ton- und Längenregeln (kein Vorlauf, kein Stempel)
   const teile: React.ReactNode[] = einSatz ? [] : [
     <Hook p={p} />,
     <Zitat p={p} />,
@@ -1069,7 +1072,7 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
     <AbsoluteFill style={{ backgroundColor: C.grund }}>
       <Aurora />
       {p.modus === 'sterne' ? <Sternenfeld /> : null}
-      <Orb grenzen={starts} />
+      {paareFormat ? null : <Orb grenzen={starts} />}
       {p.musik ? (
         <Audio
           src={staticFile(p.musik)}
@@ -1088,7 +1091,8 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
             </Sequence>
           ))
         : null}
-      {einSatz && !szenenFormat ? <SatzSzene satz={p.satz || p.hook} grenzen={starts} gesamt={gesamt} zeiten={p.wortZeiten} /> : null}
+      {paareFormat ? <PaareSzene d={p.paare!} starts={starts} /> : null}
+      {einSatz && !szenenFormat && !paareFormat ? <SatzSzene satz={p.satz || p.hook} grenzen={starts} gesamt={gesamt} zeiten={p.wortZeiten} /> : null}
       {szenenFormat ? <SzenenFolge p={p} starts={starts} d={d} gesamt={gesamt} /> : null}
       {teile.map((t, i) => (
         <Sequence key={i} from={starts[i]} durationInFrames={d[i]}>

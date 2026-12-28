@@ -10,7 +10,7 @@ const FPS = 30;
 const MIN = [45, 110, 60, 150, 54, 66, 66]; // Mindestlänge je Szene in Bildern
 const MIN_STERNE = [45, 72, 45, 45, 54, 45, 60]; // seit 29.11.: kurzes Sterne-Format
 const MIN_SATZ = [1, 1, 1, 1, 1, 1, 1]; // seit 11.12.: Ein-Satz-Format, Länge folgt nur der Stimme (kein Leerlauf)
-const ZIEL_MIN = 15, ZIEL_MAX = 25; // seit 14.12. (Flocke, von Deniz übernommen): strikt 15 bis 25 Sekunden
+let ZIEL_MIN = 15, ZIEL_MAX = 25; // seit 14.12. (Flocke, von Deniz übernommen): strikt 15 bis 25 Sekunden
 const bank = JSON.parse(fs.readFileSync('bank/zitate.json', 'utf8'));
 const wunsch = (process.env.EINTRAG_ID || '').trim();
 // Seit 08.12.: drei Zeitpläne am Tag, weil GitHub geplante Läufe oft 9 bis 13 Stunden zu spät startet (07.12.: 20:54 Berlin).
@@ -38,6 +38,20 @@ const eintrag = wunsch
 if (!eintrag) {
   console.log('KEIN_EINTRAG');
   fs.appendFileSync(process.env.GITHUB_OUTPUT || '/dev/null', 'fertig=nein\n');
+  process.exit(0);
+}
+// Seit 28.12.: Bank-Feld `fertig_video` (Pfad im Repo): fertiger Post, z. B. Paare-Bild als Video. Nichts wird gerendert, die Datei
+// geht unverändert über den normalen 19-Uhr-Weg an Instagram und TikTok. Fehlt sie noch, endet der Lauf ohne Post, der nächste versucht es wieder.
+if (eintrag.fertig_video) {
+  const da = fs.existsSync(eintrag.fertig_video);
+  console.log(da ? 'Fertiges Video:' : 'FERTIGES_VIDEO_FEHLT:', eintrag.fertig_video);
+  if (da) {
+    fs.mkdirSync('out', { recursive: true });
+    fs.copyFileSync(eintrag.fertig_video, 'out/reel.mp4');
+    const bild = eintrag.fertig_video.replace(/\.mp4$/, '.jpg');
+    if (fs.existsSync(bild)) fs.copyFileSync(bild, 'out/titel.jpg');
+  }
+  fs.appendFileSync(process.env.GITHUB_OUTPUT || '/dev/null', da ? `fertig=ja\nid=${eintrag.id}\n` : 'fertig=nein\n');
   process.exit(0);
 }
 if (!Array.isArray(eintrag.sprechtext) || eintrag.sprechtext.length !== 7) throw new Error('sprechtext muss 7 Teile haben: ' + eintrag.id);
@@ -95,11 +109,13 @@ const ton = teile.map((t, i) => {
   return { start, ende: Math.min(naechster, sprechEnde(i) + NACH) };
 });
 // Seit 14.12. (Deniz 13.12.): Format „szenen“ = wechselnde Szenen je Sprechteil, gleiche Längenregeln wie ein-satz.
-const einSatz = eintrag.format === 'ein-satz' || eintrag.format === 'szenen';
+// Seit 30.12. (Deniz' Ja vom 28.12.): Format „paare“ = kurzes Paare-Reel, 9 bis 12 s, je Bildteil ein Paar.
+const istPaare = eintrag.format === 'paare';
+const einSatz = eintrag.format === 'ein-satz' || eintrag.format === 'szenen' || istPaare;
 const mins = einSatz ? MIN_SATZ : eintrag.modus === 'sterne' ? MIN_STERNE : MIN;
 const szenen = ton.map((t, i) => Math.max(mins[i] ?? 1, Math.ceil((t.ende - t.start) * FPS) + (einSatz ? 0 : 2)));
 // Ab wann das „Aber/Nur“ in Szene 4 gesprochen wird
-const s4 = teile[3];
+const s4 = teile[3] || '';
 const m = s4.search(/\b(Aber|Doch)\b|\bNur\b/); // seit 27.11.: gesprochen ohne Doppelpunkt („Aber nur …“)
 const aberAb = m > 0 ? Math.max(40, Math.round((zeit(pos[3] + m) - ton[3].start) * FPS) - 4) : 112;
 
@@ -245,6 +261,16 @@ if (eintrag.format === 'szenen') {
   // Die Auflösung von Platz 1 ist nur ein Wort: mindestens 34 Bilder, damit man sie sieht
   let k = 0;
   for (const b of props.szenenPlan) { if (b.art === 'aufloesung') szenen[k] = Math.max(34, szenen[k]); k += b.teile; }
+}
+if (istPaare) {
+  ZIEL_MIN = 9; ZIEL_MAX = 12.5;
+  const paare = teile.map((t) => {
+    const x = t.match(/^(\p{L}+) und (\p{L}+)\.\s*(.+)$/u);
+    if (!x || !ZEICHEN.includes(x[1]) || !ZEICHEN.includes(x[2])) throw new Error('Paar nicht erkannt: ' + t);
+    return { a: x[1], b: x[2], text: x[3] };
+  });
+  props.paare = { titel: eintrag.hook, paare, teilen: eintrag.ende };
+  szenen[szenen.length - 1] += 18; // kurz stehen lassen, damit man die ganze Liste sieht
 }
 // Musikbett und Stempel-Ton (seit 28.11.): einmal mit Eleven Music bzw. ElevenLabs Sound Effects aus Deniz' Plan erzeugt,
 // liegen im Repo unter public/musik/ und public/ton/ (Herkunft in QUELLE.md). Das Bett wechselt nach der Position des
