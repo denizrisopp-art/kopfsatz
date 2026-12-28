@@ -1091,7 +1091,7 @@ export const Kopfsatz: React.FC<KopfsatzProps> = (p) => {
             </Sequence>
           ))
         : null}
-      {paareFormat ? <PaareSzene d={p.paare!} starts={starts} /> : null}
+      {paareFormat ? <PaareSzene d={p.paare!} starts={starts} gesamt={gesamt} /> : null}
       {einSatz && !szenenFormat && !paareFormat ? <SatzSzene satz={p.satz || p.hook} grenzen={starts} gesamt={gesamt} zeiten={p.wortZeiten} /> : null}
       {szenenFormat ? <SzenenFolge p={p} starts={starts} d={d} gesamt={gesamt} /> : null}
       {teile.map((t, i) => (

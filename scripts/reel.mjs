@@ -264,10 +264,13 @@ if (eintrag.format === 'szenen') {
 }
 if (istPaare) {
   ZIEL_MIN = 9; ZIEL_MAX = 12.5;
-  const paare = teile.map((t) => {
+  const paare = teile.map((t, i) => {
     const x = t.match(/^(\p{L}+) und (\p{L}+)\.\s*(.+)$/u);
     if (!x || !ZEICHEN.includes(x[1]) || !ZEICHEN.includes(x[2])) throw new Error('Paar nicht erkannt: ' + t);
-    return { a: x[1], b: x[2], text: x[3] };
+    // Bild, ab dem jeder Satz des Spruchs gesprochen wird
+    let ab = t.length - x[3].length;
+    const satzAb = x[3].split(/(?<=\.)\s+/).map((z) => { const b = Math.round((zeit(pos[i] + ab) - ton[i].start) * FPS); ab += z.length + 1; return b; });
+    return { a: x[1], b: x[2], text: x[3], satzAb };
   });
   props.paare = { titel: eintrag.hook, paare, teilen: eintrag.ende };
   szenen[szenen.length - 1] += 18; // kurz stehen lassen, damit man die ganze Liste sieht
