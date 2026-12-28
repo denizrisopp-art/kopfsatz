@@ -37,7 +37,7 @@ if (aufnahme === '-') {
   for (let i = 0; i + 1 < grenzen.length; i++) neu.set(pcm.subarray(grenzen[i], grenzen[i + 1]), grenzen[i] + i * stille);
   const um = (t) => t + LUFT * schnitte.filter((x) => x <= t).length;
   zS = zS.map(um); zE = zE.map(um);
-  audio = 'stimme-zeichen.mp3';
+  audio = `stimme-zeichen-${path.basename(plan, '.json')}.mp3`;
   schreibeMp3(neu, path.join('public', audio));
 }
 let p = 0;
@@ -52,4 +52,4 @@ const serveUrl = await bundle({ entryPoint: path.resolve('src/zeichen-index.tsx'
 const browserExecutable = process.env.BROWSER_PFAD || undefined;
 const composition = await selectComposition({ browserExecutable, serveUrl, id: 'Zeichen', inputProps: props });
 if (nurBilder) for (const [i, s] of szenen.entries()) await renderStill({ browserExecutable, composition, serveUrl, frame: s.von + s.dauer - 3, output: `${ausgabe}-${i + 1}.png`, inputProps: props, scale: 0.4 });
-else await renderMedia({ browserExecutable, composition, serveUrl, codec: 'h264', outputLocation: ausgabe, inputProps: props, crf: 20, audioBitrate: '192k', concurrency: 4 });
+else await renderMedia({ browserExecutable, composition, serveUrl, codec: 'h264', outputLocation: ausgabe, inputProps: props, crf: 20, audioBitrate: '192k', concurrency: Number(process.env.KERNE || 4) });
