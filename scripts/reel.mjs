@@ -1,5 +1,6 @@
 // Kopfsatz: baut das Reel des Tages.
 // Ablauf: nächsten geprüften Eintrag aus bank/zitate.json nehmen -> Stimme über n8n (ElevenLabs) -> Szenen nach Stimme timen -> Remotion -> out/reel.mp4
+import { kuerzePausen, lesePcm, schaetzeZeiten, schreibeMp3 } from './stimme.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
@@ -64,12 +65,18 @@ const volltext = glatt(eintrag.sprechtext).join(' ');
 // Bank-Feld `bildteile` = derselbe Text in mehr Teilen, je Teil eine Szene. Fehlt es, gelten die 7 Sprechteile.
 const teile = eintrag.bildteile ? glatt(eintrag.bildteile) : glatt(eintrag.sprechtext);
 if (teile.join(' ') !== volltext) throw new Error('bildteile und sprechtext haben nicht denselben Text: ' + eintrag.id);
-const antwort = await fetch(process.env.N8N_STIMME_URL, {
-  method: 'POST',
-  headers: { 'content-type': 'application/json' },
-  body: JSON.stringify({ id: eintrag.id }),
-});
-const tts = await antwort.json().catch(() => ({}));
+// Seit 28.12.: Bank-Feld `stimme_datei` (Pfad im Repo) = fertige Aufnahme, z. B. Mark Albrecht aus ElevenLabs. Dann wird n8n nicht gefragt.
+let tts;
+if (eintrag.stimme_datei) {
+  tts = { audio_base64: fs.readFileSync(eintrag.stimme_datei).toString('base64'), alignment: schaetzeZeiten(lesePcm(eintrag.stimme_datei), volltext), modell: eintrag.stimme_datei };
+} else {
+  const antwort = await fetch(process.env.N8N_STIMME_URL, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ id: eintrag.id }),
+  });
+  tts = await antwort.json().catch(() => ({}));
+}
 if (!tts.audio_base64 || !tts.alignment) throw new Error('Stimme fehlt: ' + JSON.stringify(tts).slice(0, 300));
 if (tts.text && tts.text !== volltext) console.log('Hinweis: Text aus n8n weicht ab');
 const pub = path.resolve('public');
@@ -85,8 +92,18 @@ if (TEMPO !== 1) {
 }
 console.log('Stimme:', tts.modell || 'unbekannt', '| Tempo', TEMPO);
 const al = tts.alignment;
-const zS = al.character_start_times_seconds.map((x) => x / TEMPO);
-const zE = al.character_end_times_seconds.map((x) => x / TEMPO);
+let zS = al.character_start_times_seconds.map((x) => x / TEMPO);
+let zE = al.character_end_times_seconds.map((x) => x / TEMPO);
+// Seit 28.12.: Die Stimme macht nach jedem kurzen Satz eine lange Pause, das erste Paare-Reel wurde so 14,1 s lang.
+// Nur bei „paare“ werden Pausen auf 0,2 s gekürzt. Das Sprechtempo selbst bleibt unverändert.
+if (eintrag.format === 'paare') {
+  const mp3 = path.join(pub, 'stimme.mp3');
+  const kurz = kuerzePausen(lesePcm(mp3), 0.2);
+  schreibeMp3(kurz.pcm, mp3);
+  zS = zS.map(kurz.zeit);
+  zE = zE.map(kurz.zeit);
+  console.log(`Pausen gekürzt um ${kurz.gekuerzt.toFixed(2)} s`);
+}
 const ende = zE[zE.length - 1];
 
 // 2) Szenen nach der Stimme timen
