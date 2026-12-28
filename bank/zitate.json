@@ -2867,7 +2867,397 @@
   "eingeplant_am": "2026-12-27"
  },
  {
-  "id": "2026-12-28-kontakt",
+  "id": "2026-12-28-eifersucht-paare",
+  "modus": "sterne",
+  "serie": "Sternzeichen-Paare",
+  "hook": "So *eifersüchtig* sind diese Sternzeichen-Paare",
+  "caption": "",
+  "hashtags": "#sternzeichen #sternzeichenpaare #eifersucht #horoskop",
+  "caption_tiktok": "",
+  "themenfeld": "Paare",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-28",
+  "format": "bildpost",
+  "variante": "paare_bildpost",
+  "fertig_video": "paare/2026-12-28-eifersucht/post.mp4",
+  "notiz": "Deniz, 28.12.: heute 19 Uhr dieser Paare-Post statt des Reels. Video vom Paare-Thread."
+ },
+ {
+  "id": "2026-12-29-zurueck",
+  "modus": "sterne",
+  "serie": "Sterne-Ranking",
+  "hook": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
+  "hook_alt": "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
+  "zitat": "*Schütze.* Kommt zurück. Und geht wieder.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "*Skorpion.* War nie weg. Nur leise.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "*Krebs.* Hat noch deinen Schlüssel. Und schon gekocht.",
+  "urteil": "teilweise",
+  "tipp": "Hat noch deinen Schlüssel. Und schon gekocht.",
+  "ende": "Schick das dem, der immer wiederkommt.",
+  "etiketten": [
+   "Platz 3",
+   "Platz 2",
+   "Platz 1",
+   "Merke"
+  ],
+  "karte": {
+   "art": "drei",
+   "titel": "Erwischt?",
+   "zeilen": [
+    "Wassermann",
+    "Widder",
+    "Schütze",
+    "Skorpion",
+    "Krebs"
+   ]
+  },
+  "sprechtext": [
+   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
+   "Wassermann. Hat die Trennung vergessen.",
+   "Widder. Macht Schluss. Steht abends vor der Tür.",
+   "Schütze. Kommt zurück. Und geht wieder.",
+   "Skorpion. War nie weg. Nur leise.",
+   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht. Der Krebs.",
+   "Schick das dem, der immer wiederkommt."
+  ],
+  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Sternzeichen-Ranking.\n\n5. Wassermann\n4. Widder\n3. Schütze\n2. Skorpion\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der immer wiederkommt.\n\nMorgen: Wenn diese Paare nicht mehr reden.",
+  "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "themenfeld": "Ranking",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-27",
+  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
+  "format": "szenen",
+  "satz": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
+  "variante": "serie_zurueck",
+  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der immer wiederkommt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "bildteile": [
+   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
+   "Wassermann. Hat die Trennung vergessen.",
+   "Widder. Macht Schluss. Steht abends vor der Tür.",
+   "Schütze. Kommt zurück. Und geht wieder.",
+   "Skorpion. War nie weg. Nur leise.",
+   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht.",
+   "Der Krebs.",
+   "Schick das dem, der immer wiederkommt."
+  ],
+  "rangliste": {
+   "pegel": "Comeback-Quote",
+   "werte": [
+    52,
+    64,
+    76,
+    86,
+    96
+   ],
+   "motive": [
+    [
+     "exclamation-question-mark"
+    ],
+    [
+     "door"
+    ],
+    [
+     "backpack",
+     "repeat-button"
+    ],
+    [
+     "eyes"
+    ],
+    [
+     "key",
+     "pot-of-food"
+    ]
+   ],
+   "hook": [
+    "door",
+    "broken-heart"
+   ],
+   "titel": "Wer kommt *IMMER* zurück?"
+  }
+ },
+ {
+  "id": "2026-12-30-reden",
+  "modus": "sterne",
+  "serie": "Sternzeichen-Paare",
+  "hook": "Wenn diese Paare nicht mehr *reden*",
+  "hook_alt": "Wenn diese Paare nicht mehr reden",
+  "zitat": "Zwillinge und Skorpion. Einer schafft zwei Minuten. Einer zwei Monate.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Stier und Jungfrau. Keiner redet. Beide putzen.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Löwe und Krebs. Beide schmollen. Laut.",
+  "urteil": "teilweise",
+  "tipp": "Löwe und Krebs. Beide schmollen. Laut.",
+  "ende": "Schick’s dem, der schweigt.",
+  "etiketten": [
+   "Paar 1",
+   "Paar 2",
+   "Paar 3",
+   "Merke"
+  ],
+  "sprechtext": [
+   "Zwillinge und Skorpion.",
+   "Einer schafft zwei Minuten.",
+   "Einer zwei Monate.",
+   "Stier und Jungfrau.",
+   "Keiner redet. Beide putzen.",
+   "Löwe und Krebs.",
+   "Beide schmollen. Laut."
+  ],
+  "bildteile": [
+   "Zwillinge und Skorpion. Einer schafft zwei Minuten. Einer zwei Monate.",
+   "Stier und Jungfrau. Keiner redet. Beide putzen.",
+   "Löwe und Krebs. Beide schmollen. Laut."
+  ],
+  "caption": "Sternzeichen-Paare: Wenn diese Paare nicht mehr reden.\n\nZwillinge + Skorpion: Einer schafft zwei Minuten. Einer zwei Monate.\nStier + Jungfrau: Keiner redet. Beide putzen.\nLöwe + Krebs: Beide schmollen. Laut.\n\nWer hält es bei euch länger aus?\n\nSchick’s dem, der schweigt.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "themenfeld": "Paare",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-28",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "format": "paare",
+  "satz": "Wenn diese Paare nicht mehr *reden*",
+  "variante": "paare_kurz",
+  "caption_tiktok": "Wer hält es bei euch länger aus?\nSternzeichen Paare: Wenn diese Paare nicht mehr reden.\nSchick’s dem, der schweigt. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+ },
+ {
+  "id": "2026-12-31-silvester",
+  "modus": "sterne",
+  "serie": "Sternzeichen-Paare",
+  "hook": "Diese Paare heute an *Silvester*",
+  "hook_alt": "Diese Paare heute an Silvester",
+  "zitat": "Stier und Fische. Einer schläft um zehn. Einer weint um zwölf.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Löwe und Waage. Beide stehen im Bad. Seit acht.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Widder und Schütze. Einer zündet. Einer rennt.",
+  "urteil": "teilweise",
+  "tipp": "Widder und Schütze. Einer zündet. Einer rennt.",
+  "ende": "Schick’s deinem Silvester-Date.",
+  "etiketten": [
+   "Paar 1",
+   "Paar 2",
+   "Paar 3",
+   "Merke"
+  ],
+  "sprechtext": [
+   "Stier und Fische.",
+   "Einer schläft um zehn.",
+   "Einer weint um zwölf.",
+   "Löwe und Waage.",
+   "Beide stehen im Bad. Seit acht.",
+   "Widder und Schütze.",
+   "Einer zündet. Einer rennt."
+  ],
+  "bildteile": [
+   "Stier und Fische. Einer schläft um zehn. Einer weint um zwölf.",
+   "Löwe und Waage. Beide stehen im Bad. Seit acht.",
+   "Widder und Schütze. Einer zündet. Einer rennt."
+  ],
+  "caption": "Sternzeichen-Paare: Diese Paare heute an Silvester.\n\nStier + Fische: Einer schläft um zehn. Einer weint um zwölf.\nLöwe + Waage: Beide stehen im Bad. Seit acht.\nWidder + Schütze: Einer zündet. Einer rennt.\n\nWer schläft bei euch vor Mitternacht ein?\n\nSchick’s deinem Silvester-Date.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "themenfeld": "Paare",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-28",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "format": "paare",
+  "satz": "Diese Paare heute an *Silvester*",
+  "variante": "paare_kurz",
+  "caption_tiktok": "Wer schläft bei euch vor Mitternacht ein?\nSternzeichen Paare: Diese Paare heute an Silvester.\nSchick’s deinem Silvester-Date. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-01-neujahr",
+  "modus": "sterne",
+  "serie": "Sternzeichen-Paare",
+  "hook": "Diese Paare heute an *Neujahr*",
+  "hook_alt": "Diese Paare heute an Neujahr",
+  "zitat": "Jungfrau und Zwillinge. Einer hat Pläne. Einer hat Kater.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Widder und Steinbock. Einer joggt. Einer arbeitet.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Krebs und Wassermann. Einer schreibt allen. Einer keinem.",
+  "urteil": "teilweise",
+  "tipp": "Krebs und Wassermann. Einer schreibt allen. Einer keinem.",
+  "ende": "Schick’s dem mit dem Kater.",
+  "etiketten": [
+   "Paar 1",
+   "Paar 2",
+   "Paar 3",
+   "Merke"
+  ],
+  "sprechtext": [
+   "Jungfrau und Zwillinge.",
+   "Einer hat Pläne.",
+   "Einer hat Kater.",
+   "Widder und Steinbock.",
+   "Einer joggt. Einer arbeitet.",
+   "Krebs und Wassermann.",
+   "Einer schreibt allen. Einer keinem."
+  ],
+  "bildteile": [
+   "Jungfrau und Zwillinge. Einer hat Pläne. Einer hat Kater.",
+   "Widder und Steinbock. Einer joggt. Einer arbeitet.",
+   "Krebs und Wassermann. Einer schreibt allen. Einer keinem."
+  ],
+  "caption": "Sternzeichen-Paare: Diese Paare heute an Neujahr.\n\nJungfrau + Zwillinge: Einer hat Pläne. Einer hat Kater.\nWidder + Steinbock: Einer joggt. Einer arbeitet.\nKrebs + Wassermann: Einer schreibt allen. Einer keinem.\n\nWer von euch hat Pläne und wer den Kater?\n\nSchick’s dem mit dem Kater.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "themenfeld": "Paare",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-28",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "format": "paare",
+  "satz": "Diese Paare heute an *Neujahr*",
+  "variante": "paare_kurz",
+  "caption_tiktok": "Wer von euch hat Pläne und wer den Kater?\nSternzeichen Paare: Diese Paare heute an Neujahr.\nSchick’s dem mit dem Kater. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-02-schluss",
+  "modus": "sterne",
+  "serie": "Sternzeichen-Paare",
+  "hook": "Wenn diese Paare *Schluss* machen",
+  "hook_alt": "Wenn diese Paare Schluss machen",
+  "zitat": "Widder und Skorpion. Einer knallt die Tür. Einer hat den Schlüssel.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Löwe und Stier. Getrennt. Keiner zieht aus.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Zwillinge und Fische. Einer datet. Einer hört Adele.",
+  "urteil": "teilweise",
+  "tipp": "Zwillinge und Fische. Einer datet. Einer hört Adele.",
+  "ende": "Schick’s dem mit dem Schlüssel.",
+  "etiketten": [
+   "Paar 1",
+   "Paar 2",
+   "Paar 3",
+   "Merke"
+  ],
+  "sprechtext": [
+   "Widder und Skorpion.",
+   "Einer knallt die Tür.",
+   "Einer hat den Schlüssel.",
+   "Löwe und Stier.",
+   "Getrennt. Keiner zieht aus.",
+   "Zwillinge und Fische.",
+   "Einer datet. Einer hört Adele."
+  ],
+  "bildteile": [
+   "Widder und Skorpion. Einer knallt die Tür. Einer hat den Schlüssel.",
+   "Löwe und Stier. Getrennt. Keiner zieht aus.",
+   "Zwillinge und Fische. Einer datet. Einer hört Adele."
+  ],
+  "caption": "Sternzeichen-Paare: Wenn diese Paare Schluss machen.\n\nWidder + Skorpion: Einer knallt die Tür. Einer hat den Schlüssel.\nLöwe + Stier: Getrennt. Keiner zieht aus.\nZwillinge + Fische: Einer datet. Einer hört Adele.\n\nWer knallt bei euch die Tür?\n\nSchick’s dem mit dem Schlüssel.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "themenfeld": "Paare",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-28",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "format": "paare",
+  "satz": "Wenn diese Paare *Schluss* machen",
+  "variante": "paare_kurz",
+  "caption_tiktok": "Wer knallt bei euch die Tür?\nSternzeichen Paare: Wenn diese Paare Schluss machen.\nSchick’s dem mit dem Schlüssel. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-03-vermissen",
+  "modus": "sterne",
+  "serie": "Sternzeichen-Paare",
+  "hook": "Wenn diese Paare sich *vermissen*",
+  "hook_alt": "Wenn diese Paare sich vermissen",
+  "zitat": "Skorpion und Krebs. Keiner gibt es zu. Beide sind online.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "Löwe und Zwillinge. Beide posten. Extra.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "Jungfrau und Schütze. Einer zählt Tage. Einer packt.",
+  "urteil": "teilweise",
+  "tipp": "Jungfrau und Schütze. Einer zählt Tage. Einer packt.",
+  "ende": "Schick’s dem, den du vermisst.",
+  "etiketten": [
+   "Paar 1",
+   "Paar 2",
+   "Paar 3",
+   "Merke"
+  ],
+  "sprechtext": [
+   "Skorpion und Krebs.",
+   "Keiner gibt es zu.",
+   "Beide sind online.",
+   "Löwe und Zwillinge.",
+   "Beide posten. Extra.",
+   "Jungfrau und Schütze.",
+   "Einer zählt Tage. Einer packt."
+  ],
+  "bildteile": [
+   "Skorpion und Krebs. Keiner gibt es zu. Beide sind online.",
+   "Löwe und Zwillinge. Beide posten. Extra.",
+   "Jungfrau und Schütze. Einer zählt Tage. Einer packt."
+  ],
+  "caption": "Sternzeichen-Paare: Wenn diese Paare sich vermissen.\n\nSkorpion + Krebs: Keiner gibt es zu. Beide sind online.\nLöwe + Zwillinge: Beide posten. Extra.\nJungfrau + Schütze: Einer zählt Tage. Einer packt.\n\nWer gibt es bei euch zuerst zu?\n\nSchick’s dem, den du vermisst.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
+  "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
+  "themenfeld": "Paare",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-28",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "format": "paare",
+  "satz": "Wenn diese Paare sich *vermissen*",
+  "variante": "paare_kurz",
+  "caption_tiktok": "Wer gibt es bei euch zuerst zu?\nSternzeichen Paare: Wenn diese Paare sich vermissen.\nSchick’s dem, den du vermisst. Euer Paar fehlt? Schreib es drunter.\n#sternzeichen #sternzeichenpaare #astrologie #horoskop"
+ },
+ {
+  "id": "2027-01-04-kontakt",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Kontaktabbruch! Welches Sternzeichen schreibt *ZUERST?*",
@@ -2915,7 +3305,7 @@
    "Und Platz eins? Schreibt: Falscher Chat. War er nicht. Der Schütze.",
    "Schick das dem, der gerade nicht schreibt."
   ],
-  "caption": "Wer schreibt nach dem Kontaktabbruch zuerst? Sternzeichen-Ranking.\n\n5. Steinbock\n4. Löwe\n3. Waage\n2. Fische\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der gerade nicht schreibt.\n\nMorgen: Welche Sternzeichen nach einer Trennung zurückkommen.",
+  "caption": "Wer schreibt nach dem Kontaktabbruch zuerst? Sternzeichen-Ranking.\n\n5. Steinbock\n4. Löwe\n3. Waage\n2. Fische\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der gerade nicht schreibt.\n\nMorgen: Sternzeichen, die sich lieben, aber nicht miteinander können.",
   "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
   "themenfeld": "Ranking",
   "status": "geprueft",
@@ -2972,111 +3362,7 @@
   }
  },
  {
-  "id": "2026-12-29-zurueck",
-  "modus": "sterne",
-  "serie": "Sterne-Ranking",
-  "hook": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
-  "hook_alt": "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
-  "zitat": "*Schütze.* Kommt zurück. Und geht wieder.",
-  "autor": "",
-  "jahr": "",
-  "werk": "",
-  "fundstelle_link": "",
-  "rechtschreibung_modernisiert": "nein",
-  "uebersetzung": "original",
-  "gemeint": "*Skorpion.* War nie weg. Nur leise.",
-  "fakt_zahl": 0,
-  "fakt_einheit": "",
-  "fakt_text": "",
-  "fakt_quelle": "",
-  "fakt_link": "",
-  "aber": "*Krebs.* Hat noch deinen Schlüssel. Und schon gekocht.",
-  "urteil": "teilweise",
-  "tipp": "Hat noch deinen Schlüssel. Und schon gekocht.",
-  "ende": "Schick das dem, der immer wiederkommt.",
-  "etiketten": [
-   "Platz 3",
-   "Platz 2",
-   "Platz 1",
-   "Merke"
-  ],
-  "karte": {
-   "art": "drei",
-   "titel": "Erwischt?",
-   "zeilen": [
-    "Wassermann",
-    "Widder",
-    "Schütze",
-    "Skorpion",
-    "Krebs"
-   ]
-  },
-  "sprechtext": [
-   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
-   "Wassermann. Hat die Trennung vergessen.",
-   "Widder. Macht Schluss. Steht abends vor der Tür.",
-   "Schütze. Kommt zurück. Und geht wieder.",
-   "Skorpion. War nie weg. Nur leise.",
-   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht. Der Krebs.",
-   "Schick das dem, der immer wiederkommt."
-  ],
-  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Sternzeichen-Ranking.\n\n5. Wassermann\n4. Widder\n3. Schütze\n2. Skorpion\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der immer wiederkommt.\n\nMorgen: Sternzeichen, die sich lieben, aber nicht miteinander können.",
-  "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
-  "themenfeld": "Ranking",
-  "status": "geprueft",
-  "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
-  "format": "szenen",
-  "satz": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
-  "variante": "serie_zurueck",
-  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der immer wiederkommt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
-  "bildteile": [
-   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
-   "Wassermann. Hat die Trennung vergessen.",
-   "Widder. Macht Schluss. Steht abends vor der Tür.",
-   "Schütze. Kommt zurück. Und geht wieder.",
-   "Skorpion. War nie weg. Nur leise.",
-   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht.",
-   "Der Krebs.",
-   "Schick das dem, der immer wiederkommt."
-  ],
-  "rangliste": {
-   "pegel": "Comeback-Quote",
-   "werte": [
-    52,
-    64,
-    76,
-    86,
-    96
-   ],
-   "motive": [
-    [
-     "exclamation-question-mark"
-    ],
-    [
-     "door"
-    ],
-    [
-     "backpack",
-     "repeat-button"
-    ],
-    [
-     "eyes"
-    ],
-    [
-     "key",
-     "pot-of-food"
-    ]
-   ],
-   "hook": [
-    "door",
-    "broken-heart"
-   ],
-   "titel": "Wer kommt *IMMER* zurück?"
-  }
- },
- {
-  "id": "2026-12-30-lieben",
+  "id": "2027-01-05-lieben",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen lieben sich. Und schaffen es *NIE* miteinander.",
@@ -3173,7 +3459,7 @@
   }
  },
  {
-  "id": "2026-12-31-dating",
+  "id": "2027-01-06-dating",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Sternzeichen beim Dating: die *GEFÄHRLICHSTEN* Kombinationen.",
@@ -3270,7 +3556,7 @@
   }
  },
  {
-  "id": "2027-01-01-zerstoeren",
+  "id": "2027-01-07-zerstoeren",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen zerstören sich *EMOTIONAL.* Aus Liebe.",
@@ -3367,7 +3653,7 @@
   }
  },
  {
-  "id": "2027-01-02-luegen",
+  "id": "2027-01-08-luegen",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen lügen am *BESTEN.* Ist deins dabei?",
@@ -3469,7 +3755,7 @@
   }
  },
  {
-  "id": "2027-01-03-eifersucht",
+  "id": "2027-01-09-eifersucht",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Eifersucht! Dieses Sternzeichen kennt *JEDEN* deiner Likes.",
@@ -3571,7 +3857,7 @@
   }
  },
  {
-  "id": "2027-01-04-kontakt",
+  "id": "2027-01-10-kontakt",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Kontaktabbruch? Dieses Sternzeichen hält *KEINE* zwei Minuten durch.",
@@ -3674,7 +3960,7 @@
   }
  },
  {
-  "id": "2027-01-05-zurueck",
+  "id": "2027-01-11-zurueck",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Weg ist weg. Diese Sternzeichen kommen *NIE* zurück. Außer Platz eins.",
@@ -3778,7 +4064,7 @@
   }
  },
  {
-  "id": "2027-01-06-lieben",
+  "id": "2027-01-12-lieben",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen lieben sich *WIRKLICH.* Nur nie sehr lange.",
@@ -3875,7 +4161,7 @@
   }
  },
  {
-  "id": "2027-01-07-dating",
+  "id": "2027-01-13-dating",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Erstes Date, *HÖCHSTE* Gefahr. Diese Sternzeichen sollten es lassen.",
@@ -3972,7 +4258,7 @@
   }
  },
  {
-  "id": "2027-01-08-zerstoeren",
+  "id": "2027-01-14-zerstoeren",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese Sternzeichen machen sich *FERTIG.* Und nennen es Liebe.",
@@ -4819,7 +5105,7 @@
   "caption_tiktok": "Wassermann Sternzeichen: Du streitest mit deinem Wassermann. Er findet das SPANNEND.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Wassermann.\n#sternzeichen #wassermann #astrologie #horoskop"
  },
  {
-  "id": "2027-01-09-widder-kopfsatz-2",
+  "id": "2027-01-15-widder-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Widder sind die *Ungeduldigsten* von allen. Zwei Minuten Warten sind Folter.",
@@ -4874,7 +5160,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-10-loewe-kopfsatz-2",
+  "id": "2027-01-16-loewe-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Löwen sind die größten *Selbstdarsteller*. Von allen.",
@@ -4929,7 +5215,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-11-fische-kopfsatz-2",
+  "id": "2027-01-17-fische-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Fische verlieben sich in *jeden*, der nett zu ihnen ist.",
@@ -4984,7 +5270,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-12-stier-kopfsatz-2",
+  "id": "2027-01-18-stier-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Stiere teilen *ALLES*. Außer ihr Essen.",
@@ -5039,7 +5325,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-13-drei-drama",
+  "id": "2027-01-19-drei-drama",
   "modus": "sterne",
   "serie": "Sterne-Ranking",
   "hook": "Diese 3 Sternzeichen machen aus *ALLEM* ein Drama.",
@@ -5098,7 +5384,7 @@
   "eingeplant_am": "2026-12-16"
  },
  {
-  "id": "2027-01-14-wassermann-kopfsatz-2",
+  "id": "2027-01-20-wassermann-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Wassermänner verschwinden. Und melden sich nach drei Wochen mit einem *Meme*.",
@@ -5153,7 +5439,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-15-waage-kopfsatz-2",
+  "id": "2027-01-21-waage-kopfsatz-2",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Waagen sagen IMMER, es ist egal. Es ist *NIE* egal.",
@@ -5208,7 +5494,7 @@
   "eingeplant_am": "2026-12-21"
  },
  {
-  "id": "2027-01-16-zwillinge-kopfsatz-3",
+  "id": "2027-01-22-zwillinge-kopfsatz-3",
   "modus": "sterne",
   "serie": "Der Kopfsatz von …",
   "hook": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",
