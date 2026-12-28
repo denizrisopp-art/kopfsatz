@@ -93,7 +93,7 @@ function stimmeDirekt(text) {
   return fetch(`https://api.elevenlabs.io/v1/text-to-speech/${stimme_id}/with-timestamps?output_format=mp3_44100_128`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'xi-api-key': process.env.ELEVENLABS_API_KEY },
-    body: JSON.stringify({ text, model_id: modell, language_code: 'de' }),
+    body: JSON.stringify({ text, model_id: modell, language_code: 'de', voice_settings: { stability: 0.5, similarity_boost: 0.75 } }),
   });
 }
 if (!tts.audio_base64 || !tts.alignment) throw new Error('Stimme fehlt: ' + JSON.stringify(tts).slice(0, 300));
