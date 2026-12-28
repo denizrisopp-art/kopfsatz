@@ -1,0 +1,105 @@
+name: Kopfsatz Reel ohne n8n
+# Neuer Weg: Stimme direkt von ElevenLabs, Posten über Buffer. Plant einen Tag im Voraus, deshalb schaden verspätete Starts nicht.
+# Aus, solange betrieb.json direkt_ab null ist. Secrets (trägt nur Deniz ein): ELEVENLABS_API_KEY, BUFFER_API_KEY.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+    - cron: '47 9 * * *'
+    - cron: '7 15 * * *'
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: 'Probe: Verbindung prüfen und Reel bauen, nichts in Buffer planen'
+        type: boolean
+        default: true
+      eintrag:
+        description: 'Nur für die Probe: Eintrag (id), leer = nur Verbindung prüfen'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: reel
+  cancel-in-progress: false
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PROBE: ${{ github.event_name == 'workflow_dispatch' && inputs.probe }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buffer-Verbindung prüfen (nur Probe)
+        if: env.PROBE == 'true'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node scripts/planen.mjs verbindung
+      - name: Was ist fällig?
+        id: faellig
+        env:
+          EINTRAG: ${{ inputs.eintrag }}
+        run: |
+          if [ "$PROBE" = "true" ]; then echo "id=$EINTRAG" >> "$GITHUB_OUTPUT"; else node scripts/planen.mjs faellig; fi
+      - name: Schriften bereitstellen
+        if: steps.faellig.outputs.id != ''
+        run: |
+          npm install --no-audit --no-fund
+          mkdir -p public/fonts
+          cp node_modules/@fontsource/geist-sans/files/geist-sans-latin-{400,500,600,700,800}-normal.woff2 public/fonts/
+          cp node_modules/@fontsource/instrument-serif/files/instrument-serif-latin{,-ext}-400-{normal,italic}.woff2 public/fonts/
+      - name: Reel bauen
+        if: steps.faellig.outputs.id != ''
+        id: bau
+        env:
+          WEG: direkt
+          EINTRAG_ID: ${{ steps.faellig.outputs.id }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: node scripts/reel.mjs
+      - name: Probe-Video zum Ansehen
+        if: env.PROBE == 'true' && steps.bau.outputs.fertig == 'ja'
+        uses: actions/upload-artifact@v4
+        with:
+          name: probe-reel
+          path: out/reel.mp4
+          retention-days: 7
+      - name: Kein Video gebaut
+        if: env.PROBE != 'true' && steps.faellig.outputs.id != '' && steps.bau.outputs.fertig != 'ja'
+        run: echo "::error::Für den fälligen Tag gibt es kein Video" && exit 1
+      - name: Video ablegen und in Buffer planen
+        if: env.PROBE != 'true' && steps.bau.outputs.fertig == 'ja'
+        env:
+          ID: ${{ steps.bau.outputs.id }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          git config user.name "kopfsatz-maschine"
+          git config user.email "kopfsatz-maschine@users.noreply.github.com"
+          DATEI="videos/$ID-$(date +%H%M%S).mp4"
+          cp out/reel.mp4 "$DATEI"
+          git add "$DATEI"
+          git commit -m "Reel $ID (direkt)"
+          git pull --rebase
+          git push
+          node scripts/planen.mjs reel "$ID" "https://raw.githubusercontent.com/denizrisopp-art/kopfsatz/$(git rev-parse HEAD)/$DATEI"
+          git add bank/zitate.json
+          git commit -m "Reel $ID in Buffer eingeplant"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
+      - name: Sonntags-Karussell planen
+        if: ${{ !cancelled() && env.PROBE != 'true' }}
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          node scripts/planen.mjs karussell
+          if [ -n "$(git status --porcelain karussell)" ]; then
+            git config user.name "kopfsatz-maschine"
+            git config user.email "kopfsatz-maschine@users.noreply.github.com"
+            git add karussell
+            git commit -m "Karussell in Buffer eingeplant"
+            for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+            exit 1
+          fi

@@ -5,6 +5,7 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { bundle } from '@remotion/bundler';
 import { renderMedia, renderStill, selectComposition } from '@remotion/renderer';
+import { berlinTag, betrieb, direktFuer } from './betrieb.mjs';
 
 const FPS = 30;
 const MIN = [45, 110, 60, 150, 54, 66, 66]; // Mindestlänge je Szene in Bildern
@@ -13,6 +14,13 @@ const MIN_SATZ = [1, 1, 1, 1, 1, 1, 1]; // seit 11.12.: Ein-Satz-Format, Länge 
 let ZIEL_MIN = 15, ZIEL_MAX = 25; // seit 14.12. (Flocke, von Deniz übernommen): strikt 15 bis 25 Sekunden
 const bank = JSON.parse(fs.readFileSync('bank/zitate.json', 'utf8'));
 const wunsch = (process.env.EINTRAG_ID || '').trim();
+// Seit 28.12.: Schalter betrieb.json. Gehört der heutige Tag dem neuen Weg (reel-direkt.yml), gibt der alte nichts mehr an n8n.
+const DIREKT = process.env.WEG === 'direkt';
+if (!DIREKT && process.env.TESTLAUF !== 'true' && direktFuer(berlinTag())) {
+  console.log('NEUER_WEG: dieser Tag läuft über reel-direkt.yml');
+  fs.appendFileSync(process.env.GITHUB_OUTPUT || '/dev/null', 'fertig=nein\n');
+  process.exit(0);
+}
 // Seit 08.12.: drei Zeitpläne am Tag, weil GitHub geplante Läufe oft 9 bis 13 Stunden zu spät startet (07.12.: 20:54 Berlin).
 // Ein geplanter Lauf rendert nur, wenn heute (UTC-Datum, wie eingeplant_am geschrieben wird) noch kein Reel eingeplant ist.
 // Geprüft am neuesten Stand von main, nicht am Checkout, damit zwei kurz nacheinander gestartete Läufe nicht doppelt rendern.
@@ -57,18 +65,29 @@ if (eintrag.fertig_video) {
 if (!Array.isArray(eintrag.sprechtext) || eintrag.sprechtext.length !== 7) throw new Error('sprechtext muss 7 Teile haben: ' + eintrag.id);
 console.log('Eintrag:', eintrag.id);
 
-// 1) Stimme mit Zeitstempeln (n8n ruft ElevenLabs auf, der Schlüssel bleibt in n8n)
+// 1) Stimme mit Zeitstempeln: alter Weg über n8n, neuer Weg (WEG=direkt) direkt bei ElevenLabs
 const glatt = (l) => l.map((t) => String(t).replace(/\s+/g, ' ').trim());
 const volltext = glatt(eintrag.sprechtext).join(' ');
 // Seit 27.12. (Ranking mit 6 Plätzen): n8n verlangt 7 Sprechteile, das Bild darf feiner schneiden.
 // Bank-Feld `bildteile` = derselbe Text in mehr Teilen, je Teil eine Szene. Fehlt es, gelten die 7 Sprechteile.
 const teile = eintrag.bildteile ? glatt(eintrag.bildteile) : glatt(eintrag.sprechtext);
 if (teile.join(' ') !== volltext) throw new Error('bildteile und sprechtext haben nicht denselben Text: ' + eintrag.id);
-const antwort = await fetch(process.env.N8N_STIMME_URL, {
+const antwort = DIREKT ? await stimmeDirekt(volltext) : await fetch(process.env.N8N_STIMME_URL, {
   method: 'POST',
   headers: { 'content-type': 'application/json' },
   body: JSON.stringify({ id: eintrag.id }),
 });
+// Neuer Weg: ElevenLabs direkt, Schlüssel nur als GitHub-Secret, Stimme und Modell aus betrieb.json
+function stimmeDirekt(text) {
+  const { stimme_id, modell } = betrieb();
+  if (!stimme_id) throw new Error('betrieb.json: stimme_id fehlt');
+  if (!process.env.ELEVENLABS_API_KEY) throw new Error('ELEVENLABS_API_KEY fehlt');
+  return fetch(`https://api.elevenlabs.io/v1/text-to-speech/${stimme_id}/with-timestamps?output_format=mp3_44100_128`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'xi-api-key': process.env.ELEVENLABS_API_KEY },
+    body: JSON.stringify({ text, model_id: modell, language_code: 'de' }),
+  });
+}
 const tts = await antwort.json().catch(() => ({}));
 if (!tts.audio_base64 || !tts.alignment) throw new Error('Stimme fehlt: ' + JSON.stringify(tts).slice(0, 300));
 if (tts.text && tts.text !== volltext) console.log('Hinweis: Text aus n8n weicht ab');

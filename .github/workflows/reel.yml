@@ -43,6 +43,7 @@ jobs:
         id: bau
         env:
           EINTRAG_ID: ${{ inputs.eintrag }}
+          TESTLAUF: ${{ inputs.test }}
         run: node scripts/reel.mjs
       - name: Video ablegen und Eintrag einplanen
         if: steps.bau.outputs.fertig == 'ja'
