@@ -2944,111 +2944,6 @@
   ]
  },
  {
-  "id": "2026-12-29-zurueck",
-  "modus": "sterne",
-  "serie": "Sterne-Ranking",
-  "hook": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
-  "hook_alt": "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
-  "zitat": "*Schütze.* Kommt zurück. Und geht wieder.",
-  "autor": "",
-  "jahr": "",
-  "werk": "",
-  "fundstelle_link": "",
-  "rechtschreibung_modernisiert": "nein",
-  "uebersetzung": "original",
-  "gemeint": "*Skorpion.* War nie weg. Nur leise.",
-  "fakt_zahl": 0,
-  "fakt_einheit": "",
-  "fakt_text": "",
-  "fakt_quelle": "",
-  "fakt_link": "",
-  "aber": "*Krebs.* Hat noch deinen Schlüssel. Und schon gekocht.",
-  "urteil": "teilweise",
-  "tipp": "Hat noch deinen Schlüssel. Und schon gekocht.",
-  "ende": "Schick das dem, der immer wiederkommt.",
-  "etiketten": [
-   "Platz 3",
-   "Platz 2",
-   "Platz 1",
-   "Merke"
-  ],
-  "karte": {
-   "art": "drei",
-   "titel": "Erwischt?",
-   "zeilen": [
-    "Wassermann",
-    "Widder",
-    "Schütze",
-    "Skorpion",
-    "Krebs"
-   ]
-  },
-  "sprechtext": [
-   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
-   "Wassermann. Hat die Trennung vergessen.",
-   "Widder. Macht Schluss. Steht abends vor der Tür.",
-   "Schütze. Kommt zurück. Und geht wieder.",
-   "Skorpion. War nie weg. Nur leise.",
-   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht. Der Krebs.",
-   "Schick das dem, der immer wiederkommt."
-  ],
-  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Sternzeichen-Ranking.\n\n5. Wassermann\n4. Widder\n3. Schütze\n2. Skorpion\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der immer wiederkommt.\n\nMorgen: Wenn diese Paare nicht mehr reden.",
-  "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
-  "themenfeld": "Ranking",
-  "status": "geprueft",
-  "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
-  "format": "szenen",
-  "satz": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
-  "variante": "serie_zurueck",
-  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der immer wiederkommt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
-  "bildteile": [
-   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
-   "Wassermann. Hat die Trennung vergessen.",
-   "Widder. Macht Schluss. Steht abends vor der Tür.",
-   "Schütze. Kommt zurück. Und geht wieder.",
-   "Skorpion. War nie weg. Nur leise.",
-   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht.",
-   "Der Krebs.",
-   "Schick das dem, der immer wiederkommt."
-  ],
-  "rangliste": {
-   "pegel": "Comeback-Quote",
-   "werte": [
-    52,
-    64,
-    76,
-    86,
-    96
-   ],
-   "motive": [
-    [
-     "exclamation-question-mark"
-    ],
-    [
-     "door"
-    ],
-    [
-     "backpack",
-     "repeat-button"
-    ],
-    [
-     "eyes"
-    ],
-    [
-     "key",
-     "pot-of-food"
-    ]
-   ],
-   "hook": [
-    "door",
-    "broken-heart"
-   ],
-   "titel": "Wer kommt *IMMER* zurück?"
-  },
-  "stimme_datei": "stimme/mark/2026-12-29-zurueck.mp3"
- },
- {
   "id": "2026-12-29-zurueck-paare",
   "modus": "sterne",
   "serie": "Sternzeichen-Paare",
@@ -3094,9 +2989,9 @@
   "caption": "Diese Sternzeichenpaare kommen nach der Trennung nicht voneinander los. Wer schaut bei euch noch jede Story? 😂\n\nSchick das dem, der immer wiederkommt.\n\nEuer Paar fehlt? Schreib es in die Kommentare und folg @kopfsatz.\n\nMit KI erstellt.\n\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "hashtags": "",
   "themenfeld": "Paare",
-  "status": "entwurf",
+  "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Vorschau für Deniz (28.12. abends), soll nach seinem OK die Rangliste 2026-12-29-zurueck ersetzen. Bis dahin entwurf.",
+  "notiz": "Deniz 28.12. 20:11: „Ja, Paare-Reel posten“. Ersetzt die Rangliste, die auf den 23.01. rückt.",
   "format": "paare",
   "satz": "Paare, die nicht *loslassen* können",
   "variante": "paare_kurz",
@@ -3106,7 +3001,8 @@
    "Kennst du so einen?",
    "Zum wievielten Mal?",
    "Ertappt?"
-  ]
+  ],
+  "fertig_video": "videos/2026-12-29-zurueck-paare-190802.mp4"
  },
  {
   "id": "2026-12-30-reden",
@@ -5699,5 +5595,110 @@
   "satz": "Zwillinge haben *IMMER* zwei Meinungen. Gleichzeitig.",
   "caption_tiktok": "Zwillinge Sternzeichen: Zwillinge haben IMMER zwei Meinungen. Gleichzeitig.\nWelches Sternzeichen macht das bei dir? Schreib es in die Kommentare.\nSchick das deinem Zwilling.\n#sternzeichen #zwillinge #astrologie #horoskop",
   "eingeplant_am": "2026-12-21"
+ },
+ {
+  "id": "2027-01-23-zurueck",
+  "modus": "sterne",
+  "serie": "Sterne-Ranking",
+  "hook": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
+  "hook_alt": "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
+  "zitat": "*Schütze.* Kommt zurück. Und geht wieder.",
+  "autor": "",
+  "jahr": "",
+  "werk": "",
+  "fundstelle_link": "",
+  "rechtschreibung_modernisiert": "nein",
+  "uebersetzung": "original",
+  "gemeint": "*Skorpion.* War nie weg. Nur leise.",
+  "fakt_zahl": 0,
+  "fakt_einheit": "",
+  "fakt_text": "",
+  "fakt_quelle": "",
+  "fakt_link": "",
+  "aber": "*Krebs.* Hat noch deinen Schlüssel. Und schon gekocht.",
+  "urteil": "teilweise",
+  "tipp": "Hat noch deinen Schlüssel. Und schon gekocht.",
+  "ende": "Schick das dem, der immer wiederkommt.",
+  "etiketten": [
+   "Platz 3",
+   "Platz 2",
+   "Platz 1",
+   "Merke"
+  ],
+  "karte": {
+   "art": "drei",
+   "titel": "Erwischt?",
+   "zeilen": [
+    "Wassermann",
+    "Widder",
+    "Schütze",
+    "Skorpion",
+    "Krebs"
+   ]
+  },
+  "sprechtext": [
+   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
+   "Wassermann. Hat die Trennung vergessen.",
+   "Widder. Macht Schluss. Steht abends vor der Tür.",
+   "Schütze. Kommt zurück. Und geht wieder.",
+   "Skorpion. War nie weg. Nur leise.",
+   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht. Der Krebs.",
+   "Schick das dem, der immer wiederkommt."
+  ],
+  "caption": "Welche Sternzeichen nach einer Trennung zurückkommen. Sternzeichen-Ranking.\n\n5. Wassermann\n4. Widder\n3. Schütze\n2. Skorpion\n1. siehst du im Video\n\nStimmt dein Platz? Ja oder nein.\n\nSchick das dem, der immer wiederkommt.",
+  "hashtags": "#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "themenfeld": "Ranking",
+  "status": "geprueft",
+  "geprueft_am": "2026-12-27",
+  "notiz": "Serie „Welche Sternzeichen nach einer Trennung zurückkommen“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim.",
+  "format": "szenen",
+  "satz": "Diese Sternzeichen kommen nach der Trennung *IMMER* zurück.",
+  "variante": "serie_zurueck",
+  "caption_tiktok": "Sternzeichen Ranking: Welche Sternzeichen nach einer Trennung zurückkommen.\nStimmt dein Platz? Ja oder nein.\nSchick das dem, der immer wiederkommt.\n#sternzeichen #astrologie #horoskop #sternzeichenranking",
+  "bildteile": [
+   "Diese Sternzeichen kommen nach der Trennung IMMER zurück.",
+   "Wassermann. Hat die Trennung vergessen.",
+   "Widder. Macht Schluss. Steht abends vor der Tür.",
+   "Schütze. Kommt zurück. Und geht wieder.",
+   "Skorpion. War nie weg. Nur leise.",
+   "Und Platz eins? Hat noch deinen Schlüssel. Und schon gekocht.",
+   "Der Krebs.",
+   "Schick das dem, der immer wiederkommt."
+  ],
+  "rangliste": {
+   "pegel": "Comeback-Quote",
+   "werte": [
+    52,
+    64,
+    76,
+    86,
+    96
+   ],
+   "motive": [
+    [
+     "exclamation-question-mark"
+    ],
+    [
+     "door"
+    ],
+    [
+     "backpack",
+     "repeat-button"
+    ],
+    [
+     "eyes"
+    ],
+    [
+     "key",
+     "pot-of-food"
+    ]
+   ],
+   "hook": [
+    "door",
+    "broken-heart"
+   ],
+   "titel": "Wer kommt *IMMER* zurück?"
+  },
+  "stimme_datei": "stimme/mark/2026-12-29-zurueck.mp3"
  }
 ]
