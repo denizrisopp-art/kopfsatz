@@ -43,6 +43,7 @@ vergleichen. Format, Szenenfolge oder Look als Ganzes umbauen nur mit ausdrückl
 Paare-Bildposts liefen auf TikTok mit bis zu 58.738 Aufrufen, Reels zuletzt mit 251 bis 291. Darum laufen um 19 Uhr vom 30.12. bis 03.01. kurze
 Paare-Reels. Dieser Abschnitt geht der Länge 15 bis 25 s, der Themenliste und der Schlussfrage in `ANWEISUNGEN.md` vor.
 
+- **29.12., 19 Uhr:** Skorpion-Video (70 s, `zeichen/skorpion-2027.mp4`) statt des Reels, Ausnahme von der Länge (Deniz, 29.12.). „loslassen“ rückt auf den 24.01.
 - **28.12., 19 Uhr:** Paare-Bildpost „eifersüchtig“ statt des Reels (Deniz, 28.12.), Bank-Feld `fertig_video`.
 - **Themen:** 30.12. nicht mehr reden, 31.12. Silvester, 01.01. Neujahr, 02.01. Schluss machen, 03.01. vermissen. Reihenfolge nicht umstellen.
 - **Aufbau (`"format": "paare"`, `src/Paare.tsx`):** 9 bis 12 s, drei Paare, rund 150 bis 165 Zeichen. Überschrift, erster Spruch und alle Namen stehen ab
