@@ -3069,7 +3069,7 @@
   "caption": "Sternzeichen-Paare: Wenn diese Paare nicht mehr reden.\n\nZwillinge + Skorpion: Einer schweigt zwei Minuten. Einer zwei Monate.\nStier + Jungfrau: Keiner redet. Beide putzen.\nLöwe + Krebs: Beide warten. Keiner entschuldigt sich.\n\nWer hält es bei euch länger aus?\n\nSchick’s dem, der schweigt.\n\nEuer Paar fehlt? Schreib es in die Kommentare.",
   "hashtags": "#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "themenfeld": "Paare",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-28",
   "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
   "format": "paare",
@@ -3081,7 +3081,8 @@
    "Kennt ihr das?",
    "Wer gibt zuerst nach?"
   ],
-  "stimme_datei": "stimme/mark/2026-12-30-reden.mp3"
+  "stimme_datei": "stimme/mark/2026-12-30-reden.mp3",
+  "eingeplant_am": "2026-12-30"
  },
  {
   "id": "2026-12-31-silvester",
