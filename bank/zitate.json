@@ -3132,7 +3132,7 @@
   "themenfeld": "Paare",
   "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
   "format": "paare",
   "satz": "Diese Paare heute an *Silvester*",
   "variante": "paare_kurz",
@@ -3142,7 +3142,8 @@
    "Kennst du so zwei?",
    "Wer rennt bei euch?"
   ],
-  "stimme_datei": "stimme/mark/2026-12-31-silvester.mp3"
+  "stimme_datei": "stimme/mark/2026-12-31-silvester.mp3",
+  "fertig_video": "paare/2026-12-31-silvester/post.mp4"
  },
  {
   "id": "2027-01-01-neujahr",
@@ -3192,7 +3193,7 @@
   "themenfeld": "Paare",
   "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
   "format": "paare",
   "satz": "Diese Paare heute an *Neujahr*",
   "variante": "paare_kurz",
@@ -3202,7 +3203,8 @@
    "Kennst du so jemanden?",
    "Wem hast du geschrieben?"
   ],
-  "stimme_datei": "stimme/mark/2027-01-01-neujahr.mp3"
+  "stimme_datei": "stimme/mark/2027-01-01-neujahr.mp3",
+  "fertig_video": "paare/2027-01-01-neujahr/post.mp4"
  },
  {
   "id": "2027-01-02-schluss",
@@ -3252,7 +3254,7 @@
   "themenfeld": "Paare",
   "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
   "format": "paare",
   "satz": "Wenn diese Paare *Schluss* machen",
   "variante": "paare_kurz",
@@ -3262,7 +3264,8 @@
    "Kennst du so ein Ex-Paar?",
    "Wer warst du?"
   ],
-  "stimme_datei": "stimme/mark/2027-01-02-schluss.mp3"
+  "stimme_datei": "stimme/mark/2027-01-02-schluss.mp3",
+  "fertig_video": "paare/2027-01-02-schluss/post.mp4"
  },
  {
   "id": "2027-01-03-vermissen",
@@ -3312,7 +3315,7 @@
   "themenfeld": "Paare",
   "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung.",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
   "format": "paare",
   "satz": "Wenn diese Paare sich *vermissen*",
   "variante": "paare_kurz",
@@ -3322,7 +3325,8 @@
    "Wer fällt dir da ein?",
    "Wer ruft bei euch an?"
   ],
-  "stimme_datei": "stimme/mark/2027-01-03-vermissen.mp3"
+  "stimme_datei": "stimme/mark/2027-01-03-vermissen.mp3",
+  "fertig_video": "paare/2027-01-03-vermissen/post.mp4"
  },
  {
   "id": "2027-01-04-kontakt",
