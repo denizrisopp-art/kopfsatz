@@ -3194,7 +3194,7 @@
   "themenfeld": "Paare",
   "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen. | GESPERRT 31.12.: TikTok-Doppelpost, bis der n8n-Unterablauf geprüft ist. Kein automatischer Post. Freigeben: fertig_video auf den Wert von fertig_video_frei setzen, dann von Hand übergeben.",
   "format": "paare",
   "satz": "Diese Paare heute an *Neujahr*",
   "variante": "paare_kurz",
@@ -3205,7 +3205,8 @@
    "Wem hast du geschrieben?"
   ],
   "stimme_datei": "stimme/mark/2027-01-01-neujahr.mp3",
-  "fertig_video": "paare/2027-01-01-neujahr-19uhr/post.mp4"
+  "fertig_video": "paare/2027-01-01-neujahr-19uhr/GESPERRT.mp4",
+  "fertig_video_frei": "paare/2027-01-01-neujahr-19uhr/post.mp4"
  },
  {
   "id": "2027-01-02-schluss",
@@ -3255,7 +3256,7 @@
   "themenfeld": "Paare",
   "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen. | GESPERRT 31.12.: TikTok-Doppelpost, bis der n8n-Unterablauf geprüft ist. Kein automatischer Post. Freigeben: fertig_video auf den Wert von fertig_video_frei setzen, dann von Hand übergeben.",
   "format": "paare",
   "satz": "Wenn diese Paare *Schluss machen*",
   "variante": "paare_kurz",
@@ -3266,7 +3267,8 @@
    "Wer warst du?"
   ],
   "stimme_datei": "stimme/mark/2027-01-02-schluss.mp3",
-  "fertig_video": "paare/2027-01-02-schluss-machen-19uhr/post.mp4"
+  "fertig_video": "paare/2027-01-02-schluss-machen-19uhr/GESPERRT.mp4",
+  "fertig_video_frei": "paare/2027-01-02-schluss-machen-19uhr/post.mp4"
  },
  {
   "id": "2027-01-03-vermissen",
@@ -3316,7 +3318,7 @@
   "themenfeld": "Paare",
   "status": "geprueft",
   "geprueft_am": "2026-12-28",
-  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
+  "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen. | GESPERRT 31.12.: TikTok-Doppelpost, bis der n8n-Unterablauf geprüft ist. Kein automatischer Post. Freigeben: fertig_video auf den Wert von fertig_video_frei setzen, dann von Hand übergeben.",
   "format": "paare",
   "satz": "Wenn diese Paare *zwei Tage getrennt* sind",
   "variante": "paare_kurz",
@@ -3327,7 +3329,8 @@
    "Wer ruft bei euch an?"
   ],
   "stimme_datei": "stimme/mark/2027-01-03-vermissen.mp3",
-  "fertig_video": "paare/2027-01-03-zwei-tage-getrennt-19uhr/post.mp4"
+  "fertig_video": "paare/2027-01-03-zwei-tage-getrennt-19uhr/GESPERRT.mp4",
+  "fertig_video_frei": "paare/2027-01-03-zwei-tage-getrennt-19uhr/post.mp4"
  },
  {
   "id": "2027-01-04-kontakt",
