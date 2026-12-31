@@ -1,0 +1,81 @@
+// Baut das Video „Das passiert dir 2027“: node bau.cjs still <s,s,..> | node bau.cjs video <teil> <teile>
+const fs=require('fs');const {chromium}=require('playwright');
+const b=p=>fs.readFileSync('node_modules/@fontsource/'+p).toString('base64');
+const g=w=>`@font-face{font-family:S;font-weight:${w};src:url(data:font/woff2;base64,${b(`geist-sans/files/geist-sans-latin-${w}-normal.woff2`)})}`;
+const Z=[
+['♈','Widder','ram','Ein Streit endet mit einem Kuss.','kiss-mark','Du gibst zuerst nach.','dove','Und bekommst trotzdem recht.','clapping-hands'],
+['♉','Stier','ox','Abends wird für dich gekocht.','pot-of-food','Du fühlst dich sicher.','couch-and-lamp','Und teilst sogar dein Essen.','pizza'],
+['♊','Zwillinge','performing-arts','Eine Nachricht lässt dich strahlen.','mobile-phone','Jemand hört dir wirklich zu.','ear','Und will dich wiedersehen.','smiling-face-with-heart-eyes'],
+['♋','Krebs','crab','Jemand sorgt für dich.','hot-beverage','Du wirst fest umarmt.','hugging-face','Und musst nicht mal fragen.','red-heart'],
+['♌','Löwe','lion','Du bekommst Komplimente.','sparkles','Jemand ist stolz auf dich.','trophy','Und sagt es allen.','megaphone'],
+['♍','Jungfrau','princess','Jemand räumt freiwillig auf.','broom','Du kannst loslassen.','balloon','Und wirst geliebt, wie du bist.','heart-with-ribbon'],
+['♎','Waage','balance-scale','Du entscheidest dich.','check-mark-button','Dein Herz ist sicher.','beating-heart','Und ihr streitet kaum.','dove'],
+['♏','Skorpion','scorpion','Du vertraust wieder.','key','Jemand sagt die Wahrheit.','speech-balloon','Und bleibt bei dir.','two-hearts'],
+['♐','Schütze','bow-and-arrow','Ihr verreist zusammen.','airplane','Du lachst jeden Tag.','face-with-tears-of-joy','Und kommst gern nach Hause.','house'],
+['♑','Steinbock','goat','Du machst früher Feierabend.','alarm-clock','Zu Hause wartet jemand.','house-with-garden','Und du sagst: „Ich liebe dich.“','love-letter'],
+['♒','Wassermann','alien','Jemand versteht dich.','light-bulb','Du behältst deine Freiheit.','kite','Und bleibst freiwillig.','revolving-hearts'],
+['♓','Fische','tropical-fish','Jemand schreibt dir zuerst.','envelope','Es wird romantisch.','rose','Und diesmal ist es echt.','sparkling-heart']];
+const IC=require('@iconify-json/fluent-emoji/icons.json');let un=0;
+const ic=n=>{const d=IC.icons[n];if(!d)throw Error('Icon fehlt: '+n);const q='i'+(un++)+'_';return `<svg viewBox="0 0 ${d.width||IC.width||32} ${d.height||IC.height||32}">${d.body.replace(/id="/g,'id="'+q).replace(/url\(#/g,'url(#'+q).replace(/href="#/g,'href="#'+q)}</svg>`};
+// Sprechzeiten (Sekunden) aus zeiten.json, Aufnahme um TEMPO beschleunigt
+const TEMPO=1.06,ZT=JSON.parse(fs.readFileSync('zeiten.json')).map(x=>[x.von/TEMPO,x.bis/TEMPO]);
+const SZ=Z.map((_,i)=>{const s=ZT.slice(1+i*4,5+i*4);return {n:s[0][0]-.12,auf:s[0][1]-.12,p:[s[1][0],s[2][0],s[3][0]],zu:s[3][1]+.06}});
+const FPS=30,DAUER=ZT.at(-1)[1]+1.3;
+const X0=105,W=785,Y0=430,KW=249,KH=146,GAP=19;
+const kx=i=>X0+(i%3)*(KW+GAP),ky=i=>Y0+Math.floor(i/3)*(KH+GAP);
+let st='';for(let i=0;i<70;i++){const r=n=>{const x=Math.sin(i*12.9898+n*78.233)*43758.5453;return x-Math.floor(x)};const s=1.5+r(3)*3;st+=`<i class=st data-p="${r(5)}" data-o="${.15+r(4)*.4}" style="left:${r(1)*1080}px;top:${r(2)*1920}px;width:${s}px;height:${s}px;background:${i%5?'#F5F1EA':'#FFC857'}"></i>`}
+const bl=(x,y,r,c,a)=>`<div style="position:absolute;left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;background:radial-gradient(circle,${c},transparent 68%);opacity:${a}"></div>`;
+const bg=bl(240,240,700,'#4B32E8',.55)+bl(900,1240,720,'#2A1C8F',.65)+bl(960,110,430,'#FF7A5C',.16)+bl(180,1720,560,'#1B2B7A',.5);
+const pf='<svg viewBox="0 2 48 43" width="60" height="54"><path d="M20.5 15V5.2C20.5 3 22.7 2.3 24 3.6L45.2 22.4C46.3 23.4 46.3 24.6 45.2 25.6L24 43.9C22.7 45 20.5 44.3 20.5 42.3V32.6C13.2 32.9 8.2 35 4.7 38.3 3.3 39.6 1 39 1 36.8 1.4 24.5 9.5 15.6 20.5 15Z" fill="#FFC857"/></svg>';
+const h=`<!doctype html><meta charset=utf8><style>${[500,700,800,900].map(g).join('')}@font-face{font-family:I;font-style:italic;src:url(data:font/woff2;base64,${b('instrument-serif/files/instrument-serif-latin-400-italic.woff2')})}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#09090D;overflow:hidden;position:relative;font-family:S;color:#F5F1EA}
+.st{position:absolute;border-radius:50%}.a{position:absolute}
+h1{position:absolute;left:${X0}px;top:246px;font-size:76px;line-height:78px;font-weight:800;letter-spacing:-.035em;white-space:nowrap}h1 b{color:#FFC857;font-weight:900}h1 em{display:block;font-family:I;font-weight:400;color:#A493FF;font-size:81px;line-height:80px;letter-spacing:-.015em}
+.k{position:absolute;width:${KW}px;height:${KH}px;border-radius:26px;border:2px solid #ffffff24;background:#ffffff0f;text-align:center;padding-top:93px;font-weight:700;font-size:31px;line-height:44px;letter-spacing:-.025em;color:#CDC2FF}
+.g{position:absolute;left:0;top:0;width:100px;height:100px;font:400 100px/100px 'DejaVu Sans';text-align:center;color:#FFC857;-webkit-text-stroke:2px #FFC857;transform-origin:50% 50%}
+.fi{position:absolute;left:0;top:0;width:100px;height:100px;transform-origin:50% 50%;filter:drop-shadow(0 7px 12px #0008)}.fi svg,.p i svg{width:100%;height:100%;display:block}.y{font:400 30px 'DejaVu Sans';color:#FFC857;-webkit-text-stroke:1px #FFC857;margin-right:9px}.y2{font:400 80px/100px 'DejaVu Sans';color:#FFC857;-webkit-text-stroke:2px #FFC857;margin-right:18px;letter-spacing:0}
+.cta{position:absolute;left:${X0}px;top:1096px;font-weight:900;font-size:50px;line-height:58px;letter-spacing:-.04em;color:#FFC857;white-space:nowrap;display:flex;gap:14px;align-items:center}
+#d{position:absolute;inset:0;background:#15112E}#d .f{position:absolute;inset:0}
+.n{position:absolute;left:${X0+190}px;top:262px;white-space:nowrap;font-size:80px;line-height:100px;font-weight:900;letter-spacing:-.045em}
+.u{position:absolute;left:${X0}px;top:408px;font:italic 400 74px/76px I;color:#A493FF;letter-spacing:-.01em;white-space:nowrap}
+.p{position:absolute;left:${X0}px;width:${W}px;height:176px;border-top:2px solid #ffffff24;display:flex;align-items:center}
+.p b{flex:none;width:80px;font-size:92px;font-weight:900;color:#FFC857;letter-spacing:-.05em}.p i{flex:none;width:112px;height:112px;margin-right:26px;filter:drop-shadow(0 6px 10px #0007)}.p span{font-size:50px;line-height:58px;font-weight:700;letter-spacing:-.035em;max-width:560px;text-wrap:balance}
+.bar{position:absolute;top:1138px;height:10px;border-radius:5px}
+#r{position:absolute;border:3px solid #FFC857;pointer-events:none}#c2{font-size:41px;gap:12px}#c2 svg{width:50px;height:45px}</style>
+<div id=bg class=a style="inset:0">${bg}</div>${st}
+<div id=o class=a style="inset:0"><h1>Das passiert dir <b>2027</b><em>in der Liebe</em></h1>
+${Z.map((z,i)=>`<div class=k id=k${i} style="left:${kx(i)}px;top:${ky(i)}px"><span class=y>${z[0]}\uFE0E</span>${z[1]}</div><div class=fi id=g${i}>${ic(z[2])}</div>`).join('')}
+<div class=cta id=c1>Dein Zeichen kommt gleich</div><div class=cta id=c2>Schick’s deinem Lieblingsmenschen ${pf}</div></div>
+<div id=d><div class=f>${bg}</div>${Z.map((z,i)=>`<div class=f id=z${i}><div class=n><span class=y2>${z[0]}\uFE0E</span>${z[1]}</div><div class=u>2027 in der Liebe:</div>${[3,5,7].map((j,n)=>`<div class=p id=p${i}_${n} style="top:${520+n*190}px"><b>${n+1}</b><i>${ic(z[j+1])}</i><span>${z[j].replace(': „',':<br>„')}</span></div>`).join('')}</div>`).join('')}
+${Z.map((_,i)=>`<div class=bar id=b${i} style="left:${X0+i*66}px;width:58px"></div>`).join('')}</div><div id=r></div><div id=G>${Z.map((z,i)=>`<div class=fi id=G${i}>${ic(z[2])}</div>`).join('')}</div>
+<script>
+const $=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),e=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},L=(a,b,t)=>a+(b-a)*t;
+const S=${JSON.stringify(SZ)},K=${JSON.stringify(Z.map((_,i)=>[kx(i),ky(i)]))};
+const gset=(el,cx,cy,s)=>el.style.transform='translate('+(cx-50)+'px,'+(cy-50)+'px) scale('+s+')';
+window.seek=t=>{
+ document.querySelectorAll('.st').forEach(s=>{const p=+s.dataset.p;s.style.opacity=s.dataset.o*(.6+.4*Math.sin(t*1.6+p*6.28));s.style.transform='translateY('+(-t*(1+p*2)*1.5)+'px)'});
+ let n=-1;S.forEach((q,i)=>{if(t>=q.n)n=i});const on=n>=0&&t<S[n].zu+.4,q=S[Math.max(n,0)],fin=t>=S[11].zu;
+ const auf=on?(t<q.p[1]?e((t-q.auf)/.42):1-e((t-q.zu)/.36)):0;
+ for(let i=0;i<12;i++){const k=$('k'+i),done=i<n||(i==n&&t>q.p[1]),act=on&&i==n,gl=act?cl((t-q.n)/.15):0;
+  k.style.borderColor=act?'rgba(255,200,87,'+L(.14,1,gl)+')':done?'rgba(255,200,87,.45)':'#ffffff24';
+  k.style.background=act?'rgba(255,200,87,'+.2*gl+')':done?'rgba(255,200,87,.09)':'#ffffff0f';
+  k.style.color=act||done?'#F5F1EA':'#CDC2FF';
+  const G=$('g'+i);gset(G,K[i][0]+${KW/2},K[i][1]+50,.84*(act&&auf==0?1+.18*Math.sin(Math.PI*cl((t-q.n)/.4)):1));G.style.opacity=act&&auf>0?0:1}
+ $('c1').style.opacity=fin?0:1;$('c2').style.opacity=fin?1:0;
+ const D=$('d'),R=$('r'),GG=$('G');
+ if(auf>0){const [x,y]=K[n],l=L(x,0,auf),o=L(y,0,auf),r=L(1080-x-${KW},0,auf),bt=L(1920-y-${KH},0,auf),ra=26*(1-auf);
+  D.style.display='block';D.style.clipPath='inset('+o+'px '+r+'px '+bt+'px '+l+'px round '+ra+'px)';
+  Object.assign(R.style,{display:auf<.98?'block':'none',left:l+'px',top:o+'px',width:1080-l-r+'px',height:1920-o-bt+'px',borderRadius:ra+'px',opacity:1-auf*.7});
+  for(let i=0;i<12;i++){$('z'+i).style.display=i==n?'block':'none';$('b'+i).style.background=i<=n?'#FFC857':'#ffffff2e'}
+  const tx=t<q.p[1]?cl((auf-.45)/.4):cl((auf-.5)/.4);$('z'+n).style.opacity=tx;
+  for(let j=0;j<3;j++)$('p'+n+'_'+j).style.opacity=t<q.zu?cl((t-q.p[j]+.1)/.16):1;
+  GG.style.display='block';for(let i=0;i<12;i++)$('G'+i).style.display=i==n?'block':'none';gset($('G'+n),L(x+${KW/2},${X0+84},auf),L(y+50,316,auf),L(.84,1.66,auf));
+ }else{D.style.display=R.style.display=GG.style.display='none'}
+};seek(0)</script>`;
+fs.writeFileSync('seite.html',h);
+(async()=>{const br=await chromium.launch();const p=await br.newPage({viewport:{width:1080,height:1920}});await p.setContent(h);await p.evaluate(()=>document.fonts.ready);
+const [,,m,A,B]=process.argv;
+if(m=='still'){let i=0;for(const s of A.split(',')){await p.evaluate(t=>seek(t),+s);await p.screenshot({path:`s${String(i++).padStart(2,'0')}.jpg`,type:'jpeg',quality:90})}
+ console.log(DAUER,await p.evaluate(()=>{document.querySelectorAll('.f').forEach(f=>f.style.display='block');document.getElementById('d').style.display='block';return [...document.querySelectorAll('.p span,.n,.u,h1,.cta')].map(e=>{const r=document.createRange();r.selectNodeContents(e);const q=r.getBoundingClientRect();return [e.textContent.slice(0,40),Math.round(q.right),Math.round(q.height)]}).filter(x=>x[1]>880||x[2]>130)}))}
+else{const N=Math.round(DAUER*FPS);fs.mkdirSync('f',{recursive:true});for(let i=+A;i<N;i+=+B){await p.evaluate(t=>seek(t),i/FPS);await p.screenshot({path:`f/${String(i).padStart(5,'0')}.jpg`,type:'jpeg',quality:95})}}
+await br.close()})()
