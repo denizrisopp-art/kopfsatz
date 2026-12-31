@@ -3130,7 +3130,7 @@
   "caption": "Sternzeichen Paare an Silvester: Wer schläft bei euch vor Mitternacht ein? 😂\n\nSchick das, bevor es knallt.\n\nWas passiert bei euch um zwölf? Schreib es drunter, am besten mit euren Zeichen.\n\nMit KI erstellt.\n\n#sternzeichen #sternzeichenpaare #astrologie #horoskop",
   "hashtags": "",
   "themenfeld": "Paare",
-  "status": "geprueft",
+  "status": "eingeplant",
   "geprueft_am": "2026-12-28",
   "notiz": "Kurzes Paare-Reel (Deniz, 28.12.: Ja zu 9 bis 12 s ab 30.12., 19 Uhr). Vergleich am 03.01. auf TikTok. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. | Leitung 30.12.: um 19 Uhr Paare-Bildpost statt Reel, fertig_video. Ohne die Datei wird nichts gepostet. Zurück zum Reel: Feld entfernen.",
   "format": "paare",
@@ -3143,7 +3143,8 @@
    "Wer rennt bei euch?"
   ],
   "stimme_datei": "stimme/mark/2026-12-31-silvester.mp3",
-  "fertig_video": "paare/2026-12-31-silvester-19uhr/post.mp4"
+  "fertig_video": "paare/2026-12-31-silvester-19uhr/post.mp4",
+  "eingeplant_am": "2026-12-31"
  },
  {
   "id": "2027-01-01-neujahr",
