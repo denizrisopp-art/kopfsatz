@@ -11,6 +11,7 @@ export function findeSatzzeiten(pcm, text) {
   const schluss = letzte && letzte[1] >= dauer - 0.02 ? letzte[0] : dauer;
   const g = alle.filter(([v, b]) => v > anfang && b < schluss);
   const L = saetze.map(laenge);
+  const doppelpunkt = saetze.map((s) => s.includes(': '));
   const stille = (a, b) => g.reduce((s, [v, e]) => s + (v >= a && e <= b ? e - v : 0), 0);
   const punkte = [[anfang, anfang], ...g, [schluss, schluss]];
   const tempo = L.reduce((a, b) => a + b, 0) / (schluss - anfang - stille(anfang, schluss));
@@ -27,7 +28,9 @@ export function findeSatzzeiten(pcm, text) {
         if (sp <= 0.05) continue;
         const soll = L[k] / tempo;
         // Abweichung von der erwarteten Dauer, lange Pausen sind bessere Grenzen, lange Pausen mitten im Satz kosten
-        const kosten = 6 * Math.log(sp / soll) ** 2 + 4 * (sp - soll) ** 2 - 2.5 * Math.min(0.6, punkte[j][1] - punkte[j][0]);
+        // Nach einem Doppelpunkt macht Mark immer eine Pause: fehlt sie im Abschnitt, stimmt die Zuordnung nicht (Zwillinge, 01.01.2027)
+        const ohnePause = doppelpunkt[k] && !g.some(([v, e]) => v > a && e < b && e - v >= 0.25) ? 4 : 0;
+        const kosten = 6 * Math.log(sp / soll) ** 2 + 4 * (sp - soll) ** 2 - 2.5 * Math.min(0.6, punkte[j][1] - punkte[j][0]) + ohnePause;
         if (best[i] + kosten < neu[j]) { neu[j] = best[i] + kosten; von[j] = i; }
       }
     }

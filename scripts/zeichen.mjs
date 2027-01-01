@@ -18,7 +18,10 @@ if (aufnahme === '-') {
 } else {
   const pcm = lesePcm(aufnahme);
   zS = []; zE = [];
+  // d.zeiten: von Hand geprüfte Zeiten je Satz [von, bis, Pausen...], falls die Zuordnung nach Sprechpausen daneben liegt
   for (const x of findeSatzzeiten(pcm, text)) {
+    const fest = d.zeiten?.[x.satz];
+    if (fest) { x.von = fest[0]; x.bis = fest[1]; x.pausenDrin = fest[2] ? [fest[2]] : []; }
     const n = x.satz.length;
     for (let k = 0; k <= n; k++) { zS.push(Math.min(x.bis, x.von + ((x.bis - x.von) * k) / n)); zE.push(Math.min(x.bis, x.von + ((x.bis - x.von) * (k + 1)) / n)); }
     // Nach einem Doppelpunkt liegt eine Sprechpause: dort beginnt der zweite Teil
