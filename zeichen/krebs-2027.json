@@ -1,0 +1,225 @@
+{
+ "titel": "Krebs, das *ändert sich* 2027",
+ "musik": "musik/bett-1.m4a",
+ "szenen": [
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "crab"
+   ],
+   "zeilen": [
+    {
+     "s": "Krebs, das ändert sich 2027.",
+     "text": "Drei Sätze wirst du nicht mehr sagen.",
+     "art": "gross"
+    },
+    {
+     "s": "Drei Sätze wirst du nicht mehr sagen.",
+     "text": "",
+     "art": "gold"
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "nr": 1,
+   "motiv": [
+    "zipper-mouth-face"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz eins: Ist schon gut.",
+     "text": "„Ist schon gut.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Es war nämlich nie gut.",
+     "text": "Es war nämlich nie gut."
+    },
+    {
+     "s": "Du wolltest nur keinen Streit.",
+     "text": "Du wolltest nur keinen Streit."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "nr": 2,
+   "motiv": [
+    "broom"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz zwei: Ich mach das schon.",
+     "text": "„Ich mach das schon.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Nein.",
+     "text": "Nein.",
+     "art": "gold"
+    },
+    {
+     "s": "2027 dürfen die anderen auch mal was machen.",
+     "text": "2027 dürfen die anderen auch mal was machen."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "nr": 3,
+   "motiv": [
+    "fire"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz drei: Ich bin nicht sauer.",
+     "text": "„Ich bin nicht sauer.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Krebs, bitte.",
+     "text": "Krebs, bitte.",
+     "art": "gold"
+    },
+    {
+     "s": "Das hat dir noch nie jemand geglaubt.",
+     "text": "Das hat dir noch nie jemand geglaubt."
+    }
+   ]
+  },
+  {
+   "farbe": "#FFC857",
+   "motiv": [
+    "crab",
+    "speech-balloon"
+   ],
+   "zeilen": [
+    {
+     "s": "Und was sagst du stattdessen? Einen einzigen Satz:",
+     "text": "Und was sagst du stattdessen?"
+    },
+    {
+     "s": "Frag mich doch auch mal, wie es mir geht.",
+     "text": "„Frag mich doch auch mal, wie es mir geht.“",
+     "art": "zitat"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "crab"
+   ],
+   "zeilen": [
+    {
+     "s": "Denn du bist die Person, die nachts um zwei ans Telefon geht.",
+     "text": "Geht nachts um zwei ans Telefon",
+     "art": "klein",
+     "motiv": "telephone-receiver"
+    },
+    {
+     "s": "Die sich jeden Geburtstag merkt.",
+     "text": "Merkt sich jeden Geburtstag",
+     "art": "klein",
+     "motiv": "calendar"
+    },
+    {
+     "s": "Die sofort hört, wenn etwas nicht stimmt.",
+     "text": "Hört sofort, wenn etwas nicht stimmt",
+     "art": "klein",
+     "motiv": "ear"
+    }
+   ]
+  },
+  {
+   "farbe": "#5566AA",
+   "motiv": [
+    "crescent-moon"
+   ],
+   "zeilen": [
+    {
+     "s": "Aber wann hat das zuletzt jemand für dich gemacht?",
+     "text": "Aber wann hat das zuletzt jemand für dich gemacht?",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "motiv": [
+    "eyes"
+   ],
+   "zeilen": [
+    {
+     "s": "Ein paar Leute werden sagen: Du hast dich verändert.",
+     "text": "„Du hast dich verändert.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Das sind genau die, für die du immer alles gemacht hast.",
+     "text": "Das sagen genau die, für die du immer alles gemacht hast."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "motiv": [
+    "telephone-receiver",
+    "red-heart"
+   ],
+   "zeilen": [
+    {
+     "s": "Und die anderen? Die bleiben.",
+     "text": "Und die anderen? Die bleiben.",
+     "art": "gross"
+    },
+    {
+     "s": "Die rufen an, auch wenn sie nichts brauchen.",
+     "text": "Die rufen an, auch wenn sie nichts brauchen."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "motiv": [
+    "red-heart"
+   ],
+   "zeilen": [
+    {
+     "s": "Dein großes Herz behältst du, Krebs.",
+     "text": "Dein großes Herz behältst du."
+    },
+    {
+     "s": "Du gibst es nur nicht mehr jedem.",
+     "text": "Du gibst es nur nicht mehr jedem.",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "crab"
+   ],
+   "teilen": true,
+   "zeilen": [
+    {
+     "s": "Kennst du einen Krebs?",
+     "text": "Kennst du einen Krebs?",
+     "art": "gross"
+    },
+    {
+     "s": "Dann schick ihm das.",
+     "text": "Schick’s ihm",
+     "art": "gold"
+    },
+    {
+     "s": "Und folg uns, dann verpasst du dein Zeichen nicht.",
+     "text": "Folg uns, dann verpasst du dein Zeichen nicht.",
+     "art": "klein"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "titel": "Zwilling, das *ändert sich* 2027",
+ "musik": "musik/bett-1.m4a",
+ "zeiten": {
+  "Danach wussten alle auch noch alles über die Nachbarin.": [
+   9.89,
+   12.55
+  ],
+  "Satz zwei: Hab ich dir doch erzählt.": [
+   12.99,
+   15.3,
+   [
+    13.68,
+    14.19
+   ]
+  ],
+  "Nein.": [
+   15.66,
+   16.41
+  ],
+  "Du hast es allen anderen erzählt.": [
+   16.66,
+   18.47
+  ]
+ },
+ "szenen": [
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "performing-arts"
+   ],
+   "zeilen": [
+    {
+     "s": "Zwilling, das ändert sich 2027.",
+     "text": "Drei Sätze wirst du nicht mehr sagen.",
+     "art": "gross"
+    },
+    {
+     "s": "Drei Sätze wirst du nicht mehr sagen.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "nr": 1,
+   "motiv": [
+    "stopwatch"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz eins: Ich mach’s kurz.",
+     "text": "„Ich mach’s kurz.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Das hat noch nie geklappt.",
+     "text": "Das hat noch nie geklappt."
+    },
+    {
+     "s": "Danach wussten alle auch noch alles über die Nachbarin.",
+     "text": "Danach wussten alle auch noch alles über die Nachbarin."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "nr": 2,
+   "motiv": [
+    "speech-balloon"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz zwei: Hab ich dir doch erzählt.",
+     "text": "„Hab ich dir doch erzählt.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Nein.",
+     "text": "Nein.",
+     "art": "gold"
+    },
+    {
+     "s": "Du hast es allen anderen erzählt.",
+     "text": "Du hast es allen anderen erzählt."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "nr": 3,
+   "motiv": [
+    "face-with-tears-of-joy"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz drei: Mir geht’s super.",
+     "text": "„Mir geht’s super.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Zwilling, bitte.",
+     "text": "Zwilling, bitte.",
+     "art": "gold"
+    },
+    {
+     "s": "Du hast nur schnell einen Witz gemacht, damit keiner nachfragt.",
+     "text": "Du hast nur schnell einen Witz gemacht, damit keiner nachfragt."
+    }
+   ]
+  },
+  {
+   "farbe": "#FFC857",
+   "motiv": [
+    "performing-arts",
+    "speech-balloon"
+   ],
+   "zeilen": [
+    {
+     "s": "Und was sagst du stattdessen? Einen einzigen Satz:",
+     "text": "Und was sagst du stattdessen?"
+    },
+    {
+     "s": "Mir ist heute mal nicht nach Reden.",
+     "text": "„Mir ist heute mal nicht nach Reden.“",
+     "art": "zitat"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "performing-arts"
+   ],
+   "zeilen": [
+    {
+     "s": "Denn du bist die Person, die jede Runde zum Lachen bringt.",
+     "text": "Bringt jede Runde zum Lachen",
+     "art": "klein",
+     "motiv": "party-popper"
+    },
+    {
+     "s": "Die mit jedem sofort ins Gespräch kommt.",
+     "text": "Kommt mit jedem sofort ins Gespräch",
+     "art": "klein",
+     "motiv": "waving-hand"
+    },
+    {
+     "s": "Die auf alles eine Antwort hat.",
+     "text": "Hat auf alles eine Antwort",
+     "art": "klein",
+     "motiv": "light-bulb"
+    }
+   ]
+  },
+  {
+   "farbe": "#5566AA",
+   "motiv": [
+    "crescent-moon"
+   ],
+   "zeilen": [
+    {
+     "s": "Aber wer merkt es, wenn du mal ganz still wirst?",
+     "text": "Aber wer merkt es, wenn du mal ganz still wirst?",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "motiv": [
+    "eyes"
+   ],
+   "zeilen": [
+    {
+     "s": "Ein paar Leute werden sagen: Du bist so ruhig geworden.",
+     "text": "„Du bist so ruhig geworden.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Das sind genau die, die nur zum Lachen zu dir kamen.",
+     "text": "Das sagen genau die, die nur zum Lachen zu dir kamen."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "motiv": [
+    "couch-and-lamp",
+    "red-heart"
+   ],
+   "zeilen": [
+    {
+     "s": "Und die anderen? Die merken das.",
+     "text": "Und die anderen? Die merken das.",
+     "art": "gross"
+    },
+    {
+     "s": "Die setzen sich einfach still dazu.",
+     "text": "Die setzen sich einfach still dazu."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "motiv": [
+    "performing-arts"
+   ],
+   "zeilen": [
+    {
+     "s": "Deinen Humor behältst du, Zwilling.",
+     "text": "Deinen Humor behältst du."
+    },
+    {
+     "s": "Du versteckst dich nur nicht mehr dahinter.",
+     "text": "Du versteckst dich nur nicht mehr dahinter.",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "performing-arts"
+   ],
+   "teilen": true,
+   "zeilen": [
+    {
+     "s": "Kennst du einen Zwilling?",
+     "text": "Kennst du einen Zwilling?",
+     "art": "gross"
+    },
+    {
+     "s": "Dann schick ihm das.",
+     "text": "Schick’s ihm",
+     "art": "gold"
+    },
+    {
+     "s": "Und folg uns, dann verpasst du dein Zeichen nicht.",
+     "text": "Folg uns, dann verpasst du dein Zeichen nicht.",
+     "art": "klein"
+    }
+   ]
+  }
+ ]
+}

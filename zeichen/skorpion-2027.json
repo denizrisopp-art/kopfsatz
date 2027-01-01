@@ -1,0 +1,225 @@
+{
+ "titel": "Skorpion, das *ändert sich* 2027",
+ "musik": "musik/bett-1.m4a",
+ "szenen": [
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "scorpion"
+   ],
+   "zeilen": [
+    {
+     "s": "Skorpion, das ändert sich 2027.",
+     "text": "Drei Sätze wirst du nicht mehr sagen.",
+     "art": "gross"
+    },
+    {
+     "s": "Drei Sätze wirst du nicht mehr sagen.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "nr": 1,
+   "motiv": [
+    "see-no-evil-monkey"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz eins: Mir egal.",
+     "text": "„Mir egal.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Es war dir nie egal.",
+     "text": "Es war dir nie egal.",
+     "art": "gold"
+    },
+    {
+     "s": "Du hast nichts gesagt und dir alles gemerkt.",
+     "text": "Du hast nichts gesagt und dir alles gemerkt."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "nr": 2,
+   "motiv": [
+    "detective"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz zwei: Ich hab nur kurz geguckt.",
+     "text": "„Ich hab nur kurz geguckt.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Nein.",
+     "text": "Nein.",
+     "art": "gold"
+    },
+    {
+     "s": "Du wusstest nach zehn Minuten mehr als die Polizei.",
+     "text": "Du wusstest nach zehn Minuten mehr als die Polizei."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "nr": 3,
+   "motiv": [
+    "magnifying-glass-tilted-left"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz drei: Ich vertraue dir.",
+     "text": "„Ich vertraue dir.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Skorpion, bitte.",
+     "text": "Skorpion, bitte.",
+     "art": "gold"
+    },
+    {
+     "s": "Du hast trotzdem jedes Wort überprüft.",
+     "text": "Du hast trotzdem jedes Wort überprüft."
+    }
+   ]
+  },
+  {
+   "farbe": "#FFC857",
+   "motiv": [
+    "scorpion",
+    "speech-balloon"
+   ],
+   "zeilen": [
+    {
+     "s": "Und was sagst du stattdessen? Einen einzigen Satz:",
+     "text": "Und was sagst du stattdessen?"
+    },
+    {
+     "s": "Das hat mir wehgetan.",
+     "text": "„Das hat mir wehgetan.“",
+     "art": "zitat"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "scorpion"
+   ],
+   "zeilen": [
+    {
+     "s": "Denn du bist die Person, die jede Lüge sofort merkt.",
+     "text": "Merkt jede Lüge sofort",
+     "art": "klein",
+     "motiv": "lying-face"
+    },
+    {
+     "s": "Die ein Geheimnis wirklich für sich behält.",
+     "text": "Behält ein Geheimnis für sich",
+     "art": "klein",
+     "motiv": "zipper-mouth-face"
+    },
+    {
+     "s": "Die bleibt, wenn alle anderen gehen.",
+     "text": "Bleibt, wenn alle anderen gehen",
+     "art": "klein",
+     "motiv": "door"
+    }
+   ]
+  },
+  {
+   "farbe": "#5566AA",
+   "motiv": [
+    "crescent-moon"
+   ],
+   "zeilen": [
+    {
+     "s": "Aber wem hast du zuletzt gezeigt, wie es dir wirklich geht?",
+     "text": "Aber wem hast du zuletzt gezeigt, wie es dir wirklich geht?",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "motiv": [
+    "eyes"
+   ],
+   "zeilen": [
+    {
+     "s": "Ein paar Leute werden sagen: Du bist ja richtig weich geworden.",
+     "text": "„Du bist ja richtig weich geworden.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Das sind genau die, die dich nie richtig gekannt haben.",
+     "text": "Das sagen genau die, die dich nie richtig gekannt haben."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "motiv": [
+    "scorpion",
+    "red-heart"
+   ],
+   "zeilen": [
+    {
+     "s": "Und die anderen? Die bleiben.",
+     "text": "Und die anderen? Die bleiben.",
+     "art": "gross"
+    },
+    {
+     "s": "Die wussten schon immer, wie viel du fühlst.",
+     "text": "Die wussten schon immer, wie viel du fühlst."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "motiv": [
+    "trophy"
+   ],
+   "zeilen": [
+    {
+     "s": "Deine Stärke behältst du, Skorpion.",
+     "text": "Deine Stärke behältst du."
+    },
+    {
+     "s": "Du musst sie nur nicht mehr jedem beweisen.",
+     "text": "Du musst sie nur nicht mehr jedem beweisen.",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "scorpion"
+   ],
+   "teilen": true,
+   "zeilen": [
+    {
+     "s": "Kennst du einen Skorpion?",
+     "text": "Kennst du einen Skorpion?",
+     "art": "gross"
+    },
+    {
+     "s": "Dann schick ihm das.",
+     "text": "Schick’s ihm",
+     "art": "gold"
+    },
+    {
+     "s": "Und folg uns, dann verpasst du dein Zeichen nicht.",
+     "text": "Folg uns, dann verpasst du dein Zeichen nicht.",
+     "art": "klein"
+    }
+   ]
+  }
+ ]
+}

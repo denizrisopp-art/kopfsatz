@@ -1,0 +1,225 @@
+{
+ "titel": "Stier, das *ändert sich* 2027",
+ "musik": "musik/bett-1.m4a",
+ "szenen": [
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "ox"
+   ],
+   "zeilen": [
+    {
+     "s": "Stier, das ändert sich 2027.",
+     "text": "Drei Sätze wirst du nicht mehr sagen.",
+     "art": "gross"
+    },
+    {
+     "s": "Drei Sätze wirst du nicht mehr sagen.",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "nr": 1,
+   "motiv": [
+    "exclamation-question-mark"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz eins: Ich bin nicht stur.",
+     "text": "„Ich bin nicht stur.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Doch, bist du.",
+     "text": "Doch, bist du.",
+     "art": "gold"
+    },
+    {
+     "s": "Und zwar seit dem Kindergarten.",
+     "text": "Und zwar seit dem Kindergarten."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "nr": 2,
+   "motiv": [
+    "alarm-clock"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz zwei: Fünf Minuten noch.",
+     "text": "„Fünf Minuten noch.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Nein.",
+     "text": "Nein.",
+     "art": "gold"
+    },
+    {
+     "s": "Aus deinen fünf Minuten wurde immer eine Stunde.",
+     "text": "Aus deinen fünf Minuten wurde immer eine Stunde."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "nr": 3,
+   "motiv": [
+    "pizza"
+   ],
+   "zeilen": [
+    {
+     "s": "Satz drei: Ich hab keinen Hunger.",
+     "text": "„Ich hab keinen Hunger.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Stier, bitte.",
+     "text": "Stier, bitte.",
+     "art": "gold"
+    },
+    {
+     "s": "Du hast danach die halbe Pizza vom anderen gegessen.",
+     "text": "Du hast danach die halbe Pizza vom anderen gegessen."
+    }
+   ]
+  },
+  {
+   "farbe": "#FFC857",
+   "motiv": [
+    "ox",
+    "speech-balloon"
+   ],
+   "zeilen": [
+    {
+     "s": "Und was sagst du stattdessen? Einen einzigen Satz:",
+     "text": "Und was sagst du stattdessen?"
+    },
+    {
+     "s": "Okay, wir machen es mal anders.",
+     "text": "„Okay, wir machen es mal anders.“",
+     "art": "zitat"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "ox"
+   ],
+   "zeilen": [
+    {
+     "s": "Denn du bist die Person, auf die immer Verlass ist.",
+     "text": "Auf dich ist immer Verlass",
+     "art": "klein",
+     "motiv": "check-mark-button"
+    },
+    {
+     "s": "Die nach Jahren noch da ist.",
+     "text": "Ist nach Jahren noch da",
+     "art": "klein",
+     "motiv": "hourglass-done"
+    },
+    {
+     "s": "Die erst etwas kocht und dann fragt, was los ist.",
+     "text": "Kocht erst und fragt dann, was los ist",
+     "art": "klein",
+     "motiv": "pot-of-food"
+    }
+   ]
+  },
+  {
+   "farbe": "#5566AA",
+   "motiv": [
+    "crescent-moon"
+   ],
+   "zeilen": [
+    {
+     "s": "Aber wann hast du zuletzt etwas Neues ausprobiert?",
+     "text": "Aber wann hast du zuletzt etwas Neues ausprobiert?",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7FB0",
+   "motiv": [
+    "eyes"
+   ],
+   "zeilen": [
+    {
+     "s": "Ein paar Leute werden sagen: So kenne ich dich gar nicht.",
+     "text": "„So kenne ich dich gar nicht.“",
+     "art": "zitat"
+    },
+    {
+     "s": "Das sind genau die, denen es gut gepasst hat, dass du immer gleich bist.",
+     "text": "Das sagen genau die, denen es gut gepasst hat, dass du immer gleich bist."
+    }
+   ]
+  },
+  {
+   "farbe": "#4FD1E0",
+   "motiv": [
+    "luggage",
+    "palm-tree"
+   ],
+   "zeilen": [
+    {
+     "s": "Und die anderen? Die freuen sich.",
+     "text": "Und die anderen? Die freuen sich.",
+     "art": "gross"
+    },
+    {
+     "s": "Die kommen einfach mit.",
+     "text": "Die kommen einfach mit."
+    }
+   ]
+  },
+  {
+   "farbe": "#FF7A5C",
+   "motiv": [
+    "couch-and-lamp"
+   ],
+   "zeilen": [
+    {
+     "s": "Deine Ruhe behältst du, Stier.",
+     "text": "Deine Ruhe behältst du."
+    },
+    {
+     "s": "Du lässt dich nur nicht mehr von ihr aufhalten.",
+     "text": "Du lässt dich nur nicht mehr von ihr aufhalten.",
+     "art": "gross"
+    }
+   ]
+  },
+  {
+   "farbe": "#A493FF",
+   "motiv": [
+    "ox"
+   ],
+   "teilen": true,
+   "zeilen": [
+    {
+     "s": "Kennst du einen Stier?",
+     "text": "Kennst du einen Stier?",
+     "art": "gross"
+    },
+    {
+     "s": "Dann schick ihm das.",
+     "text": "Schick’s ihm",
+     "art": "gold"
+    },
+    {
+     "s": "Und folg uns, dann verpasst du dein Zeichen nicht.",
+     "text": "Folg uns, dann verpasst du dein Zeichen nicht.",
+     "art": "klein"
+    }
+   ]
+  }
+ ]
+}
