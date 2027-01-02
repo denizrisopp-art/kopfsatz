@@ -3386,7 +3386,7 @@
   "themenfeld": "Ranking",
   "status": "geprueft",
   "geprueft_am": "2026-12-27",
-  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim. Platz 1 Schütze statt Zwilling, weil das Karussell vom 27.12. den Zwilling unter „NIE zuerst schreiben“ führt.",
+  "notiz": "Serie „Wer schreibt nach dem Kontaktabbruch zuerst?“ (Deniz, 27.12.), Runde 1. Typen-Spiel mit Humor, keine Tatsachen-Behauptung. Ranglisten-Ablauf, Platz 1 geheim. Platz 1 Schütze statt Zwilling, weil das Karussell vom 27.12. den Zwilling unter „NIE zuerst schreiben“ führt. | GESPERRT 02.01.: TikTok-Doppelpost im n8n-Unterablauf nicht behoben. Solange dieser Eintrag geprueft und gesperrt ist, blockiert er als erster auch alle späteren Tage. Freigeben: Feld fertig_video entfernen.",
   "format": "szenen",
   "satz": "Kontaktabbruch! Welches Sternzeichen schreibt *ZUERST?*",
   "variante": "serie_kontakt",
@@ -3435,7 +3435,8 @@
     "broken-heart"
    ],
    "titel": "Wer schreibt *ZUERST?*"
-  }
+  },
+  "fertig_video": "paare/GESPERRT.mp4"
  },
  {
   "id": "2027-01-05-lieben",
